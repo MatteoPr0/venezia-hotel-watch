@@ -80,6 +80,13 @@ fun distPalazzoM(lat: Double?, lon: Double?): Int? {
 /** minuti a piedi stimati (percorso ~25% più lungo della linea d'aria, 75 m/min) */
 fun walkMin(m: Int) = maxOf(1, (m * 1.25 / 75).roundToInt())
 
+/** "Vicino al Palazzo": al massimo questi minuti a piedi (circa 900 m in linea d'aria). */
+const val NEAR_PALAZZO_MIN = 15
+
+fun walkPalazzoMin(lat: Double?, lon: Double?): Int? = distPalazzoM(lat, lon)?.let { walkMin(it) }
+
+fun nearPalazzo(lat: Double?, lon: Double?): Boolean = (walkPalazzoMin(lat, lon) ?: Int.MAX_VALUE) <= NEAR_PALAZZO_MIN
+
 fun palazzoLabel(lat: Double?, lon: Double?): String? {
     val m = distPalazzoM(lat, lon) ?: return null
     if (m > 3500) return null
