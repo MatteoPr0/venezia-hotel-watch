@@ -21,6 +21,8 @@ GitHub Actions (2×/giorno) ──► SerpApi · Google Hotels ──► data/ho
 - **Rimborsabilità**: da Booking (scritta "Cancellazione gratuita" + ricerca con quel filtro) e da
   Google (una ricerca al giorno con `free_cancellation=true` per il centro).
 - **Notifiche**: nuovo hotel, prezzo sceso di almeno 25 €, camera tornata disponibile.
+  Di base solo per strutture entro 15 minuti a piedi dal Palazzo del Cinema (si cambia in Opzioni),
+  con l'indicazione "rimborsabile" quando c'è la cancellazione gratuita. Nella lista c'è il filtro "≤ 15 min dal Palazzo".
   Un hotel viene segnato "esaurito" dopo 2 controlli consecutivi in cui non compare.
 - **Secondo weekend**: in `config.json` → `alt_stays`. Su Google solo il Lido, una ricerca al giorno, salvata in
   `data/hotels-2.json`; Booking, Airbnb, Holidu e Trip.com li legge il telefono per entrambi i weekend.

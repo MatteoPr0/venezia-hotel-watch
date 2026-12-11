@@ -175,6 +175,16 @@ class Repo(private val ctx: Context) {
         get() = prefs.getBoolean("notify_within_max", true)
         set(v) = prefs.edit().putBoolean("notify_within_max", v).apply()
 
+    /** Notifica solo strutture entro NEAR_PALAZZO_MIN minuti a piedi dal Palazzo del Cinema. */
+    var notifyOnlyNear: Boolean
+        get() = prefs.getBoolean("notify_near", true)
+        set(v) = prefs.edit().putBoolean("notify_near", v).apply()
+
+    /** Filtro "vicino al Palazzo" nella lista (ricordato tra un avvio e l'altro). */
+    var filterNear: Boolean
+        get() = prefs.getBoolean("filter_near", false)
+        set(v) = prefs.edit().putBoolean("filter_near", v).apply()
+
     var lastNotifiedEvent: String
         get() = prefs.getString("last_event", "") ?: ""
         set(v) = prefs.edit().putString("last_event", v).apply()

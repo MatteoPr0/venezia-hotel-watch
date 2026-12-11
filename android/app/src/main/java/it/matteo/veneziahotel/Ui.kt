@@ -418,6 +418,7 @@ internal fun Filters(vm: MainVm, s: Snapshot) {
             if (s.waitingUntil == null) {
                 Pill(if (s.budgetMaxLido != s.budgetMax) "Entro il max" else "≤ ${eur(s.budgetMax)}", vm.onlyWithinMax) { vm.onlyWithinMax = !vm.onlyWithinMax }
                 Pill("Rimborsabili", vm.onlyRefundable, C.Good) { vm.onlyRefundable = !vm.onlyRefundable }
+                Pill("≤ $NEAR_PALAZZO_MIN min dal Palazzo", vm.onlyNear, C.Lido) { vm.toggleNear() }
                 if (s.hotels.any { it.source == "airbnb" }) Pill(if (vm.showAirbnb) "Con Airbnb" else "Senza Airbnb", vm.showAirbnb, C.Bad) { vm.showAirbnb = !vm.showAirbnb }
                 Pill(if (vm.sort == SortBy.PRICE) "Prezzo ↑" else "Voto ↓", true, C.Muted) {
                     vm.sort = if (vm.sort == SortBy.PRICE) SortBy.RATING else SortBy.PRICE
@@ -813,6 +814,7 @@ private fun SettingsTab(vm: MainVm) {
     var url by remember { mutableStateOf(vm.repo.dataUrl) }
     var notify by remember { mutableStateOf(vm.repo.notificationsOn) }
     var withinMax by remember { mutableStateOf(vm.repo.notifyOnlyWithinMax) }
+    var onlyNear by remember { mutableStateOf(vm.repo.notifyOnlyNear) }
     Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(18.dp)) {
         Text("IMPOSTAZIONI", style = MaterialTheme.typography.labelSmall, color = C.Gold, modifier = Modifier.padding(top = 8.dp))
         Text("Come funziona", style = MaterialTheme.typography.headlineSmall, color = C.Text)
@@ -828,6 +830,9 @@ private fun SettingsTab(vm: MainVm) {
         SettingSwitch("Notifiche", "Avvisami delle novità", notify) { notify = it; vm.repo.notificationsOn = it }
         SettingSwitch("Solo entro il budget massimo", "Ignora novità sopra ${vm.snap?.let { maxLabel(it) } ?: eur(1200)}", withinMax) {
             withinMax = it; vm.repo.notifyOnlyWithinMax = it
+        }
+        SettingSwitch("Solo vicino al Palazzo del Cinema", "Avvisami solo per strutture entro $NEAR_PALAZZO_MIN minuti a piedi dal Palazzo", onlyNear) {
+            onlyNear = it; vm.repo.notifyOnlyNear = it
         }
         Spacer(Modifier.height(8.dp))
         OutlinedButton(

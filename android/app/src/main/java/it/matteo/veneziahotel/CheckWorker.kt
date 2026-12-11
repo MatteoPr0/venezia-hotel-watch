@@ -83,9 +83,12 @@ class CheckWorker(ctx: Context, params: WorkerParameters) : CoroutineWorker(ctx,
             }
             val fresh = snap.events.filter { it.time > last }
             repo.setLastNotified(stayIdx, maxOf(last, newest))
+            val byId = snap.hotels.associateBy { it.id }
             val relevant = fresh.filter { e ->
+                val h = byId[e.id]
                 e.type in setOf("new", "back", "drop", "priced") && e.total != null &&
-                    (!repo.notifyOnlyWithinMax || e.total <= snap.maxFor(e.zone))
+                    (!repo.notifyOnlyWithinMax || e.total <= snap.maxFor(e.zone)) &&
+                    (!repo.notifyOnlyNear || (h != null && nearPalazzo(h.lat, h.lon)))
             }
             if (relevant.isEmpty()) return
             if (Build.VERSION.SDK_INT >= 33 &&
@@ -94,8 +97,10 @@ class CheckWorker(ctx: Context, params: WorkerParameters) : CoroutineWorker(ctx,
 
             ensureChannel(ctx)
             val lines = relevant.take(6).map { e ->
-                val price = e.total?.let { "€ $it" } ?: "prezzo n.d."
-                val zone = zoneLabel(e.zone)
+                val h = byId[e.id]
+                val refund = if (h != null && (h.refundable == true || h.refundableTotal != null)) " · rimborsabile" else ""
+                val price = (e.total?.let { "€ $it" } ?: "prezzo n.d.") + refund
+                val zone = walkPalazzoMin(h?.lat, h?.lon)?.takeIf { it <= 30 }?.let { "${zoneLabel(e.zone)}, $it min dal Palazzo" } ?: zoneLabel(e.zone)
                 when (e.type) {
                     "new" -> "Nuovo · ${e.name} ($zone) · $price"
                     "back" -> "Di nuovo libero · ${e.name} · $price"

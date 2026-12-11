@@ -41,6 +41,11 @@ class MainVm(app: Application) : AndroidViewModel(app) {
     var sort by mutableStateOf(SortBy.PRICE)
     var onlyWithinMax by mutableStateOf(false)
     var onlyRefundable by mutableStateOf(false)
+    /** solo strutture entro 15 min a piedi dal Palazzo del Cinema */
+    var onlyNear by mutableStateOf(repo.filterNear)
+        private set
+
+    fun toggleNear() { onlyNear = !onlyNear; repo.filterNear = onlyNear }
     var showGone by mutableStateOf(false)
     var curated by mutableStateOf(repo.cachedCurated(app))
     var checkedTick by mutableStateOf(0)
@@ -131,6 +136,7 @@ class MainVm(app: Application) : AndroidViewModel(app) {
             }
             .filter { !onlyWithinMax || (it.total != null && it.total <= s.maxFor(it.zone)) }
             .filter { !onlyRefundable || it.refundable == true || it.refundableTotal != null }
+            .filter { !onlyNear || nearPalazzo(it.lat, it.lon) }
             .filter { showAirbnb || it.source != "airbnb" }
             .sortedWith(
                 when (sort) {
