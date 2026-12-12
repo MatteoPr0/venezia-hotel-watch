@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-11T11:00:30Z",
+ "updated_at": "2026-12-12T09:37:12Z",
  "refundable_checked_on": "2026-12-11",
  "trip_name": "Mostra del Cinema · Venezia 2027",
  "stay": {
@@ -18,8 +18,8 @@
   "ok": true,
   "errors": [],
   "api_calls": 1,
-  "found": 18,
-  "searches_left": 181
+  "found": 21,
+  "searches_left": 175
  },
  "hotels": [
   {
@@ -44,13 +44,19 @@
     "Kid-friendly"
    ],
    "zone": "lido",
+   "refundable": null,
+   "refundable_total": null,
    "first_seen": "2026-12-11T11:00:30Z",
-   "last_seen": "2026-12-11T11:00:30Z",
+   "last_seen": "2026-12-12T09:37:12Z",
    "available": true,
    "misses": 0,
    "history": [
     {
      "d": "2026-12-11",
+     "total": 440
+    },
+    {
+     "d": "2026-12-12",
      "total": 440
     }
    ],
@@ -58,6 +64,154 @@
    "change": 0,
    "badge": "new",
    "badge_at": "2026-12-11T11:00:30Z"
+  },
+  {
+   "id": "do-pozzi",
+   "token": "CgoI64-F5o3-y6EbEAE",
+   "name": "Hotel Do Pozzi",
+   "lat": 45.432688999999996,
+   "lon": 12.333876,
+   "stars": 3,
+   "rating": 3.9,
+   "reviews": 638,
+   "total": 801,
+   "per_night": 267,
+   "link": "https://www.google.com/aclk?sa=l&ai=DChsSEwiiuMztyM2YAxXitwMAHQeUDD8YACICCAEQAxoCb2E&co=1&ase=2&gclid=EAIaIQobChMIorjM7cjNmAMV4rcDAB0HlAw_EA0YAiABEgJkQvD_BwE&cid=CAASuwHkaAmGW6sIvFKlG2rJVzDZucqTydv5XhHgczZ_k3MaZdqIplbObsiNAwmO7kLBim8kNRswxwHFCy_B8tUJ-l9Rmcwj_ruINUow3UKifH8_BkLlngpKVSjVIr8k7LmU75njHqNtIG41mfRG9NUgxCdHV9e86P8L53uQF_6RHXPrAbPf4uG-Eh1PZsydz8libU-qmKj-kix_FVNY9TgMuFFhD-GojZkWGNvPuxoSDC3IWjuvM3nnIYjHydeA&category=acrcp_v1_48&sig=AOD64_1qGZTz-N_eNQiKMsDZxJgvoOlHfA&adurl=",
+   "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQS2xKA4yjhfso3NdDx4cRl6zGdkjJxLjmmW3MiCkbw_WYZkg&s=10",
+   "amenities": [
+    "Pet-friendly",
+    "Parking",
+    "Free Wi-Fi",
+    "Free breakfast"
+   ],
+   "source": "Booking.com",
+   "zone": "centro",
+   "first_seen": "2026-12-12T09:37:12Z",
+   "last_seen": "2026-12-12T09:37:12Z",
+   "available": true,
+   "misses": 0,
+   "history": [
+    {
+     "d": "2026-12-12",
+     "total": 801
+    }
+   ],
+   "min_total": 801,
+   "change": 0,
+   "badge": "new",
+   "badge_at": "2026-12-12T09:37:12Z"
+  },
+  {
+   "id": "abbazia",
+   "token": "CgsI0ayekrCsx_GHARAB",
+   "name": "Hotel Abbazia",
+   "lat": 45.442037,
+   "lon": 12.321724,
+   "stars": 3,
+   "rating": 4.5,
+   "reviews": 1333,
+   "total": 822,
+   "per_night": 274,
+   "link": "https://www.google.com/aclk?sa=l&ai=DChsSEwiiuMztyM2YAxXitwMAHQeUDD8YACICCAEQBxoCb2E&co=1&ase=2&gclid=EAIaIQobChMIorjM7cjNmAMV4rcDAB0HlAw_EA0YBiABEgLkZPD_BwE&cid=CAASuwHkaAmGW6sIvFKlG2rJVzDZucqTydv5XhHgczZ_k3MaZdqIplbObsiNAwmO7kLBim8kNRswxwHFCy_B8tUJ-l9Rmcwj_ruINUow3UKifH8_BkLlngpKVSjVIr8k7LmU75njHqNtIG41mfRG9NUgxCdHV9e86P8L53uQF_6RHXPrAbPf4uG-Eh1PZsydz8libU-qmKj-kix_FVNY9TgMuFFhD-GojZkWGNvPuxoSDC3IWjuvM3nnIYjHydeA&category=acrcp_v1_48&sig=AOD64_377pa7_4XRmG29LGKFfvl0W-H_AQ&adurl=",
+   "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQI8NlcsJV64b7B_tKgSaJVhJR7D8vl0i88Wc8wZxIK5l2YYQ&s=10",
+   "amenities": [
+    "Pet-friendly",
+    "Free Wi-Fi",
+    "Free breakfast"
+   ],
+   "source": "Hoteles.com",
+   "refundable": true,
+   "refundable_total": 822,
+   "zone": "centro",
+   "first_seen": "2026-12-12T09:37:12Z",
+   "last_seen": "2026-12-12T09:37:12Z",
+   "available": true,
+   "misses": 0,
+   "history": [
+    {
+     "d": "2026-12-12",
+     "total": 822
+    }
+   ],
+   "min_total": 822,
+   "change": 0,
+   "badge": "new",
+   "badge_at": "2026-12-12T09:37:12Z"
+  },
+  {
+   "id": "avani-rio-novo",
+   "token": "CgsI9_mJ_YSQ-6uUARAB",
+   "name": "Hotel Avani Rio Novo Venice",
+   "lat": 45.435289999999995,
+   "lon": 12.321572999999999,
+   "stars": 4,
+   "rating": 4.6,
+   "reviews": 1493,
+   "total": 1200,
+   "per_night": 400,
+   "link": "https://www.google.com/aclk?sa=l&ai=DChsSEwiiuMztyM2YAxXitwMAHQeUDD8YACICCAEQDRoCb2E&co=1&ase=2&gclid=EAIaIQobChMIorjM7cjNmAMV4rcDAB0HlAw_EA0YByABEgJQW_D_BwE&cid=CAASuwHkaAmGW6sIvFKlG2rJVzDZucqTydv5XhHgczZ_k3MaZdqIplbObsiNAwmO7kLBim8kNRswxwHFCy_B8tUJ-l9Rmcwj_ruINUow3UKifH8_BkLlngpKVSjVIr8k7LmU75njHqNtIG41mfRG9NUgxCdHV9e86P8L53uQF_6RHXPrAbPf4uG-Eh1PZsydz8libU-qmKj-kix_FVNY9TgMuFFhD-GojZkWGNvPuxoSDC3IWjuvM3nnIYjHydeA&category=acrcp_v1_48&sig=AOD64_2cf3tmNkNLez_X5t_CBGtVOen23w&adurl=",
+   "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgFoszeADjMeJ9geLYY1xPZKSTJguQhOrPN8Ypwd06vsuZAg&s=10",
+   "amenities": [
+    "Pet-friendly",
+    "Fitness center",
+    "Free Wi-Fi",
+    "Wi-Fi"
+   ],
+   "source": "Avani Rio Novo Venice Hotel",
+   "zone": "centro",
+   "first_seen": "2026-12-12T09:37:12Z",
+   "last_seen": "2026-12-12T09:37:12Z",
+   "available": true,
+   "misses": 0,
+   "history": [
+    {
+     "d": "2026-12-12",
+     "total": 1200
+    }
+   ],
+   "min_total": 1200,
+   "change": 0,
+   "badge": "new",
+   "badge_at": "2026-12-12T09:37:12Z"
+  },
+  {
+   "id": "viktoria-palace",
+   "token": "ChoIivDbpo2NjL3iARoNL2cvMTFiNmh3ZF9zdhAB",
+   "name": "Viktoria Palace Hotel",
+   "lat": 45.4298879,
+   "lon": 12.382403499999999,
+   "stars": 4,
+   "rating": 4.3,
+   "reviews": 335,
+   "total": 1641,
+   "per_night": 547,
+   "link": "https://www.viktoriapalacehotel.com/?utm_source=google&utm_medium=organic&utm_campaign=GoogleMyBusiness",
+   "image": "https://photos.hotelbeds.com/giata/original/14/143587/143587a_hb_p_002_20250616_083739.jpg",
+   "amenities": [
+    "Free breakfast",
+    "Free Wi-Fi",
+    "Free parking",
+    "Air conditioning",
+    "Pet-friendly",
+    "Bar",
+    "Restaurant",
+    "Full-service laundry"
+   ],
+   "zone": "lido",
+   "first_seen": "2026-12-12T09:37:12Z",
+   "last_seen": "2026-12-12T09:37:12Z",
+   "available": true,
+   "misses": 0,
+   "history": [
+    {
+     "d": "2026-12-12",
+     "total": 1641
+    }
+   ],
+   "min_total": 1641,
+   "change": 0,
+   "badge": "new",
+   "badge_at": "2026-12-12T09:37:12Z"
   },
   {
    "id": "villa-orio-beatrice",
@@ -71,7 +225,7 @@
    "total": 1767,
    "per_night": 589,
    "link": "https://hoteloriobeatrice.kross.travel/",
-   "image": "https://lh3.googleusercontent.com/grass-cs/AABkmLfnG1RVvQQ7onKRr7my0YZIyb485bqMGVIF-W9YpwXidDzB9Y4aYu3CZhOJcUlyfjIDJqKKdGYmVLgqTLCgofMFtnAEr2j4GCJVituoK7bJt0By3BRN0wJtdDhV-QzyUKxQ22iYZi2VMlsD=s10000",
+   "image": "https://lh3.googleusercontent.com/grass-cs/AL4_8Whw8Cs0e8XqVE8uHkrGpEXthuLrLwHdqhpw5mtShEFKCBJ84roEQNhKa4Cu9xAABuOA2p_2GERbVPyK1SKCUIPog2nlSToOqfJnQItTYrM8YMXIUI33ctkp8Gc1iCFSjcpoVVNaVnsBsLTf=s10000",
    "amenities": [
     "Breakfast ($)",
     "Free Wi-Fi",
@@ -83,13 +237,19 @@
     "Accessible"
    ],
    "zone": "lido",
+   "refundable": null,
+   "refundable_total": null,
    "first_seen": "2026-12-11T11:00:30Z",
-   "last_seen": "2026-12-11T11:00:30Z",
+   "last_seen": "2026-12-12T09:37:12Z",
    "available": true,
    "misses": 0,
    "history": [
     {
      "d": "2026-12-11",
+     "total": 1767
+    },
+    {
+     "d": "2026-12-12",
      "total": 1767
     }
    ],
@@ -110,7 +270,7 @@
    "total": null,
    "per_night": null,
    "link": "https://www.melia.com/en/hotels/italy/venice/hotel-venezia-lido-6436?utm_campaign=google&utm_content=6436&utm_medium=organic&utm_source=directories",
-   "image": "https://photos.hotelbeds.com/giata/original/10/1094621/1094621a_hb_ro_016_20260922_143810.png",
+   "image": "https://lh3.googleusercontent.com/grass-cs/AABkmLeGGIG2vr2bDTzvG0_BOC0dJLEhLHIMnhaKrZ9JqQGrZXRs-x1K-x6s-ySFkvxVbr27nrXfxqNT0mZqhTipAg9QnVn78-DJrrIAvGuBEvyoykp_Y_YfMl2Tn91qK_aWJpzLc6AUJesbXdJi=s10000",
    "amenities": [
     "Breakfast ($)",
     "Free Wi-Fi",
@@ -122,8 +282,10 @@
     "Room service"
    ],
    "zone": "lido",
+   "refundable": null,
+   "refundable_total": null,
    "first_seen": "2026-12-11T11:00:30Z",
-   "last_seen": "2026-12-11T11:00:30Z",
+   "last_seen": "2026-12-12T09:37:12Z",
    "available": true,
    "misses": 0,
    "history": [],
@@ -156,8 +318,10 @@
     "Bar"
    ],
    "zone": "lido",
+   "refundable": null,
+   "refundable_total": null,
    "first_seen": "2026-12-11T11:00:30Z",
-   "last_seen": "2026-12-11T11:00:30Z",
+   "last_seen": "2026-12-12T09:37:12Z",
    "available": true,
    "misses": 0,
    "history": [],
@@ -190,8 +354,10 @@
     "Room service"
    ],
    "zone": "lido",
+   "refundable": null,
+   "refundable_total": null,
    "first_seen": "2026-12-11T11:00:30Z",
-   "last_seen": "2026-12-11T11:00:30Z",
+   "last_seen": "2026-12-12T09:37:12Z",
    "available": true,
    "misses": 0,
    "history": [],
@@ -224,8 +390,10 @@
     "Full-service laundry"
    ],
    "zone": "lido",
+   "refundable": null,
+   "refundable_total": null,
    "first_seen": "2026-12-11T11:00:30Z",
-   "last_seen": "2026-12-11T11:00:30Z",
+   "last_seen": "2026-12-12T09:37:12Z",
    "available": true,
    "misses": 0,
    "history": [],
@@ -258,8 +426,10 @@
     "Airport shuttle"
    ],
    "zone": "lido",
+   "refundable": null,
+   "refundable_total": null,
    "first_seen": "2026-12-11T11:00:30Z",
-   "last_seen": "2026-12-11T11:00:30Z",
+   "last_seen": "2026-12-12T09:37:12Z",
    "available": true,
    "misses": 0,
    "history": [],
@@ -292,8 +462,10 @@
     "Airport shuttle"
    ],
    "zone": "lido",
+   "refundable": null,
+   "refundable_total": null,
    "first_seen": "2026-12-11T11:00:30Z",
-   "last_seen": "2026-12-11T11:00:30Z",
+   "last_seen": "2026-12-12T09:37:12Z",
    "available": true,
    "misses": 0,
    "history": [],
@@ -326,8 +498,10 @@
     "Full-service laundry"
    ],
    "zone": "lido",
+   "refundable": null,
+   "refundable_total": null,
    "first_seen": "2026-12-11T11:00:30Z",
-   "last_seen": "2026-12-11T11:00:30Z",
+   "last_seen": "2026-12-12T09:37:12Z",
    "available": true,
    "misses": 0,
    "history": [],
@@ -351,8 +525,10 @@
    "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/28/29/e5/97/venezia.jpg?w=1900&h=1400&s=1",
    "amenities": [],
    "zone": "lido",
+   "refundable": null,
+   "refundable_total": null,
    "first_seen": "2026-12-11T11:00:30Z",
-   "last_seen": "2026-12-11T11:00:30Z",
+   "last_seen": "2026-12-12T09:37:12Z",
    "available": true,
    "misses": 0,
    "history": [],
@@ -385,8 +561,10 @@
     "Kid-friendly"
    ],
    "zone": "lido",
+   "refundable": null,
+   "refundable_total": null,
    "first_seen": "2026-12-11T11:00:30Z",
-   "last_seen": "2026-12-11T11:00:30Z",
+   "last_seen": "2026-12-12T09:37:12Z",
    "available": true,
    "misses": 0,
    "history": [],
@@ -407,7 +585,7 @@
    "total": null,
    "per_night": null,
    "link": "http://www.hotelsorrisovenezia.it/",
-   "image": "https://lh3.googleusercontent.com/grass-cs/AABkmLcn9wMT3TQwPbT8s24mX7eo1tW2J0Dw2gwekXIrF-peIABXaxMbKXC_h-rm0hxCvMvYbJf8M33SGr2L-vx6ZWvVrNDW0SaNrUDoAzuOyT1V8VLk_6rFkwyLtI1vg0BtBndsmBCV=s10000",
+   "image": "https://lh3.googleusercontent.com/grass-cs/AABkmLdn-wDmhdu4ZZRGQawVe6J_BShCYURa5mUKEb2LAKQAcARyvS6cAzmLPI5HR2x0Gtd1GGVd9MmGfzgBhQFtn2RACRQ4Rs9Zyb8zOc5eCehTQHDAqCEqsOweeY5wtfpP_WpV0gYm3Q=s10000",
    "amenities": [
     "Free breakfast",
     "Free Wi-Fi",
@@ -419,8 +597,10 @@
     "Accessible"
    ],
    "zone": "lido",
+   "refundable": null,
+   "refundable_total": null,
    "first_seen": "2026-12-11T11:00:30Z",
-   "last_seen": "2026-12-11T11:00:30Z",
+   "last_seen": "2026-12-12T09:37:12Z",
    "available": true,
    "misses": 0,
    "history": [],
@@ -441,7 +621,7 @@
    "total": null,
    "per_night": null,
    "link": "http://www.relaisalberti.com/",
-   "image": "https://lh3.googleusercontent.com/grass-cs/AABkmLfQ-mDjDUh9cBZebJQJXSSepCFk77Mki_i1AEtD9knGxEtM-47NPt6gtMdgZ9GtUvPQYSrRe4KQgc1vmrXSf6kPfxwstxb1t1pssCfB7AENsv3yCtiqa-D89I68vE0f-Ad8Fbil=s10000",
+   "image": "https://lh3.googleusercontent.com/grass-cs/AABkmLdLk3GpovsBRM7T37DThCMi9OcMT4OJZsP4JcFX0Luk2eBNBn0XOGPNGcpN0GuxsrJTCairFmN7FRzu1bfBVwJVTRkUghLtyqXHG0sfVVdJxrppmMgcnKdb8E8_N3iIQWxp12AY=s10000",
    "amenities": [
     "Free breakfast",
     "Free Wi-Fi",
@@ -453,8 +633,10 @@
     "Airport shuttle"
    ],
    "zone": "lido",
+   "refundable": null,
+   "refundable_total": null,
    "first_seen": "2026-12-11T11:00:30Z",
-   "last_seen": "2026-12-11T11:00:30Z",
+   "last_seen": "2026-12-12T09:37:12Z",
    "available": true,
    "misses": 0,
    "history": [],
@@ -471,11 +653,11 @@
    "lon": 12.365338699999999,
    "stars": 2,
    "rating": 4.6,
-   "reviews": 156,
+   "reviews": 155,
    "total": null,
    "per_night": null,
    "link": "https://www.villastella.com/",
-   "image": "https://photos.hotelbeds.com/giata/original/21/211372/211372a_hb_a_047.jpg",
+   "image": "https://images.trvl-media.com/lodging/1000000/70000/69200/69200/24a865eb.jpg?impolicy=ccrop&w=1000&h=666&q=medium",
    "amenities": [
     "Free breakfast",
     "Free Wi-Fi",
@@ -486,8 +668,10 @@
     "Smoke-free property"
    ],
    "zone": "lido",
+   "refundable": null,
+   "refundable_total": null,
    "first_seen": "2026-12-11T11:00:30Z",
-   "last_seen": "2026-12-11T11:00:30Z",
+   "last_seen": "2026-12-12T09:37:12Z",
    "available": true,
    "misses": 0,
    "history": [],
@@ -519,8 +703,10 @@
     "Smoke-free property"
    ],
    "zone": "lido",
+   "refundable": null,
+   "refundable_total": null,
    "first_seen": "2026-12-11T11:00:30Z",
-   "last_seen": "2026-12-11T11:00:30Z",
+   "last_seen": "2026-12-12T09:37:12Z",
    "available": true,
    "misses": 0,
    "history": [],
@@ -553,8 +739,10 @@
     "Kid-friendly"
    ],
    "zone": "lido",
+   "refundable": null,
+   "refundable_total": null,
    "first_seen": "2026-12-11T11:00:30Z",
-   "last_seen": "2026-12-11T11:00:30Z",
+   "last_seen": "2026-12-12T09:37:12Z",
    "available": true,
    "misses": 0,
    "history": [],
@@ -587,8 +775,10 @@
     "Accessible"
    ],
    "zone": "lido",
+   "refundable": null,
+   "refundable_total": null,
    "first_seen": "2026-12-11T11:00:30Z",
-   "last_seen": "2026-12-11T11:00:30Z",
+   "last_seen": "2026-12-12T09:37:12Z",
    "available": true,
    "misses": 0,
    "history": [],
@@ -624,7 +814,7 @@
    "first_seen": "2026-12-11T11:00:30Z",
    "last_seen": "2026-12-11T11:00:30Z",
    "available": true,
-   "misses": 0,
+   "misses": 1,
    "history": [],
    "min_total": null,
    "change": 0,
@@ -633,6 +823,42 @@
   }
  ],
  "events": [
+  {
+   "t": "2026-12-12T09:37:12Z",
+   "type": "new",
+   "id": "viktoria-palace",
+   "name": "Viktoria Palace Hotel",
+   "zone": "lido",
+   "total": 1641,
+   "prev_total": null
+  },
+  {
+   "t": "2026-12-12T09:37:12Z",
+   "type": "new",
+   "id": "do-pozzi",
+   "name": "Hotel Do Pozzi",
+   "zone": "centro",
+   "total": 801,
+   "prev_total": null
+  },
+  {
+   "t": "2026-12-12T09:37:12Z",
+   "type": "new",
+   "id": "abbazia",
+   "name": "Hotel Abbazia",
+   "zone": "centro",
+   "total": 822,
+   "prev_total": null
+  },
+  {
+   "t": "2026-12-12T09:37:12Z",
+   "type": "new",
+   "id": "avani-rio-novo",
+   "name": "Hotel Avani Rio Novo Venice",
+   "zone": "centro",
+   "total": 1200,
+   "prev_total": null
+  },
   {
    "t": "2026-12-11T11:00:30Z",
    "type": "new",
