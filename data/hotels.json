@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T12:22:35Z",
+ "updated_at": "2026-12-19T21:21:15Z",
  "refundable_checked_on": "2026-12-19",
  "trip_name": "Mostra del Cinema · Venezia 2027",
  "stay": {
@@ -17,9 +17,9 @@
  "last_run": {
   "ok": true,
   "errors": [],
-  "api_calls": 4,
+  "api_calls": 3,
   "found": 57,
-  "searches_left": 118
+  "searches_left": 114
  },
  "hotels": [
   {
@@ -47,7 +47,7 @@
    "refundable": null,
    "refundable_total": null,
    "first_seen": "2026-11-24T17:52:34Z",
-   "last_seen": "2026-12-19T12:22:35Z",
+   "last_seen": "2026-12-19T21:21:15Z",
    "available": true,
    "misses": 0,
    "history": [
@@ -162,6 +162,63 @@
    "badge_at": null
   },
   {
+   "id": "locanda-la-corte",
+   "token": "ChcI2K6Bx6jMu5pJGgsvZy8xdGQ3MHZrZBAB",
+   "name": "Locanda La Corte",
+   "lat": 45.4385074,
+   "lon": 12.3415915,
+   "stars": 3,
+   "rating": 4.6,
+   "reviews": 338,
+   "total": 592,
+   "per_night": 197,
+   "link": "https://www.lacortevenezia.com/",
+   "image": "https://www.iceportal.com/data/2813-52966-f7476217_XXLejpg/Italy/Venice/Locanda-La-Corte/Photo/Locanda-La-Corte-Venice-Undefined-Other-Hotel-ServicesAmenities.jpg",
+   "amenities": [
+    "Breakfast ($)",
+    "Free Wi-Fi",
+    "Air conditioning",
+    "Pet-friendly",
+    "Bar",
+    "Restaurant",
+    "Kid-friendly",
+    "Smoke-free property"
+   ],
+   "zone": "centro",
+   "refundable": null,
+   "refundable_total": null,
+   "first_seen": "2026-11-25T17:19:45Z",
+   "last_seen": "2026-12-19T21:21:15Z",
+   "available": true,
+   "misses": 0,
+   "history": [
+    {
+     "d": "2026-11-25",
+     "total": 870
+    },
+    {
+     "d": "2026-11-26",
+     "total": 702
+    },
+    {
+     "d": "2026-11-30",
+     "total": 593
+    },
+    {
+     "d": "2026-12-13",
+     "total": 870
+    },
+    {
+     "d": "2026-12-19",
+     "total": 592
+    }
+   ],
+   "min_total": 592,
+   "change": 0,
+   "badge": "back",
+   "badge_at": "2026-12-19T21:21:15Z"
+  },
+  {
    "id": "canaletto",
    "token": "ChgIv57_kKyV6rCWARoLL2cvMXRmYm00a2sQAQ",
    "name": "Hotel Canaletto",
@@ -169,7 +226,7 @@
    "lon": 12.339033899999999,
    "stars": 3,
    "rating": 4.4,
-   "reviews": 1131,
+   "reviews": 1134,
    "total": 657,
    "per_night": 219,
    "link": "https://www.hotelcanaletto.com/?utm_source=google&utm_medium=organic&utm_campaign=GoogleMyBusiness",
@@ -188,7 +245,7 @@
    "refundable": true,
    "refundable_total": 724,
    "first_seen": "2026-11-17T12:03:43Z",
-   "last_seen": "2026-12-19T12:22:35Z",
+   "last_seen": "2026-12-19T21:21:15Z",
    "available": true,
    "misses": 0,
    "history": [
@@ -299,49 +356,6 @@
    "badge_at": "2026-12-19T12:22:35Z"
   },
   {
-   "id": "palazzo-sanluca",
-   "token": "CgoI582hrL3DzPx4EAE",
-   "name": "Palazzo SanLuca",
-   "lat": 45.435745999999995,
-   "lon": 12.333803999999999,
-   "stars": 3,
-   "rating": 4.6,
-   "reviews": 400,
-   "total": 666,
-   "per_night": 222,
-   "link": "https://www.google.com/aclk?sa=l&ai=DChsSEwj79L2t-t2YAxXBgVAGHQYCL1UYACICCAEQDxoCZGc&co=1&gclid=EAIaIQobChMI-_S9rfrdmAMVwYFQBh0GAi9VEA0YCCABEgJh2_D_BwE&sig=AOD64_1GyhtD1LzsMaALjxd6lNSYA0xnQA&adurl=",
-   "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSkSJqklPljnPWB2MmMhpB_wG0_VjX_DCk20dL7F32BXzk7mQ&s=10",
-   "amenities": [
-    "Free Wi-Fi"
-   ],
-   "source": "Palazzo San Luca",
-   "zone": "centro",
-   "refundable": null,
-   "refundable_total": null,
-   "first_seen": "2026-11-24T17:52:34Z",
-   "last_seen": "2026-12-18T22:01:12Z",
-   "available": true,
-   "misses": 1,
-   "history": [
-    {
-     "d": "2026-11-24",
-     "total": 666
-    },
-    {
-     "d": "2026-12-12",
-     "total": 666
-    },
-    {
-     "d": "2026-12-18",
-     "total": 666
-    }
-   ],
-   "min_total": 666,
-   "change": 0,
-   "badge": "back",
-   "badge_at": "2026-12-18T12:54:57Z"
-  },
-  {
    "id": "locanda-fiorita-boutique",
    "token": "ChgI8JTzyKiytq4zGgwvZy8xaGMzNmZsYzUQAQ",
    "name": "Locanda Fiorita Boutique Hotel",
@@ -368,7 +382,7 @@
    "first_seen": "2026-11-18T15:44:57Z",
    "last_seen": "2026-12-19T12:22:35Z",
    "available": true,
-   "misses": 0,
+   "misses": 1,
    "history": [
     {
      "d": "2026-11-18",
@@ -477,6 +491,189 @@
    "badge_at": "2026-12-19T12:22:35Z"
   },
   {
+   "id": "mercurio",
+   "token": "ChcI-L7Gh4awkrBsGgsvZy8xdGQ5cGNnbBAB",
+   "name": "Hotel Mercurio",
+   "lat": 45.4341169,
+   "lon": 12.3344878,
+   "stars": 3,
+   "rating": 4.4,
+   "reviews": 960,
+   "total": 673,
+   "per_night": 224,
+   "link": "http://www.hotelmercurio.com/",
+   "image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiTFsFcAf4oVQLH-FwJNChIE7Ul8UK7VzdVmqUlxRKWh6OjBF2JGNHdg8UYeA16qeOQGH27DJ8I6viSv8QBssCjwYWElqJ3LSh3dT8q1A3QdBLpcVHPHMs9EZGkC9jfkn1rVsBx=s10000",
+   "amenities": [
+    "Free breakfast",
+    "Free Wi-Fi",
+    "Air conditioning",
+    "Restaurant",
+    "Kid-friendly",
+    "Smoke-free property"
+   ],
+   "zone": "centro",
+   "refundable": true,
+   "refundable_total": 713,
+   "first_seen": "2026-11-19T00:24:05Z",
+   "last_seen": "2026-12-19T21:21:15Z",
+   "available": true,
+   "misses": 0,
+   "history": [
+    {
+     "d": "2026-11-19",
+     "total": 712
+    },
+    {
+     "d": "2026-11-20",
+     "total": 702
+    },
+    {
+     "d": "2026-11-22",
+     "total": 718
+    },
+    {
+     "d": "2026-11-24",
+     "total": 713
+    },
+    {
+     "d": "2026-11-26",
+     "total": 696
+    },
+    {
+     "d": "2026-11-27",
+     "total": 701
+    },
+    {
+     "d": "2026-11-30",
+     "total": 711
+    },
+    {
+     "d": "2026-12-03",
+     "total": 711
+    },
+    {
+     "d": "2026-12-05",
+     "total": 743
+    },
+    {
+     "d": "2026-12-08",
+     "total": 701
+    },
+    {
+     "d": "2026-12-09",
+     "total": 701
+    },
+    {
+     "d": "2026-12-10",
+     "total": 701
+    },
+    {
+     "d": "2026-12-11",
+     "total": 718
+    },
+    {
+     "d": "2026-12-12",
+     "total": 718
+    },
+    {
+     "d": "2026-12-13",
+     "total": 712
+    },
+    {
+     "d": "2026-12-15",
+     "total": 747
+    },
+    {
+     "d": "2026-12-17",
+     "total": 744
+    },
+    {
+     "d": "2026-12-18",
+     "total": 673
+    },
+    {
+     "d": "2026-12-19",
+     "total": 673
+    }
+   ],
+   "min_total": 673,
+   "change": -71,
+   "badge": "drop",
+   "badge_at": "2026-12-19T21:21:15Z"
+  },
+  {
+   "id": "ca-pagan",
+   "token": "ChgIg-3vrOGu8f_lARoLL2cvMXRnX3Z5YzQQAQ",
+   "name": "Ca' Pagan",
+   "lat": 45.4339193,
+   "lon": 12.3287066,
+   "stars": 4,
+   "rating": 4.5,
+   "reviews": 244,
+   "total": 675,
+   "per_night": 225,
+   "link": "https://www.capagan.com/",
+   "image": "https://lh3.googleusercontent.com/grass-cs/AL4_8Whh9Ub9pXed8YoO6oBD2-c7mAq2Ur6tBz0i9GmsJDHE9ixkTyfGE7tneLXQevbido9fv4hrae2Wu0HEzSkoM019RMG65F5VdnPB_u9034nS1oPAHXLcjRImpYBRnynH9OtrA8g_=s10000",
+   "amenities": [
+    "Free breakfast",
+    "Free Wi-Fi",
+    "Parking ($)",
+    "Air conditioning",
+    "Airport shuttle",
+    "Kid-friendly",
+    "Smoke-free property"
+   ],
+   "zone": "centro",
+   "refundable": null,
+   "refundable_total": null,
+   "first_seen": "2026-11-30T19:24:17Z",
+   "last_seen": "2026-12-19T21:21:15Z",
+   "available": true,
+   "misses": 0,
+   "history": [
+    {
+     "d": "2026-11-30",
+     "total": 991
+    },
+    {
+     "d": "2026-12-02",
+     "total": 991
+    },
+    {
+     "d": "2026-12-03",
+     "total": 991
+    },
+    {
+     "d": "2026-12-05",
+     "total": 991
+    },
+    {
+     "d": "2026-12-15",
+     "total": 672
+    },
+    {
+     "d": "2026-12-16",
+     "total": 672
+    },
+    {
+     "d": "2026-12-17",
+     "total": 675
+    },
+    {
+     "d": "2026-12-18",
+     "total": 678
+    },
+    {
+     "d": "2026-12-19",
+     "total": 675
+    }
+   ],
+   "min_total": 672,
+   "change": 0,
+   "badge": "back",
+   "badge_at": "2026-12-19T21:21:15Z"
+  },
+  {
    "id": "firenze",
    "token": "ChgI8OayhorfncRpGgwvZy8xMTl3MHJ2eXIQAQ",
    "name": "Hotel Firenze",
@@ -485,8 +682,8 @@
    "stars": 3,
    "rating": 4.7,
    "reviews": 734,
-   "total": 678,
-   "per_night": 226,
+   "total": 676,
+   "per_night": 225,
    "link": "http://www.hotel-firenze.com/",
    "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/10/5e/8f/20/hotel-firenze.jpg?w=2100&h=1400&s=1",
    "amenities": [
@@ -503,7 +700,7 @@
    "refundable": true,
    "refundable_total": 833,
    "first_seen": "2026-11-17T07:16:12Z",
-   "last_seen": "2026-12-19T12:22:35Z",
+   "last_seen": "2026-12-19T21:21:15Z",
    "available": true,
    "misses": 0,
    "history": [
@@ -637,13 +834,13 @@
     },
     {
      "d": "2026-12-19",
-     "total": 678
+     "total": 676
     }
    ],
    "min_total": 652,
-   "change": -11,
+   "change": -2,
    "badge": "drop",
-   "badge_at": "2026-12-18T22:01:12Z"
+   "badge_at": "2026-12-19T21:21:15Z"
   },
   {
    "id": "torino",
@@ -671,7 +868,7 @@
    "first_seen": "2026-12-08T18:39:29Z",
    "last_seen": "2026-12-19T12:22:35Z",
    "available": true,
-   "misses": 0,
+   "misses": 1,
    "history": [
     {
      "d": "2026-12-08",
@@ -708,280 +905,6 @@
    "badge_at": "2026-12-19T12:22:35Z"
   },
   {
-   "id": "ca-dei-conti",
-   "token": "CgoI-Krg3eqb96lYEAE",
-   "name": "Hotel Ca' dei Conti",
-   "lat": 45.436011,
-   "lon": 12.341194,
-   "stars": 4,
-   "rating": 4.0,
-   "reviews": 1200,
-   "total": 720,
-   "per_night": 240,
-   "link": "https://www.google.com/aclk?sa=l&ai=DChsSEwi0ut_wut-YAxVpSUgAHQjnNIYYACICCAEQDxoCY2U&co=1&ase=2&gclid=EAIaIQobChMItLrf8LrfmAMVaUlIAB0I5zSGEA0YBSABEgKwefD_BwE&cid=CAASuwHkaPy948eR_HuR8xxkecADUOSre0EeWCEyJyoMGGHbE1cXPaQELLOhDf1UefpHAO7yV8wboDtCL1YZ80SdCjSyptP3ci8jjZkknHvU0eNWWvlW6T3bY_ehFQuSIR864pwjfaIWdoEpb7SiRrxppR2ZkbMVYrStTUPPyX6s-nXFoYCsBtbTaJ8Ekr93d-a_mDhWgs5FKJiqh9FZj-X2yZfVcBQ8bme-yObLpBMtLWWBMCohEVJgj9-I3e0A&category=acrcp_v1_48&sig=AOD64_3IUofFCdYOFngSeR_lEhD38JLCFA&adurl=",
-   "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNu41VFms8pczLBRVs1S5e8dspB4KZrtUJe5GU_Ai2MIM0Ag&s=10",
-   "amenities": [
-    "Parking",
-    "Free Wi-Fi",
-    "Free breakfast"
-   ],
-   "source": "Hoteis.com",
-   "zone": "centro",
-   "refundable": true,
-   "refundable_total": 689,
-   "first_seen": "2026-11-17T12:03:43Z",
-   "last_seen": "2026-12-19T12:22:35Z",
-   "available": true,
-   "misses": 0,
-   "history": [
-    {
-     "d": "2026-11-17",
-     "total": 629
-    },
-    {
-     "d": "2026-11-18",
-     "total": 630
-    },
-    {
-     "d": "2026-11-19",
-     "total": 628
-    },
-    {
-     "d": "2026-11-20",
-     "total": 629
-    },
-    {
-     "d": "2026-11-26",
-     "total": 630
-    },
-    {
-     "d": "2026-11-30",
-     "total": 629
-    },
-    {
-     "d": "2026-12-03",
-     "total": 629
-    },
-    {
-     "d": "2026-12-04",
-     "total": 627
-    },
-    {
-     "d": "2026-12-05",
-     "total": 630
-    },
-    {
-     "d": "2026-12-06",
-     "total": 617
-    },
-    {
-     "d": "2026-12-07",
-     "total": 617
-    },
-    {
-     "d": "2026-12-09",
-     "total": 618
-    },
-    {
-     "d": "2026-12-10",
-     "total": 607
-    },
-    {
-     "d": "2026-12-11",
-     "total": 616
-    },
-    {
-     "d": "2026-12-12",
-     "total": 617
-    },
-    {
-     "d": "2026-12-13",
-     "total": 628
-    },
-    {
-     "d": "2026-12-17",
-     "total": 631
-    },
-    {
-     "d": "2026-12-19",
-     "total": 720
-    }
-   ],
-   "min_total": 607,
-   "change": 0,
-   "badge": "back",
-   "badge_at": "2026-12-19T12:22:35Z"
-  },
-  {
-   "id": "al-codega",
-   "token": "ChcIlMuc9J-ykrskGgsvZy8xdHYyMl9mcBAB",
-   "name": "Hotel Al Codega",
-   "lat": 45.4355784,
-   "lon": 12.335503500000002,
-   "stars": 4,
-   "rating": 4.7,
-   "reviews": 561,
-   "total": 721,
-   "per_night": 240,
-   "link": "http://www.hotelalcodega.com/",
-   "image": "https://images.trvl-media.com/lodging/2000000/1620000/1617500/1617442/cbb3075f.jpg?impolicy=ccrop&w=1000&h=666&q=medium",
-   "amenities": [
-    "Free breakfast",
-    "Free Wi-Fi",
-    "Parking",
-    "Air conditioning",
-    "Pet-friendly",
-    "Restaurant",
-    "Kid-friendly",
-    "Smoke-free property"
-   ],
-   "zone": "centro",
-   "refundable": null,
-   "refundable_total": null,
-   "first_seen": "2026-11-17T07:16:12Z",
-   "last_seen": "2026-12-19T12:22:35Z",
-   "available": true,
-   "misses": 0,
-   "history": [
-    {
-     "d": "2026-11-17",
-     "total": 723
-    },
-    {
-     "d": "2026-11-18",
-     "total": 723
-    },
-    {
-     "d": "2026-11-19",
-     "total": 723
-    },
-    {
-     "d": "2026-11-20",
-     "total": 723
-    },
-    {
-     "d": "2026-11-21",
-     "total": 723
-    },
-    {
-     "d": "2026-11-22",
-     "total": 723
-    },
-    {
-     "d": "2026-11-23",
-     "total": 723
-    },
-    {
-     "d": "2026-11-24",
-     "total": 723
-    },
-    {
-     "d": "2026-11-25",
-     "total": 723
-    },
-    {
-     "d": "2026-11-26",
-     "total": 723
-    },
-    {
-     "d": "2026-11-27",
-     "total": 723
-    },
-    {
-     "d": "2026-11-28",
-     "total": 723
-    },
-    {
-     "d": "2026-11-29",
-     "total": 723
-    },
-    {
-     "d": "2026-11-30",
-     "total": 723
-    },
-    {
-     "d": "2026-12-01",
-     "total": 723
-    },
-    {
-     "d": "2026-12-02",
-     "total": 721
-    },
-    {
-     "d": "2026-12-03",
-     "total": 721
-    },
-    {
-     "d": "2026-12-04",
-     "total": 721
-    },
-    {
-     "d": "2026-12-05",
-     "total": 721
-    },
-    {
-     "d": "2026-12-06",
-     "total": 721
-    },
-    {
-     "d": "2026-12-07",
-     "total": 723
-    },
-    {
-     "d": "2026-12-08",
-     "total": 723
-    },
-    {
-     "d": "2026-12-09",
-     "total": 721
-    },
-    {
-     "d": "2026-12-10",
-     "total": 721
-    },
-    {
-     "d": "2026-12-11",
-     "total": 721
-    },
-    {
-     "d": "2026-12-12",
-     "total": 721
-    },
-    {
-     "d": "2026-12-13",
-     "total": 721
-    },
-    {
-     "d": "2026-12-14",
-     "total": 721
-    },
-    {
-     "d": "2026-12-15",
-     "total": 721
-    },
-    {
-     "d": "2026-12-16",
-     "total": 721
-    },
-    {
-     "d": "2026-12-17",
-     "total": 721
-    },
-    {
-     "d": "2026-12-18",
-     "total": 721
-    },
-    {
-     "d": "2026-12-19",
-     "total": 721
-    }
-   ],
-   "min_total": 721,
-   "change": 0,
-   "badge": null,
-   "badge_at": null
-  },
-  {
    "id": "la-fenice-et-des-artistes",
    "token": "ChgIqp38j-OGlJKcARoLL2cvMXRkdm5sNXYQAQ",
    "name": "Hotel La Fenice et Des Artistes",
@@ -990,10 +913,10 @@
    "stars": 3,
    "rating": 4.3,
    "reviews": 676,
-   "total": 733,
-   "per_night": 244,
+   "total": 717,
+   "per_night": 239,
    "link": "http://www.fenicehotels.com/",
-   "image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjtOaqLBT2Ic6rpPCI50i1cFaG55kl70qZ_rnFXL2zrNQsk5lQaesWhrZdR83rpgQMI5qhdt0Mf9V_UEAQrvwSaICgjBkm3lvrfrBN6OFnBd5ksMu5nvZcndOKJM7gJrFXGxQ6e=s10000",
+   "image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WguCQn2phumRynf8h9PC5JB6B1fejjg96o-gZlQfrn3pqKqf5uBvfrLM1NrPvskY90PkKYWkK0xhAQ5o3839vZ5glhdqQz8BcVb9-3CqsHeSAfpD28ffJK98DZ7mdKhgivpiQan=s10000",
    "amenities": [
     "Free breakfast",
     "Free Wi-Fi",
@@ -1008,7 +931,7 @@
    "refundable": true,
    "refundable_total": 987,
    "first_seen": "2026-11-17T07:16:12Z",
-   "last_seen": "2026-12-19T12:22:35Z",
+   "last_seen": "2026-12-19T21:21:15Z",
    "available": true,
    "misses": 0,
    "history": [
@@ -1134,121 +1057,411 @@
     },
     {
      "d": "2026-12-19",
-     "total": 733
+     "total": 717
     }
    ],
    "min_total": 715,
-   "change": -194,
+   "change": -16,
    "badge": "drop",
-   "badge_at": "2026-12-18T22:01:12Z"
+   "badge_at": "2026-12-19T21:21:15Z"
   },
   {
-   "id": "mercurio",
-   "token": "CgoI-L7Gh4awkrBsEAE",
-   "name": "Hotel Mercurio",
-   "lat": 45.434117,
-   "lon": 12.334487999999999,
-   "stars": 3,
-   "rating": 4.4,
-   "reviews": 959,
-   "total": 744,
-   "per_night": 248,
-   "link": "https://www.google.com/aclk?sa=l&ai=DChsSEwjD4sTyut-YAxWVCmgBHTfcEYoYACICCAEQBxoCb2E&co=1&ase=2&gclid=EAIaIQobChMIw-LE8rrfmAMVlQpoAR033BGKEA0YCSABEgJMXPD_BwE&cid=CAAS0wHkaA62plLJ8ULSF52Zg8IBHuOqg5eqXmYo-57FqxhBpeLK_LuNizp4tItN-Rroijw87pfIoP46if5XO1zhn_R4tew1yJ6e_RQgQvaSthCa6fSq1_ZgbHCqrvLNBYrJP28jF4D3pKSMnIPyI-dUsYHZN-Fyh3CSNTMP7kiVwgqzQ7cWu70dNmsqGgH3hBLAkyhBrgr0_josKx_B-nQSOz78W4nNMN11UCvJ5hui7OUYyGA6h14P7YhPCPOO1JtmCit6mSZ9gDszwGcshF8ZakkFdKpN&category=acrcp_v1_48&sig=AOD64_0MUq7w-8rRhjdJ45CWPu2QJ9XevQ&adurl=",
-   "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQtMPmXZRKBNpSw3IM8PKVu8ylR3IUpiv2IbFlJOpJ1C7_25Q&s=10",
+   "id": "ca-dei-conti",
+   "token": "CgoI-Krg3eqb96lYEAE",
+   "name": "Hotel Ca' dei Conti",
+   "lat": 45.436011,
+   "lon": 12.341194,
+   "stars": 4,
+   "rating": 4.0,
+   "reviews": 1200,
+   "total": 720,
+   "per_night": 240,
+   "link": "https://www.google.com/aclk?sa=l&ai=DChsSEwi0ut_wut-YAxVpSUgAHQjnNIYYACICCAEQDxoCY2U&co=1&ase=2&gclid=EAIaIQobChMItLrf8LrfmAMVaUlIAB0I5zSGEA0YBSABEgKwefD_BwE&cid=CAASuwHkaPy948eR_HuR8xxkecADUOSre0EeWCEyJyoMGGHbE1cXPaQELLOhDf1UefpHAO7yV8wboDtCL1YZ80SdCjSyptP3ci8jjZkknHvU0eNWWvlW6T3bY_ehFQuSIR864pwjfaIWdoEpb7SiRrxppR2ZkbMVYrStTUPPyX6s-nXFoYCsBtbTaJ8Ekr93d-a_mDhWgs5FKJiqh9FZj-X2yZfVcBQ8bme-yObLpBMtLWWBMCohEVJgj9-I3e0A&category=acrcp_v1_48&sig=AOD64_3IUofFCdYOFngSeR_lEhD38JLCFA&adurl=",
+   "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNu41VFms8pczLBRVs1S5e8dspB4KZrtUJe5GU_Ai2MIM0Ag&s=10",
    "amenities": [
+    "Parking",
     "Free Wi-Fi",
     "Free breakfast"
    ],
-   "source": "Hoteles.com",
-   "refundable": true,
-   "refundable_total": 713,
+   "source": "Hoteis.com",
    "zone": "centro",
-   "first_seen": "2026-11-19T00:24:05Z",
+   "refundable": true,
+   "refundable_total": 689,
+   "first_seen": "2026-11-17T12:03:43Z",
    "last_seen": "2026-12-19T12:22:35Z",
+   "available": true,
+   "misses": 1,
+   "history": [
+    {
+     "d": "2026-11-17",
+     "total": 629
+    },
+    {
+     "d": "2026-11-18",
+     "total": 630
+    },
+    {
+     "d": "2026-11-19",
+     "total": 628
+    },
+    {
+     "d": "2026-11-20",
+     "total": 629
+    },
+    {
+     "d": "2026-11-26",
+     "total": 630
+    },
+    {
+     "d": "2026-11-30",
+     "total": 629
+    },
+    {
+     "d": "2026-12-03",
+     "total": 629
+    },
+    {
+     "d": "2026-12-04",
+     "total": 627
+    },
+    {
+     "d": "2026-12-05",
+     "total": 630
+    },
+    {
+     "d": "2026-12-06",
+     "total": 617
+    },
+    {
+     "d": "2026-12-07",
+     "total": 617
+    },
+    {
+     "d": "2026-12-09",
+     "total": 618
+    },
+    {
+     "d": "2026-12-10",
+     "total": 607
+    },
+    {
+     "d": "2026-12-11",
+     "total": 616
+    },
+    {
+     "d": "2026-12-12",
+     "total": 617
+    },
+    {
+     "d": "2026-12-13",
+     "total": 628
+    },
+    {
+     "d": "2026-12-17",
+     "total": 631
+    },
+    {
+     "d": "2026-12-19",
+     "total": 720
+    }
+   ],
+   "min_total": 607,
+   "change": 0,
+   "badge": "back",
+   "badge_at": "2026-12-19T12:22:35Z"
+  },
+  {
+   "id": "al-codega",
+   "token": "ChcIlMuc9J-ykrskGgsvZy8xdHYyMl9mcBAB",
+   "name": "Hotel Al Codega",
+   "lat": 45.4355784,
+   "lon": 12.335503500000002,
+   "stars": 4,
+   "rating": 4.7,
+   "reviews": 561,
+   "total": 723,
+   "per_night": 241,
+   "link": "http://www.hotelalcodega.com/",
+   "image": "https://images.trvl-media.com/lodging/2000000/1620000/1617500/1617442/cbb3075f.jpg?impolicy=ccrop&w=1000&h=666&q=medium",
+   "amenities": [
+    "Free breakfast",
+    "Free Wi-Fi",
+    "Parking",
+    "Air conditioning",
+    "Pet-friendly",
+    "Restaurant",
+    "Kid-friendly",
+    "Smoke-free property"
+   ],
+   "zone": "centro",
+   "refundable": null,
+   "refundable_total": null,
+   "first_seen": "2026-11-17T07:16:12Z",
+   "last_seen": "2026-12-19T21:21:15Z",
+   "available": true,
+   "misses": 0,
+   "history": [
+    {
+     "d": "2026-11-17",
+     "total": 723
+    },
+    {
+     "d": "2026-11-18",
+     "total": 723
+    },
+    {
+     "d": "2026-11-19",
+     "total": 723
+    },
+    {
+     "d": "2026-11-20",
+     "total": 723
+    },
+    {
+     "d": "2026-11-21",
+     "total": 723
+    },
+    {
+     "d": "2026-11-22",
+     "total": 723
+    },
+    {
+     "d": "2026-11-23",
+     "total": 723
+    },
+    {
+     "d": "2026-11-24",
+     "total": 723
+    },
+    {
+     "d": "2026-11-25",
+     "total": 723
+    },
+    {
+     "d": "2026-11-26",
+     "total": 723
+    },
+    {
+     "d": "2026-11-27",
+     "total": 723
+    },
+    {
+     "d": "2026-11-28",
+     "total": 723
+    },
+    {
+     "d": "2026-11-29",
+     "total": 723
+    },
+    {
+     "d": "2026-11-30",
+     "total": 723
+    },
+    {
+     "d": "2026-12-01",
+     "total": 723
+    },
+    {
+     "d": "2026-12-02",
+     "total": 721
+    },
+    {
+     "d": "2026-12-03",
+     "total": 721
+    },
+    {
+     "d": "2026-12-04",
+     "total": 721
+    },
+    {
+     "d": "2026-12-05",
+     "total": 721
+    },
+    {
+     "d": "2026-12-06",
+     "total": 721
+    },
+    {
+     "d": "2026-12-07",
+     "total": 723
+    },
+    {
+     "d": "2026-12-08",
+     "total": 723
+    },
+    {
+     "d": "2026-12-09",
+     "total": 721
+    },
+    {
+     "d": "2026-12-10",
+     "total": 721
+    },
+    {
+     "d": "2026-12-11",
+     "total": 721
+    },
+    {
+     "d": "2026-12-12",
+     "total": 721
+    },
+    {
+     "d": "2026-12-13",
+     "total": 721
+    },
+    {
+     "d": "2026-12-14",
+     "total": 721
+    },
+    {
+     "d": "2026-12-15",
+     "total": 721
+    },
+    {
+     "d": "2026-12-16",
+     "total": 721
+    },
+    {
+     "d": "2026-12-17",
+     "total": 721
+    },
+    {
+     "d": "2026-12-18",
+     "total": 721
+    },
+    {
+     "d": "2026-12-19",
+     "total": 723
+    }
+   ],
+   "min_total": 721,
+   "change": 2,
+   "badge": "up",
+   "badge_at": "2026-12-19T21:21:15Z"
+  },
+  {
+   "id": "pensione-accademia-villa-maravege",
+   "token": "ChoI-ZC_mpaHy8flARoNL2cvMTFiYnJsejB0axAB",
+   "name": "Pensione Accademia - Villa Maravege",
+   "lat": 45.43206610000001,
+   "lon": 12.327058,
+   "stars": 3,
+   "rating": 4.8,
+   "reviews": 332,
+   "total": 750,
+   "per_night": 250,
+   "link": "http://www.pensioneaccademia.it/",
+   "image": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wj1Crj99hJu12dVMsAHmpT3qykNNO3SXLCOCEGGXIQNGZ16Y6K3X3xcO7SjQ-xMhaCeHzke2JpWdDknNjLF2Kcwl6kID9Vw1VN5nKARGEuPH0pNE8XtzYojFOTE4aATBeg5C3JtaSyK6Ng=s10000",
+   "amenities": [
+    "Free breakfast",
+    "Free Wi-Fi",
+    "Bar",
+    "Restaurant",
+    "Room service",
+    "Airport shuttle",
+    "Full-service laundry",
+    "Kid-friendly"
+   ],
+   "zone": "centro",
+   "refundable": null,
+   "refundable_total": null,
+   "first_seen": "2026-11-19T15:50:09Z",
+   "last_seen": "2026-12-19T21:21:15Z",
    "available": true,
    "misses": 0,
    "history": [
     {
      "d": "2026-11-19",
-     "total": 712
+     "total": 772
     },
     {
-     "d": "2026-11-20",
-     "total": 702
-    },
-    {
-     "d": "2026-11-22",
-     "total": 718
-    },
-    {
-     "d": "2026-11-24",
-     "total": 713
+     "d": "2026-11-25",
+     "total": 771
     },
     {
      "d": "2026-11-26",
-     "total": 696
+     "total": 767
     },
     {
-     "d": "2026-11-27",
-     "total": 701
-    },
-    {
-     "d": "2026-11-30",
-     "total": 711
-    },
-    {
-     "d": "2026-12-03",
-     "total": 711
+     "d": "2026-11-28",
+     "total": 748
     },
     {
      "d": "2026-12-05",
-     "total": 743
+     "total": 786
     },
     {
-     "d": "2026-12-08",
-     "total": 701
+     "d": "2026-12-06",
+     "total": 786
     },
     {
      "d": "2026-12-09",
-     "total": 701
-    },
-    {
-     "d": "2026-12-10",
-     "total": 701
-    },
-    {
-     "d": "2026-12-11",
-     "total": 718
-    },
-    {
-     "d": "2026-12-12",
-     "total": 718
+     "total": 772
     },
     {
      "d": "2026-12-13",
-     "total": 712
+     "total": 775
     },
     {
      "d": "2026-12-15",
-     "total": 747
-    },
-    {
-     "d": "2026-12-17",
-     "total": 744
-    },
-    {
-     "d": "2026-12-18",
-     "total": 673
+     "total": 761
     },
     {
      "d": "2026-12-19",
-     "total": 744
+     "total": 750
     }
    ],
-   "min_total": 673,
-   "change": 71,
+   "min_total": 748,
+   "change": 0,
+   "badge": "back",
+   "badge_at": "2026-12-19T21:21:15Z"
+  },
+  {
+   "id": "palazzo-sanluca",
+   "token": "CgoI582hrL3DzPx4EAE",
+   "name": "Palazzo SanLuca",
+   "lat": 45.435745999999995,
+   "lon": 12.333803999999999,
+   "stars": 3,
+   "rating": 4.6,
+   "reviews": 400,
+   "total": 750,
+   "per_night": 250,
+   "link": "https://www.google.com/aclk?sa=l&ai=DChsSEwiy4rals-CYAxVsl4MHHSvJKFcYACICCAEQCxoCZWY&co=1&gclid=EAIaIQobChMIsuK2pbPgmAMVbJeDBx0ryShXEA0YCCABEgJY4_D_BwE&cid=CAASmAHkaK_QVd14PINwADMwLW1o2wjFcPDPVXGcuzy4_On1Gf7ChXxnssri8EXCEGbOQLxAUkDNiqBXjmX_jisMRHh3PXLTG3RLXKPLTeG2eSbtlEPOicMxb-nMEX2TbqrjzIjOWugpz1wAd2kcwRF1C--TyADNy_9qIrlQ3RKTUOetrODyteJq7iTUGJMay5i9AUvGQJpRBZsKug&sig=AOD64_2NEYY-wHFW4lw7ubLZOuufJ-0b8Q&adurl=",
+   "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSkSJqklPljnPWB2MmMhpB_wG0_VjX_DCk20dL7F32BXzk7mQ&s=10",
+   "amenities": [
+    "Free Wi-Fi"
+   ],
+   "source": "Expedia.co.uk",
+   "zone": "centro",
+   "refundable": null,
+   "refundable_total": null,
+   "first_seen": "2026-11-24T17:52:34Z",
+   "last_seen": "2026-12-19T21:21:15Z",
+   "available": true,
+   "misses": 0,
+   "history": [
+    {
+     "d": "2026-11-24",
+     "total": 666
+    },
+    {
+     "d": "2026-12-12",
+     "total": 666
+    },
+    {
+     "d": "2026-12-18",
+     "total": 666
+    },
+    {
+     "d": "2026-12-19",
+     "total": 750
+    }
+   ],
+   "min_total": 666,
+   "change": 84,
    "badge": "up",
-   "badge_at": "2026-12-19T12:22:35Z"
+   "badge_at": "2026-12-19T21:21:15Z"
   },
   {
    "id": "il-mercante",
@@ -1275,7 +1488,7 @@
    "first_seen": "2026-11-17T16:08:32Z",
    "last_seen": "2026-12-19T12:22:35Z",
    "available": true,
-   "misses": 0,
+   "misses": 1,
    "history": [
     {
      "d": "2026-11-17",
@@ -1312,6 +1525,171 @@
    "badge_at": "2026-12-19T12:22:35Z"
   },
   {
+   "id": "rosa-salva",
+   "token": "ChoIyufI247g3-PZARoNL2cvMTFrd3RtZjUwOBAB",
+   "name": "Rosa Salva Hotel",
+   "lat": 45.435204899999995,
+   "lon": 12.337796899999999,
+   "stars": 3,
+   "rating": 4.8,
+   "reviews": 712,
+   "total": 786,
+   "per_night": 262,
+   "link": "http://www.rosasalvahotel.it/?utm_source=google&utm_medium=organic&utm_campaign=GoogleMyBusiness",
+   "image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhpZpdRM89EoBoCWsoQzVXnySL7iZmabiHJ6V9YHchwvLWJ3aUgUA_dfnjvNldLT17FBvHLG0MIktBKTKyE0utkbVY5XmYy2TF4XXNuqrDTnBAFJNfvvMsDpmQ0kd3_FgOIX9qV=s10000",
+   "amenities": [
+    "Free Wi-Fi",
+    "Air conditioning",
+    "Airport shuttle",
+    "Accessible"
+   ],
+   "zone": "centro",
+   "refundable": true,
+   "refundable_total": 1029,
+   "first_seen": "2026-11-17T07:16:12Z",
+   "last_seen": "2026-12-19T21:21:15Z",
+   "available": true,
+   "misses": 0,
+   "history": [
+    {
+     "d": "2026-11-17",
+     "total": 825
+    },
+    {
+     "d": "2026-11-18",
+     "total": 926
+    },
+    {
+     "d": "2026-11-19",
+     "total": 826
+    },
+    {
+     "d": "2026-11-20",
+     "total": 825
+    },
+    {
+     "d": "2026-11-21",
+     "total": 1013
+    },
+    {
+     "d": "2026-11-22",
+     "total": 810
+    },
+    {
+     "d": "2026-11-23",
+     "total": 826
+    },
+    {
+     "d": "2026-11-24",
+     "total": 825
+    },
+    {
+     "d": "2026-11-25",
+     "total": 826
+    },
+    {
+     "d": "2026-11-26",
+     "total": 940
+    },
+    {
+     "d": "2026-11-27",
+     "total": 895
+    },
+    {
+     "d": "2026-11-28",
+     "total": 795
+    },
+    {
+     "d": "2026-11-29",
+     "total": 825
+    },
+    {
+     "d": "2026-11-30",
+     "total": 794
+    },
+    {
+     "d": "2026-12-01",
+     "total": 794
+    },
+    {
+     "d": "2026-12-02",
+     "total": 811
+    },
+    {
+     "d": "2026-12-03",
+     "total": 794
+    },
+    {
+     "d": "2026-12-04",
+     "total": 1024
+    },
+    {
+     "d": "2026-12-05",
+     "total": 810
+    },
+    {
+     "d": "2026-12-06",
+     "total": 795
+    },
+    {
+     "d": "2026-12-07",
+     "total": 795
+    },
+    {
+     "d": "2026-12-08",
+     "total": 785
+    },
+    {
+     "d": "2026-12-09",
+     "total": 1034
+    },
+    {
+     "d": "2026-12-10",
+     "total": 788
+    },
+    {
+     "d": "2026-12-11",
+     "total": 790
+    },
+    {
+     "d": "2026-12-12",
+     "total": 792
+    },
+    {
+     "d": "2026-12-13",
+     "total": 787
+    },
+    {
+     "d": "2026-12-14",
+     "total": 787
+    },
+    {
+     "d": "2026-12-15",
+     "total": 787
+    },
+    {
+     "d": "2026-12-16",
+     "total": 789
+    },
+    {
+     "d": "2026-12-17",
+     "total": 801
+    },
+    {
+     "d": "2026-12-18",
+     "total": 805
+    },
+    {
+     "d": "2026-12-19",
+     "total": 786
+    }
+   ],
+   "min_total": 785,
+   "change": -19,
+   "badge": "drop",
+   "badge_at": "2026-12-19T21:21:15Z"
+  },
+  {
    "id": "dell-opera",
    "token": "ChgIvOjp0umk0Oa7ARoLL2cvMXYza2dibGgQAQ",
    "name": "Hotel dell'Opera",
@@ -1340,7 +1718,7 @@
    "first_seen": "2026-11-17T07:16:12Z",
    "last_seen": "2026-12-19T12:22:35Z",
    "available": true,
-   "misses": 0,
+   "misses": 1,
    "history": [
     {
      "d": "2026-11-17",
@@ -1477,254 +1855,6 @@
    "badge_at": "2026-12-19T12:22:35Z"
   },
   {
-   "id": "palazzo-pianca",
-   "token": "ChkIs47biNj1kaINGg0vZy8xMXE4dnFmeTc2EAE",
-   "name": "PALAZZO PIANCA",
-   "lat": 45.4320936,
-   "lon": 12.3328679,
-   "stars": null,
-   "rating": 4.3,
-   "reviews": 191,
-   "total": 798,
-   "per_night": 266,
-   "link": "https://www.palazzopianca.com/",
-   "image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiqlVGdMb89FPBNb47tfO9I49ih-ge2y-Q6LHE2xaXUes8f7HBh0FN6VaKMxSNSg_KNSrF2WbWl1-STkJQiwknEF70BQTxRYSnnRRQ30yYOOGyfLq_0d5o-hzizFQJdAKxBvu0=s10000",
-   "amenities": [
-    "Free Wi-Fi",
-    "Air conditioning",
-    "Pet-friendly",
-    "Kitchen in some rooms",
-    "Kid-friendly",
-    "Smoke-free property"
-   ],
-   "zone": "centro",
-   "refundable": true,
-   "refundable_total": 790,
-   "first_seen": "2026-11-17T07:16:12Z",
-   "last_seen": "2026-12-18T22:01:12Z",
-   "available": true,
-   "misses": 1,
-   "history": [
-    {
-     "d": "2026-11-17",
-     "total": 670
-    },
-    {
-     "d": "2026-11-18",
-     "total": 670
-    },
-    {
-     "d": "2026-11-23",
-     "total": 844
-    },
-    {
-     "d": "2026-11-25",
-     "total": 827
-    },
-    {
-     "d": "2026-11-28",
-     "total": 876
-    },
-    {
-     "d": "2026-12-05",
-     "total": 799
-    },
-    {
-     "d": "2026-12-06",
-     "total": 799
-    },
-    {
-     "d": "2026-12-09",
-     "total": 769
-    },
-    {
-     "d": "2026-12-10",
-     "total": 783
-    },
-    {
-     "d": "2026-12-13",
-     "total": 798
-    },
-    {
-     "d": "2026-12-15",
-     "total": 813
-    },
-    {
-     "d": "2026-12-18",
-     "total": 798
-    }
-   ],
-   "min_total": 670,
-   "change": 0,
-   "badge": "back",
-   "badge_at": "2026-12-18T22:01:12Z"
-  },
-  {
-   "id": "rosa-salva",
-   "token": "ChoIyufI247g3-PZARoNL2cvMTFrd3RtZjUwOBAB",
-   "name": "Rosa Salva Hotel",
-   "lat": 45.435204899999995,
-   "lon": 12.337796899999999,
-   "stars": 3,
-   "rating": 4.8,
-   "reviews": 711,
-   "total": 805,
-   "per_night": 268,
-   "link": "http://www.rosasalvahotel.it/?utm_source=google&utm_medium=organic&utm_campaign=GoogleMyBusiness",
-   "image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhpZpdRM89EoBoCWsoQzVXnySL7iZmabiHJ6V9YHchwvLWJ3aUgUA_dfnjvNldLT17FBvHLG0MIktBKTKyE0utkbVY5XmYy2TF4XXNuqrDTnBAFJNfvvMsDpmQ0kd3_FgOIX9qV=s10000",
-   "amenities": [
-    "Free Wi-Fi",
-    "Air conditioning",
-    "Airport shuttle",
-    "Accessible"
-   ],
-   "zone": "centro",
-   "refundable": true,
-   "refundable_total": 1029,
-   "first_seen": "2026-11-17T07:16:12Z",
-   "last_seen": "2026-12-19T12:22:35Z",
-   "available": true,
-   "misses": 0,
-   "history": [
-    {
-     "d": "2026-11-17",
-     "total": 825
-    },
-    {
-     "d": "2026-11-18",
-     "total": 926
-    },
-    {
-     "d": "2026-11-19",
-     "total": 826
-    },
-    {
-     "d": "2026-11-20",
-     "total": 825
-    },
-    {
-     "d": "2026-11-21",
-     "total": 1013
-    },
-    {
-     "d": "2026-11-22",
-     "total": 810
-    },
-    {
-     "d": "2026-11-23",
-     "total": 826
-    },
-    {
-     "d": "2026-11-24",
-     "total": 825
-    },
-    {
-     "d": "2026-11-25",
-     "total": 826
-    },
-    {
-     "d": "2026-11-26",
-     "total": 940
-    },
-    {
-     "d": "2026-11-27",
-     "total": 895
-    },
-    {
-     "d": "2026-11-28",
-     "total": 795
-    },
-    {
-     "d": "2026-11-29",
-     "total": 825
-    },
-    {
-     "d": "2026-11-30",
-     "total": 794
-    },
-    {
-     "d": "2026-12-01",
-     "total": 794
-    },
-    {
-     "d": "2026-12-02",
-     "total": 811
-    },
-    {
-     "d": "2026-12-03",
-     "total": 794
-    },
-    {
-     "d": "2026-12-04",
-     "total": 1024
-    },
-    {
-     "d": "2026-12-05",
-     "total": 810
-    },
-    {
-     "d": "2026-12-06",
-     "total": 795
-    },
-    {
-     "d": "2026-12-07",
-     "total": 795
-    },
-    {
-     "d": "2026-12-08",
-     "total": 785
-    },
-    {
-     "d": "2026-12-09",
-     "total": 1034
-    },
-    {
-     "d": "2026-12-10",
-     "total": 788
-    },
-    {
-     "d": "2026-12-11",
-     "total": 790
-    },
-    {
-     "d": "2026-12-12",
-     "total": 792
-    },
-    {
-     "d": "2026-12-13",
-     "total": 787
-    },
-    {
-     "d": "2026-12-14",
-     "total": 787
-    },
-    {
-     "d": "2026-12-15",
-     "total": 787
-    },
-    {
-     "d": "2026-12-16",
-     "total": 789
-    },
-    {
-     "d": "2026-12-17",
-     "total": 801
-    },
-    {
-     "d": "2026-12-18",
-     "total": 805
-    },
-    {
-     "d": "2026-12-19",
-     "total": 805
-    }
-   ],
-   "min_total": 785,
-   "change": 4,
-   "badge": "up",
-   "badge_at": "2026-12-18T12:54:57Z"
-  },
-  {
    "id": "san-marco",
    "token": "CgsI0q2GvZGb5uiLARAB",
    "name": "Albergo San Marco",
@@ -1750,7 +1880,7 @@
    "first_seen": "2026-11-17T16:08:32Z",
    "last_seen": "2026-12-19T12:22:35Z",
    "available": true,
-   "misses": 0,
+   "misses": 1,
    "history": [
     {
      "d": "2026-11-17",
@@ -1871,22 +2001,22 @@
    "stars": 3,
    "rating": 4.4,
    "reviews": 1215,
-   "total": 828,
-   "per_night": 276,
-   "link": "https://www.google.com/aclk?sa=l&ai=DChsSEwjIwPGr-t2YAxXLK2gBHc-lH5gYACICCAEQBxoCb2E&co=1&gclid=EAIaIQobChMIyMDxq_rdmAMVyytoAR3PpR-YEA0YCSABEgLSsvD_BwE&cid=CAAS0wHkaEEqlCRT-TUeQgbVivkxw9xA03r48WjH5ibuEtQiOgA2fKTpLrU1-oeA9JNsz3ISzxjHLoREDl79_a0DDRYsOI8PEHwrA_L8e2cc-QgivHWpWUWF4u0XhF5ato378FeUP5ACMsUx_rlIqn3PeQGcchFjidX79qqJiwb6npnUJAgnFKQY3oNo6audGFEbE62XK8fi2b3A5wWWfvpTb825rCNYgXxJdKOwl_UAeds8v96eXMFZyZPCFTTYi1rDmmgoIhnbAwTCQe4itkqzoXDbmFmz&sig=AOD64_0g4gIaID-EmIaUn1mhVci-zWr0IQ&adurl=",
+   "total": 831,
+   "per_night": 277,
+   "link": "https://www.google.com/aclk?sa=l&ai=DChsSEwjNpsqjs-CYAxUU4VoEHTf6L6gYACICCAEQARoCd2Y&co=1&gclid=EAIaIQobChMIzabKo7PgmAMVFOFaBB03-i-oEA0YCCABEgJwVvD_BwE&sig=AOD64_3MzzHyOSFoeU5sOIgHzTVjB7-R_Q&adurl=",
    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQa1bXkfjh9C9KQ8UPc41vI8L5SzTVZTVCoCBQRofLfzNADcg&s=10",
    "amenities": [
     "Free Wi-Fi",
     "Wi-Fi"
    ],
-   "source": "Hoteles.com",
+   "source": "Hotels.com",
    "zone": "centro",
    "refundable": true,
    "refundable_total": 734,
    "first_seen": "2026-11-18T00:58:42Z",
-   "last_seen": "2026-12-18T22:01:12Z",
+   "last_seen": "2026-12-19T21:21:15Z",
    "available": true,
-   "misses": 1,
+   "misses": 0,
    "history": [
     {
      "d": "2026-11-18",
@@ -1991,12 +2121,16 @@
     {
      "d": "2026-12-18",
      "total": 828
+    },
+    {
+     "d": "2026-12-19",
+     "total": 831
     }
    ],
    "min_total": 582,
-   "change": -6,
-   "badge": "drop",
-   "badge_at": "2026-12-18T22:01:12Z"
+   "change": 3,
+   "badge": "up",
+   "badge_at": "2026-12-19T21:21:15Z"
   },
   {
    "id": "ruzzini-palace",
@@ -2025,7 +2159,7 @@
    "refundable": true,
    "refundable_total": 1481,
    "first_seen": "2026-11-17T07:16:12Z",
-   "last_seen": "2026-12-19T12:22:35Z",
+   "last_seen": "2026-12-19T21:21:15Z",
    "available": true,
    "misses": 0,
    "history": [
@@ -2168,142 +2302,6 @@
    "badge_at": "2026-12-19T12:22:35Z"
   },
   {
-   "id": "antico-doge",
-   "token": "ChkIoob4v6GxgPoVGg0vZy8xMWMwcm5icjR5EAE",
-   "name": "Hotel Antico Doge",
-   "lat": 45.4399993,
-   "lon": 12.336551,
-   "stars": 3,
-   "rating": 4.5,
-   "reviews": 400,
-   "total": 840,
-   "per_night": 280,
-   "link": "https://www.anticodoge.com/?utm_source=google&utm_medium=organic&utm_campaign=GoogleMyBusiness",
-   "image": "https://photos.hotelbeds.com/giata/original/21/213212/213212a_hb_a_056.jpg",
-   "amenities": [
-    "Free breakfast",
-    "Free Wi-Fi",
-    "Parking",
-    "Air conditioning",
-    "Full-service laundry",
-    "Kid-friendly",
-    "Smoke-free property"
-   ],
-   "zone": "centro",
-   "refundable": true,
-   "refundable_total": 1155,
-   "first_seen": "2026-11-17T07:16:12Z",
-   "last_seen": "2026-12-18T22:01:12Z",
-   "available": true,
-   "misses": 1,
-   "history": [
-    {
-     "d": "2026-11-17",
-     "total": 883
-    },
-    {
-     "d": "2026-11-18",
-     "total": 1086
-    },
-    {
-     "d": "2026-11-19",
-     "total": 856
-    },
-    {
-     "d": "2026-11-20",
-     "total": 855
-    },
-    {
-     "d": "2026-11-21",
-     "total": 1092
-    },
-    {
-     "d": "2026-11-22",
-     "total": 1059
-    },
-    {
-     "d": "2026-11-25",
-     "total": 1200
-    },
-    {
-     "d": "2026-11-26",
-     "total": 857
-    },
-    {
-     "d": "2026-11-28",
-     "total": 846
-    },
-    {
-     "d": "2026-11-30",
-     "total": 868
-    },
-    {
-     "d": "2026-12-01",
-     "total": 868
-    },
-    {
-     "d": "2026-12-02",
-     "total": 865
-    },
-    {
-     "d": "2026-12-03",
-     "total": 859
-    },
-    {
-     "d": "2026-12-05",
-     "total": 822
-    },
-    {
-     "d": "2026-12-06",
-     "total": 841
-    },
-    {
-     "d": "2026-12-07",
-     "total": 924
-    },
-    {
-     "d": "2026-12-08",
-     "total": 933
-    },
-    {
-     "d": "2026-12-09",
-     "total": 840
-    },
-    {
-     "d": "2026-12-11",
-     "total": 840
-    },
-    {
-     "d": "2026-12-12",
-     "total": 871
-    },
-    {
-     "d": "2026-12-13",
-     "total": 838
-    },
-    {
-     "d": "2026-12-14",
-     "total": 852
-    },
-    {
-     "d": "2026-12-15",
-     "total": 1071
-    },
-    {
-     "d": "2026-12-17",
-     "total": 881
-    },
-    {
-     "d": "2026-12-18",
-     "total": 840
-    }
-   ],
-   "min_total": 822,
-   "change": -2,
-   "badge": "drop",
-   "badge_at": "2026-12-18T22:01:12Z"
-  },
-  {
    "id": "cavalletto-doge-orseolo",
    "token": "ChgIrIrppYugi7WVARoLL2cvMXRnZ21oM3cQAQ",
    "name": "Hotel Cavalletto & Doge Orseolo",
@@ -2332,7 +2330,7 @@
    "first_seen": "2026-11-18T00:58:42Z",
    "last_seen": "2026-12-19T12:22:35Z",
    "available": true,
-   "misses": 0,
+   "misses": 1,
    "history": [
     {
      "d": "2026-11-18",
@@ -2436,7 +2434,7 @@
    "first_seen": "2026-11-18T15:44:57Z",
    "last_seen": "2026-12-19T12:22:35Z",
    "available": true,
-   "misses": 0,
+   "misses": 1,
    "history": [
     {
      "d": "2026-11-18",
@@ -2489,97 +2487,144 @@
    "badge_at": "2026-12-19T12:22:35Z"
   },
   {
-   "id": "santo-stefano",
-   "token": "ChgIqI2pg_agusr2ARoLL2cvMXYzZ3FyajgQAQ",
-   "name": "Hotel Santo Stefano",
-   "lat": 45.4335753,
-   "lon": 12.330374599999999,
+   "id": "antico-doge",
+   "token": "ChkIoob4v6GxgPoVGg0vZy8xMWMwcm5icjR5EAE",
+   "name": "Hotel Antico Doge",
+   "lat": 45.4399993,
+   "lon": 12.336551,
    "stars": 3,
-   "rating": 4.4,
-   "reviews": 241,
-   "total": 869,
-   "per_night": 290,
-   "link": "http://www.hotelsantostefanovenezia.com/",
-   "image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgeFOmfszyMrNhjlzFxPMhIb6lNjAI-YFd0Zi4QC9KWsStNUtyCwyCADsL4HfRjs7H2_z_UecCY7OcJEmYxZu2IcXdqEWDIp4xB_nAZ5DJMHqZ9LgUL83UtRhKFdBu-K029gfwLsw=s10000",
+   "rating": 4.5,
+   "reviews": 400,
+   "total": 868,
+   "per_night": 289,
+   "link": "https://www.anticodoge.com/?utm_source=google&utm_medium=organic&utm_campaign=GoogleMyBusiness",
+   "image": "https://photos.hotelbeds.com/giata/original/21/213212/213212a_hb_a_056.jpg",
    "amenities": [
     "Free breakfast",
     "Free Wi-Fi",
     "Parking",
     "Air conditioning",
-    "Pet-friendly",
-    "Restaurant",
-    "Airport shuttle",
-    "Kid-friendly"
+    "Full-service laundry",
+    "Kid-friendly",
+    "Smoke-free property"
    ],
    "zone": "centro",
    "refundable": true,
-   "refundable_total": 974,
-   "first_seen": "2026-11-19T00:24:05Z",
-   "last_seen": "2026-12-18T22:01:12Z",
+   "refundable_total": 1155,
+   "first_seen": "2026-11-17T07:16:12Z",
+   "last_seen": "2026-12-19T21:21:15Z",
    "available": true,
-   "misses": 1,
+   "misses": 0,
    "history": [
     {
+     "d": "2026-11-17",
+     "total": 883
+    },
+    {
+     "d": "2026-11-18",
+     "total": 1086
+    },
+    {
      "d": "2026-11-19",
-     "total": 804
+     "total": 856
     },
     {
      "d": "2026-11-20",
-     "total": 761
+     "total": 855
     },
     {
      "d": "2026-11-21",
-     "total": 758
+     "total": 1092
     },
     {
      "d": "2026-11-22",
-     "total": 769
-    },
-    {
-     "d": "2026-11-23",
-     "total": 762
+     "total": 1059
     },
     {
      "d": "2026-11-25",
-     "total": 738
+     "total": 1200
+    },
+    {
+     "d": "2026-11-26",
+     "total": 857
     },
     {
      "d": "2026-11-28",
-     "total": 848
+     "total": 846
     },
     {
      "d": "2026-11-30",
-     "total": 873
+     "total": 868
     },
     {
      "d": "2026-12-01",
-     "total": 850
+     "total": 868
+    },
+    {
+     "d": "2026-12-02",
+     "total": 865
+    },
+    {
+     "d": "2026-12-03",
+     "total": 859
     },
     {
      "d": "2026-12-05",
-     "total": 840
+     "total": 822
+    },
+    {
+     "d": "2026-12-06",
+     "total": 841
     },
     {
      "d": "2026-12-07",
+     "total": 924
+    },
+    {
+     "d": "2026-12-08",
+     "total": 933
+    },
+    {
+     "d": "2026-12-09",
      "total": 840
     },
     {
      "d": "2026-12-11",
-     "total": 849
+     "total": 840
+    },
+    {
+     "d": "2026-12-12",
+     "total": 871
+    },
+    {
+     "d": "2026-12-13",
+     "total": 838
+    },
+    {
+     "d": "2026-12-14",
+     "total": 852
     },
     {
      "d": "2026-12-15",
-     "total": 848
+     "total": 1071
+    },
+    {
+     "d": "2026-12-17",
+     "total": 881
     },
     {
      "d": "2026-12-18",
-     "total": 869
+     "total": 840
+    },
+    {
+     "d": "2026-12-19",
+     "total": 868
     }
    ],
-   "min_total": 738,
-   "change": 0,
-   "badge": "back",
-   "badge_at": "2026-12-18T22:01:12Z"
+   "min_total": 822,
+   "change": 28,
+   "badge": "up",
+   "badge_at": "2026-12-19T21:21:15Z"
   },
   {
    "id": "leone",
@@ -2592,18 +2637,18 @@
    "reviews": 376,
    "total": 870,
    "per_night": 290,
-   "link": "https://www.google.com/aclk?sa=l&ai=DChsSEwi0ut_wut-YAxVpSUgAHQjnNIYYACICCAEQCxoCY2U&co=1&ase=2&gclid=EAIaIQobChMItLrf8LrfmAMVaUlIAB0I5zSGEA0YBiABEgJDcfD_BwE&cid=CAASuwHkaPy948eR_HuR8xxkecADUOSre0EeWCEyJyoMGGHbE1cXPaQELLOhDf1UefpHAO7yV8wboDtCL1YZ80SdCjSyptP3ci8jjZkknHvU0eNWWvlW6T3bY_ehFQuSIR864pwjfaIWdoEpb7SiRrxppR2ZkbMVYrStTUPPyX6s-nXFoYCsBtbTaJ8Ekr93d-a_mDhWgs5FKJiqh9FZj-X2yZfVcBQ8bme-yObLpBMtLWWBMCohEVJgj9-I3e0A&category=acrcp_v1_48&sig=AOD64_0HGi-BX2d5IBAexx15CZXHtshK0g&adurl=",
+   "link": "https://www.google.com/aclk?sa=l&ai=DChsSEwjNpsqjs-CYAxUU4VoEHTf6L6gYACICCAEQDxoCd2Y&co=1&gclid=EAIaIQobChMIzabKo7PgmAMVFOFaBB03-i-oEA0YBiABEgJMNfD_BwE&sig=AOD64_1OjgcBmeRS0Jv0wA4gpFusW8ZObg&adurl=",
    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3oSmNo_PiLNmsRgZvXdwdh96PKo8Tq6bVJCO1yh93x8HCpA&s=10",
    "amenities": [
     "Pet-friendly",
     "Free Wi-Fi"
    ],
-   "source": "Hoteis.com",
+   "source": "Expedia.co.uk",
    "zone": "centro",
    "refundable": null,
    "refundable_total": null,
    "first_seen": "2026-12-03T07:37:20Z",
-   "last_seen": "2026-12-19T12:22:35Z",
+   "last_seen": "2026-12-19T21:21:15Z",
    "available": true,
    "misses": 0,
    "history": [
@@ -2646,6 +2691,126 @@
    "badge_at": "2026-12-19T12:22:35Z"
   },
   {
+   "id": "montecarlo",
+   "token": "CgsIprqHq86TgKDwARAB",
+   "name": "Hotel Montecarlo",
+   "lat": 45.435617,
+   "lon": 12.339186000000002,
+   "stars": 3,
+   "rating": 4.5,
+   "reviews": 1535,
+   "total": 903,
+   "per_night": 301,
+   "link": "https://www.google.com/aclk?sa=l&ai=DChsSEwjNpsqjs-CYAxUU4VoEHTf6L6gYACICCAEQERoCd2Y&co=1&gclid=EAIaIQobChMIzabKo7PgmAMVFOFaBB03-i-oEA0YASABEgKU4_D_BwE&sig=AOD64_1iGY6NLggclRPXCtg_CEMzTw-ANA&adurl=",
+   "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvrJagb7NjF0tTvdv2FonUfTapeAILHQZQr4wd0rDvnvwqJw&s=10",
+   "amenities": [
+    "Pet-friendly",
+    "Parking",
+    "Free Wi-Fi",
+    "Free breakfast"
+   ],
+   "source": "Booking.com",
+   "zone": "centro",
+   "refundable": null,
+   "refundable_total": null,
+   "first_seen": "2026-11-18T00:58:42Z",
+   "last_seen": "2026-12-19T21:21:15Z",
+   "available": true,
+   "misses": 0,
+   "history": [
+    {
+     "d": "2026-11-18",
+     "total": 903
+    },
+    {
+     "d": "2026-11-28",
+     "total": 870
+    },
+    {
+     "d": "2026-12-03",
+     "total": 825
+    },
+    {
+     "d": "2026-12-08",
+     "total": 879
+    },
+    {
+     "d": "2026-12-10",
+     "total": 903
+    },
+    {
+     "d": "2026-12-11",
+     "total": 903
+    },
+    {
+     "d": "2026-12-12",
+     "total": 903
+    },
+    {
+     "d": "2026-12-14",
+     "total": 903
+    },
+    {
+     "d": "2026-12-16",
+     "total": 903
+    },
+    {
+     "d": "2026-12-19",
+     "total": 903
+    }
+   ],
+   "min_total": 825,
+   "change": 0,
+   "badge": "back",
+   "badge_at": "2026-12-19T21:21:15Z"
+  },
+  {
+   "id": "principe",
+   "token": "CgoI16zR2MHhhPBLEAE",
+   "name": "Hotel Principe",
+   "lat": 45.442097,
+   "lon": 12.323547999999999,
+   "stars": 4,
+   "rating": 4.1,
+   "reviews": 2640,
+   "total": 933,
+   "per_night": 311,
+   "link": "https://www.google.com/aclk?sa=l&ai=DChsSEwjNpsqjs-CYAxUU4VoEHTf6L6gYACICCAEQAxoCd2Y&co=1&gclid=EAIaIQobChMIzabKo7PgmAMVFOFaBB03-i-oEA0YCSABEgLah_D_BwE&sig=AOD64_1cq97xS_sKkNIP2UcL5FtE4e_qew&adurl=",
+   "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWDB2zRhyGvry2QS9e5Un1Bys3owr6GAMImSl6nGDA4T0DrA&s=10",
+   "amenities": [
+    "Parking",
+    "Free Wi-Fi",
+    "Wi-Fi",
+    "Free breakfast"
+   ],
+   "source": "Hotels.com",
+   "refundable": true,
+   "refundable_total": 933,
+   "zone": "centro",
+   "first_seen": "2026-11-27T16:45:05Z",
+   "last_seen": "2026-12-19T21:21:15Z",
+   "available": true,
+   "misses": 0,
+   "history": [
+    {
+     "d": "2026-11-27",
+     "total": 810
+    },
+    {
+     "d": "2026-12-16",
+     "total": 930
+    },
+    {
+     "d": "2026-12-19",
+     "total": 933
+    }
+   ],
+   "min_total": 810,
+   "change": 0,
+   "badge": "back",
+   "badge_at": "2026-12-19T21:21:15Z"
+  },
+  {
    "id": "saturnia-international",
    "token": "ChkI2fLb_76HmdfyARoML2cvMXoyNjRuZnNmEAE",
    "name": "Hotel Saturnia & International",
@@ -2674,7 +2839,7 @@
    "first_seen": "2026-11-20T00:38:26Z",
    "last_seen": "2026-12-19T12:22:35Z",
    "available": true,
-   "misses": 0,
+   "misses": 1,
    "history": [
     {
      "d": "2026-11-20",
@@ -2719,83 +2884,6 @@
    "badge_at": "2026-12-19T12:22:35Z"
   },
   {
-   "id": "al-theatro-palace",
-   "token": "ChoIrK336bfzmd3SARoNL2cvMTFmMDhweTBzXxAB",
-   "name": "Al Theatro Palace",
-   "lat": 45.434002799999995,
-   "lon": 12.3335142,
-   "stars": 4,
-   "rating": 4.6,
-   "reviews": 363,
-   "total": 982,
-   "per_night": 327,
-   "link": "http://altheatropalace.com/",
-   "image": "https://images.trvl-media.com/lodging/20000000/19650000/19645300/19645282/fdd1d7e3.jpg?impolicy=ccrop&w=1000&h=666&q=medium",
-   "amenities": [
-    "Free breakfast",
-    "Free Wi-Fi",
-    "Parking",
-    "Air conditioning",
-    "Bar",
-    "Restaurant",
-    "Airport shuttle",
-    "Kid-friendly"
-   ],
-   "zone": "centro",
-   "refundable": true,
-   "refundable_total": 1087,
-   "first_seen": "2026-11-20T15:33:04Z",
-   "last_seen": "2026-12-18T22:01:12Z",
-   "available": true,
-   "misses": 1,
-   "history": [
-    {
-     "d": "2026-11-20",
-     "total": 1026
-    },
-    {
-     "d": "2026-11-21",
-     "total": 1024
-    },
-    {
-     "d": "2026-12-07",
-     "total": 979
-    },
-    {
-     "d": "2026-12-08",
-     "total": 979
-    },
-    {
-     "d": "2026-12-09",
-     "total": 1072
-    },
-    {
-     "d": "2026-12-11",
-     "total": 977
-    },
-    {
-     "d": "2026-12-12",
-     "total": 977
-    },
-    {
-     "d": "2026-12-16",
-     "total": 982
-    },
-    {
-     "d": "2026-12-17",
-     "total": 977
-    },
-    {
-     "d": "2026-12-18",
-     "total": 982
-    }
-   ],
-   "min_total": 977,
-   "change": 5,
-   "badge": "up",
-   "badge_at": "2026-12-18T22:01:12Z"
-  },
-  {
    "id": "al-ponte-dei-sospiri",
    "token": "ChgI7ePz4efi4NfJARoLL2cvMXRsdzd4eTgQAQ",
    "name": "Hotel Al Ponte dei Sospiri",
@@ -2804,10 +2892,10 @@
    "stars": 4,
    "rating": 4.5,
    "reviews": 437,
-   "total": 994,
-   "per_night": 331,
+   "total": 977,
+   "per_night": 326,
    "link": "http://www.alpontedeisospiri.it/",
-   "image": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wj9GNsv3peu-XrgfyAmkVFzaE0UcqhLfOiWH5jbCGhSd3y7UgvLpI6ITWG_QOlvdMKV8EElLCXG_eTK8jIrw6mH8UY7t3AJ1FAGODv7UAs9HKEl88tZGo1o5Mmr7ur04XBN3F-s=s10000",
+   "image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhiUxaqLxTYYqltTgBu4Q-uGq4ffeiAakQskOgcOU94p-sbv8UHP1JWQX3LGr2epgqExWN2Kr7B73wx3cBcqsuZ0OmNchEINOpWmpiPcSSPLw0_r4b-s6Ryg6ub1cnoJayv3381=s10000",
    "amenities": [
     "Free breakfast",
     "Free Wi-Fi",
@@ -2822,7 +2910,7 @@
    "refundable": true,
    "refundable_total": 1265,
    "first_seen": "2026-11-17T07:16:12Z",
-   "last_seen": "2026-12-19T12:22:35Z",
+   "last_seen": "2026-12-19T21:21:15Z",
    "available": true,
    "misses": 0,
    "history": [
@@ -2956,13 +3044,13 @@
     },
     {
      "d": "2026-12-19",
-     "total": 994
+     "total": 977
     }
    ],
    "min_total": 897,
-   "change": -66,
+   "change": -17,
    "badge": "drop",
-   "badge_at": "2026-12-19T12:22:35Z"
+   "badge_at": "2026-12-19T21:21:15Z"
   },
   {
    "id": "palazzo-vitturi",
@@ -2991,7 +3079,7 @@
    "refundable": true,
    "refundable_total": 1002,
    "first_seen": "2026-11-17T07:16:12Z",
-   "last_seen": "2026-12-19T12:22:35Z",
+   "last_seen": "2026-12-19T21:21:15Z",
    "available": true,
    "misses": 0,
    "history": [
@@ -3160,7 +3248,7 @@
    "refundable": true,
    "refundable_total": 1153,
    "first_seen": "2026-11-17T07:16:12Z",
-   "last_seen": "2026-12-19T12:22:35Z",
+   "last_seen": "2026-12-19T21:21:15Z",
    "available": true,
    "misses": 0,
    "history": [
@@ -3303,304 +3391,6 @@
    "badge_at": "2026-12-19T12:22:35Z"
   },
   {
-   "id": "suite735-boutique-house",
-   "token": "ChkIkqm_pMG5zIhHGg0vZy8xMWYwMW53YzN0EAE",
-   "name": "Suite735 - Venice Boutique House",
-   "lat": 45.430510500000004,
-   "lon": 12.3296795,
-   "stars": 4,
-   "rating": 4.9,
-   "reviews": 136,
-   "total": 1099,
-   "per_night": 366,
-   "link": "http://www.suite735.com/",
-   "image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjaV2QNXf6Lx34ZGdxdwtj9zljY_zN7ub-mNw1maFqP5kWDyLPSr0XuHSdvlEnMtf-V6tT8qwxb_Ysb6kCGpTUJNuh53gWr2TOlxjlK8Y_QWtzXgEluF5dCWTa1skS2mmJDD_M=s10000",
-   "amenities": [
-    "Breakfast ($)",
-    "Free Wi-Fi",
-    "Air conditioning",
-    "Pet-friendly",
-    "Bar",
-    "Room service",
-    "Kitchen in some rooms",
-    "Airport shuttle"
-   ],
-   "zone": "centro",
-   "refundable": true,
-   "refundable_total": 1201,
-   "first_seen": "2026-11-17T07:16:12Z",
-   "last_seen": "2026-12-18T22:01:12Z",
-   "available": true,
-   "misses": 1,
-   "history": [
-    {
-     "d": "2026-11-17",
-     "total": 1099
-    },
-    {
-     "d": "2026-11-18",
-     "total": 1099
-    },
-    {
-     "d": "2026-11-21",
-     "total": 1099
-    },
-    {
-     "d": "2026-11-22",
-     "total": 1099
-    },
-    {
-     "d": "2026-11-27",
-     "total": 1099
-    },
-    {
-     "d": "2026-11-28",
-     "total": 1099
-    },
-    {
-     "d": "2026-11-29",
-     "total": 1099
-    },
-    {
-     "d": "2026-12-01",
-     "total": 1099
-    },
-    {
-     "d": "2026-12-04",
-     "total": 1099
-    },
-    {
-     "d": "2026-12-06",
-     "total": 1099
-    },
-    {
-     "d": "2026-12-07",
-     "total": 1099
-    },
-    {
-     "d": "2026-12-18",
-     "total": 1099
-    }
-   ],
-   "min_total": 1099,
-   "change": 0,
-   "badge": "back",
-   "badge_at": "2026-12-18T12:54:57Z"
-  },
-  {
-   "id": "becher",
-   "token": "ChgIgYySrsis3_q0ARoLL2cvMXZkNzRycHQQAQ",
-   "name": "Hotel Becher Venice",
-   "lat": 45.434255799999995,
-   "lon": 12.334619199999999,
-   "stars": 3,
-   "rating": 4.8,
-   "reviews": 321,
-   "total": 1108,
-   "per_night": 369,
-   "link": "http://www.hotelbecher.com/",
-   "image": "https://lh3.googleusercontent.com/grass-cs/AL4_8Whzh9bYEHvsTAdb3Wc6VaO71Yff2uri4NnRSE2XdOmuFZaWaZUCYUdPTH0APnQxbrcMF5VLwNn4CSfp59WlC-ASDJbi0MxjbrmEyoO-ODtJBdzJbEeQOS49AqRt5XTwReucZ9NxgA=s10000",
-   "amenities": [
-    "Free breakfast",
-    "Free Wi-Fi",
-    "Parking",
-    "Air conditioning",
-    "Bar",
-    "Restaurant",
-    "Room service",
-    "Airport shuttle"
-   ],
-   "zone": "centro",
-   "refundable": true,
-   "refundable_total": 1368,
-   "first_seen": "2026-11-17T07:16:12Z",
-   "last_seen": "2026-12-18T22:01:12Z",
-   "available": true,
-   "misses": 1,
-   "history": [
-    {
-     "d": "2026-11-17",
-     "total": 1148
-    },
-    {
-     "d": "2026-11-18",
-     "total": 1148
-    },
-    {
-     "d": "2026-11-19",
-     "total": 1140
-    },
-    {
-     "d": "2026-11-20",
-     "total": 1148
-    },
-    {
-     "d": "2026-11-21",
-     "total": 1119
-    },
-    {
-     "d": "2026-11-22",
-     "total": 1143
-    },
-    {
-     "d": "2026-11-23",
-     "total": 1122
-    },
-    {
-     "d": "2026-11-24",
-     "total": 1060
-    },
-    {
-     "d": "2026-11-25",
-     "total": 1130
-    },
-    {
-     "d": "2026-11-26",
-     "total": 1148
-    },
-    {
-     "d": "2026-11-27",
-     "total": 1148
-    },
-    {
-     "d": "2026-11-28",
-     "total": 1094
-    },
-    {
-     "d": "2026-11-29",
-     "total": 1091
-    },
-    {
-     "d": "2026-11-30",
-     "total": 1092
-    },
-    {
-     "d": "2026-12-01",
-     "total": 1075
-    },
-    {
-     "d": "2026-12-02",
-     "total": 1076
-    },
-    {
-     "d": "2026-12-03",
-     "total": 1148
-    },
-    {
-     "d": "2026-12-04",
-     "total": 1148
-    },
-    {
-     "d": "2026-12-05",
-     "total": 1116
-    },
-    {
-     "d": "2026-12-06",
-     "total": 1120
-    },
-    {
-     "d": "2026-12-07",
-     "total": 1096
-    },
-    {
-     "d": "2026-12-08",
-     "total": 1119
-    },
-    {
-     "d": "2026-12-10",
-     "total": 1100
-    },
-    {
-     "d": "2026-12-11",
-     "total": 1094
-    },
-    {
-     "d": "2026-12-13",
-     "total": 1084
-    },
-    {
-     "d": "2026-12-14",
-     "total": 1085
-    },
-    {
-     "d": "2026-12-15",
-     "total": 1083
-    },
-    {
-     "d": "2026-12-17",
-     "total": 1100
-    },
-    {
-     "d": "2026-12-18",
-     "total": 1108
-    }
-   ],
-   "min_total": 1060,
-   "change": 3,
-   "badge": "up",
-   "badge_at": "2026-12-18T22:01:12Z"
-  },
-  {
-   "id": "ca-doro",
-   "token": "CgsIrcGG9oz9_rejARAB",
-   "name": "Hotel Ca’ d’Oro",
-   "lat": 45.441465,
-   "lon": 12.336634,
-   "stars": 3,
-   "rating": 4.5,
-   "reviews": 856,
-   "total": 1194,
-   "per_night": 398,
-   "link": "https://www.google.com/aclk?sa=l&ai=DChsSEwj79L2t-t2YAxXBgVAGHQYCL1UYACICCAEQARoCZGc&co=1&gclid=EAIaIQobChMI-_S9rfrdmAMVwYFQBh0GAi9VEA0YBCABEgJwdPD_BwE&sig=AOD64_3hmRQ5djM5egSpQSfqA5-B8JPsbg&adurl=",
-   "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-wSERlTtp5nEEO9ezsJc65E1UmZ5zza6W1AZQ6DBUF408kw&s=10",
-   "amenities": [
-    "Hot tub",
-    "Free Wi-Fi"
-   ],
-   "source": "Hotels.com",
-   "zone": "centro",
-   "refundable": null,
-   "refundable_total": null,
-   "first_seen": "2026-11-17T16:08:32Z",
-   "last_seen": "2026-12-18T22:01:12Z",
-   "available": true,
-   "misses": 1,
-   "history": [
-    {
-     "d": "2026-11-17",
-     "total": 1233
-    },
-    {
-     "d": "2026-11-30",
-     "total": 1218
-    },
-    {
-     "d": "2026-12-02",
-     "total": 1146
-    },
-    {
-     "d": "2026-12-13",
-     "total": 1239
-    },
-    {
-     "d": "2026-12-16",
-     "total": 1131
-    },
-    {
-     "d": "2026-12-17",
-     "total": 1242
-    },
-    {
-     "d": "2026-12-18",
-     "total": 1194
-    }
-   ],
-   "min_total": 1131,
-   "change": 114,
-   "badge": "up",
-   "badge_at": "2026-12-18T22:01:12Z"
-  },
-  {
    "id": "novecento-boutique",
    "token": "ChgI7KvZgvjF14rVARoLL2cvMXZobHgwYngQAQ",
    "name": "Novecento Boutique Hotel",
@@ -3627,7 +3417,7 @@
    "refundable": true,
    "refundable_total": 1489,
    "first_seen": "2026-11-17T07:16:12Z",
-   "last_seen": "2026-12-19T12:22:35Z",
+   "last_seen": "2026-12-19T21:21:15Z",
    "available": true,
    "misses": 0,
    "history": [
@@ -3776,7 +3566,7 @@
    "reviews": 1495,
    "total": 1242,
    "per_night": 414,
-   "link": "https://www.google.com/aclk?sa=l&ai=DChsSEwi0ut_wut-YAxVpSUgAHQjnNIYYACICCAEQBRoCY2U&co=1&ase=2&gclid=EAIaIQobChMItLrf8LrfmAMVaUlIAB0I5zSGEA0YBCABEgJlF_D_BwE&cid=CAASuwHkaPy948eR_HuR8xxkecADUOSre0EeWCEyJyoMGGHbE1cXPaQELLOhDf1UefpHAO7yV8wboDtCL1YZ80SdCjSyptP3ci8jjZkknHvU0eNWWvlW6T3bY_ehFQuSIR864pwjfaIWdoEpb7SiRrxppR2ZkbMVYrStTUPPyX6s-nXFoYCsBtbTaJ8Ekr93d-a_mDhWgs5FKJiqh9FZj-X2yZfVcBQ8bme-yObLpBMtLWWBMCohEVJgj9-I3e0A&category=acrcp_v1_48&sig=AOD64_3DOvZDOA46hG5OolAVNIrO74h1aw&adurl=",
+   "link": "https://www.google.com/aclk?sa=l&ai=DChsSEwjNpsqjs-CYAxUU4VoEHTf6L6gYACICCAEQCRoCd2Y&co=1&gclid=EAIaIQobChMIzabKo7PgmAMVFOFaBB03-i-oEA0YBCABEgJ9I_D_BwE&sig=AOD64_0iHgJtY5N29txI7mimfNygZD7azA&adurl=",
    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgFoszeADjMeJ9geLYY1xPZKSTJguQhOrPN8Ypwd06vsuZAg&s=10",
    "amenities": [
     "Pet-friendly",
@@ -3789,7 +3579,7 @@
    "refundable": true,
    "refundable_total": 1218,
    "first_seen": "2026-11-18T15:44:57Z",
-   "last_seen": "2026-12-19T12:22:35Z",
+   "last_seen": "2026-12-19T21:21:15Z",
    "available": true,
    "misses": 0,
    "history": [
@@ -3884,89 +3674,60 @@
    "badge_at": "2026-12-19T12:22:35Z"
   },
   {
-   "id": "a-la-commedia",
-   "token": "ChcI3sKPorKGoOwSGgsvZy8xdGs4OXpjNBAB",
-   "name": "Hotel A La Commedia",
-   "lat": 45.436181999999995,
-   "lon": 12.3348179,
-   "stars": 4,
+   "id": "casa-w",
+   "token": "CgoIi6KOjqHM4L0BEAE",
+   "name": "Hotel Casa W",
+   "lat": 45.435916999999996,
+   "lon": 12.326729,
+   "stars": null,
    "rating": 4.8,
-   "reviews": 841,
-   "total": 1270,
-   "per_night": 423,
-   "link": "https://www.commediahotel.com/?utm_source=google&utm_medium=organic&utm_campaign=GoogleMyBusiness",
-   "image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjLxCwku1hWR0eXcyH72A5I5dwldP9tY2E6X6W6jUh9KDg_r3xkBzDh544wiZKXSK-V2dG9HfMvVLMv5NjR93DuFIXdNqLAhMaN-6_idiSRoEVIEg4Kd_xZA_wzw0ZIsij1lj7EA-fWgqQR=s10000",
+   "reviews": 90,
+   "total": 1293,
+   "per_night": 431,
+   "link": "https://www.google.com/aclk?sa=l&ai=DChsSEwiy4rals-CYAxVsl4MHHSvJKFcYACICCAEQDRoCZWY&co=1&gclid=EAIaIQobChMIsuK2pbPgmAMVbJeDBx0ryShXEA0YCSABEgJUqPD_BwE&cid=CAASmAHkaK_QVd14PINwADMwLW1o2wjFcPDPVXGcuzy4_On1Gf7ChXxnssri8EXCEGbOQLxAUkDNiqBXjmX_jisMRHh3PXLTG3RLXKPLTeG2eSbtlEPOicMxb-nMEX2TbqrjzIjOWugpz1wAd2kcwRF1C--TyADNy_9qIrlQ3RKTUOetrODyteJq7iTUGJMay5i9AUvGQJpRBZsKug&sig=AOD64_2Q0zFtzpX4aQ9V8aWzC6PXBIUmQw&adurl=",
+   "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQIE0xS-97-wxGBRquK5x4ETyTbbD_ov_ok6iACW2OXBAuNOQ&s=10",
    "amenities": [
-    "Free breakfast",
     "Free Wi-Fi",
-    "Parking",
-    "Air conditioning",
-    "Pet-friendly",
-    "Bar",
-    "Restaurant",
-    "Room service"
+    "Free breakfast"
    ],
+   "source": "Expedia.co.uk",
    "zone": "centro",
    "refundable": null,
    "refundable_total": null,
-   "first_seen": "2026-11-17T07:16:12Z",
-   "last_seen": "2026-12-18T22:01:12Z",
+   "first_seen": "2026-11-22T23:37:26Z",
+   "last_seen": "2026-12-19T21:21:15Z",
    "available": true,
-   "misses": 1,
+   "misses": 0,
    "history": [
     {
-     "d": "2026-11-17",
-     "total": 1308
+     "d": "2026-11-22",
+     "total": 1221
     },
     {
-     "d": "2026-11-21",
-     "total": 1231
+     "d": "2026-11-23",
+     "total": 1224
     },
     {
-     "d": "2026-11-24",
-     "total": 1243
+     "d": "2026-11-26",
+     "total": 1311
     },
     {
-     "d": "2026-11-27",
-     "total": 1255
+     "d": "2026-12-15",
+     "total": 1302
     },
     {
-     "d": "2026-11-30",
-     "total": 1276
+     "d": "2026-12-16",
+     "total": 1287
     },
     {
-     "d": "2026-12-02",
-     "total": 1264
-    },
-    {
-     "d": "2026-12-03",
-     "total": 1264
-    },
-    {
-     "d": "2026-12-10",
-     "total": 1268
-    },
-    {
-     "d": "2026-12-11",
-     "total": 1297
-    },
-    {
-     "d": "2026-12-13",
-     "total": 1252
-    },
-    {
-     "d": "2026-12-17",
-     "total": 1275
-    },
-    {
-     "d": "2026-12-18",
-     "total": 1270
+     "d": "2026-12-19",
+     "total": 1293
     }
    ],
-   "min_total": 1231,
+   "min_total": 1221,
    "change": 0,
    "badge": "back",
-   "badge_at": "2026-12-18T22:01:12Z"
+   "badge_at": "2026-12-19T21:21:15Z"
   },
   {
    "id": "palazzina-sardi",
@@ -3996,7 +3757,7 @@
    "first_seen": "2026-11-28T01:27:59Z",
    "last_seen": "2026-12-19T12:22:35Z",
    "available": true,
-   "misses": 0,
+   "misses": 1,
    "history": [
     {
      "d": "2026-11-28",
@@ -4043,7 +3804,7 @@
    "reviews": 1446,
    "total": 1437,
    "per_night": 479,
-   "link": "https://www.google.com/aclk?sa=l&ai=DChsSEwi0ut_wut-YAxVpSUgAHQjnNIYYACICCAEQAxoCY2U&co=1&ase=2&gclid=EAIaIQobChMItLrf8LrfmAMVaUlIAB0I5zSGEA0YAiABEgJ1ovD_BwE&cid=CAASuwHkaPy948eR_HuR8xxkecADUOSre0EeWCEyJyoMGGHbE1cXPaQELLOhDf1UefpHAO7yV8wboDtCL1YZ80SdCjSyptP3ci8jjZkknHvU0eNWWvlW6T3bY_ehFQuSIR864pwjfaIWdoEpb7SiRrxppR2ZkbMVYrStTUPPyX6s-nXFoYCsBtbTaJ8Ekr93d-a_mDhWgs5FKJiqh9FZj-X2yZfVcBQ8bme-yObLpBMtLWWBMCohEVJgj9-I3e0A&category=acrcp_v1_48&sig=AOD64_1camqYkTg__j33RudYJeV5t_5wlQ&adurl=",
+   "link": "https://www.google.com/aclk?sa=l&ai=DChsSEwjNpsqjs-CYAxUU4VoEHTf6L6gYACICCAEQCxoCd2Y&co=1&gclid=EAIaIQobChMIzabKo7PgmAMVFOFaBB03-i-oEA0YAyABEgKRAfD_BwE&sig=AOD64_1DXr8f3YTrDmjIhPLKr0PrKTGgEw&adurl=",
    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcShSqtZeEVe7kzUv1vvlVkf7DQD56jxT9LbSyzrkoMFyUtEQw&s=10",
    "amenities": [
     "Free Wi-Fi",
@@ -4054,7 +3815,7 @@
    "refundable_total": 1437,
    "zone": "centro",
    "first_seen": "2026-11-19T00:24:05Z",
-   "last_seen": "2026-12-19T12:22:35Z",
+   "last_seen": "2026-12-19T21:21:15Z",
    "available": true,
    "misses": 0,
    "history": [
@@ -4189,8 +3950,8 @@
    "stars": null,
    "rating": 4.6,
    "reviews": 9,
-   "total": 1534,
-   "per_night": 511,
+   "total": 1504,
+   "per_night": 501,
    "link": "http://venezia-lido-it.book.direct/?utm_source=gmb",
    "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/28/29/e5/97/venezia.jpg?w=1900&h=1400&s=1",
    "amenities": [],
@@ -4198,7 +3959,7 @@
    "refundable": null,
    "refundable_total": null,
    "first_seen": "2026-11-17T07:16:12Z",
-   "last_seen": "2026-12-19T12:22:35Z",
+   "last_seen": "2026-12-19T21:21:15Z",
    "available": true,
    "misses": 0,
    "history": [
@@ -4308,13 +4069,13 @@
     },
     {
      "d": "2026-12-19",
-     "total": 1534
+     "total": 1504
     }
    ],
    "min_total": 1362,
-   "change": 0,
-   "badge": "priced",
-   "badge_at": "2026-12-19T12:22:35Z"
+   "change": -30,
+   "badge": "drop",
+   "badge_at": "2026-12-19T21:21:15Z"
   },
   {
    "id": "villa-orio-beatrice",
@@ -4328,7 +4089,7 @@
    "total": 1767,
    "per_night": 589,
    "link": "https://hoteloriobeatrice.kross.travel/",
-   "image": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wjyhm9RuqrixTMyWec7k7-LZ-_lMbcEq7jOaY5U_Hb3PdPx8cZK0Lp-VRUQ-TvObMi3qjKIODp7b4PHp3wEBtUtcSFpXRvaVJjrCd0lEqFWPkdhgNkf_H_MEKE8BWD0TS2RSx8toLiI4V7p=s10000",
+   "image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiHP6mW6I_acJtUMsiG-pquCubieNw-vqAe3_K0lAvJozWHaumS510suivxkyEA7SjFLzEbIpXF6H4h9eZEm4tJPKvHiPN5lxZ89wNY_JCXoknptfvrOHDU5_HvxZg6g1EbziPkOZeDl9f8=s10000",
    "amenities": [
     "Breakfast ($)",
     "Free Wi-Fi",
@@ -4343,9 +4104,9 @@
    "refundable": null,
    "refundable_total": null,
    "first_seen": "2026-11-17T16:08:32Z",
-   "last_seen": "2026-12-18T22:01:12Z",
+   "last_seen": "2026-12-19T21:21:15Z",
    "available": true,
-   "misses": 1,
+   "misses": 0,
    "history": [
     {
      "d": "2026-11-17",
@@ -4474,9 +4235,49 @@
     {
      "d": "2026-12-18",
      "total": 1767
+    },
+    {
+     "d": "2026-12-19",
+     "total": 1767
     }
    ],
    "min_total": 800,
+   "change": 0,
+   "badge": null,
+   "badge_at": null
+  },
+  {
+   "id": "2000",
+   "token": "ChcI5q6uoMnwocd6GgsvZy8xdl93MTY4eRAB",
+   "name": "Hotel Venezia 2000",
+   "lat": 45.4192566,
+   "lon": 12.379993899999999,
+   "stars": 3,
+   "rating": 4.2,
+   "reviews": 744,
+   "total": null,
+   "per_night": null,
+   "link": "https://thecaesarhotels.com/venezia-2000/",
+   "image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgAJ-Keom4Fg92RqDaqsv4KNTTeCohXfNF47HXgL5r-SsAO07S_E7uK9k-5A0YTOYeItzycrUh1bycCQEGp4AosYPZH8oa_Jx0ZslIB63pIJDpfyy-RUrW0l4FqitakdQ8hs_Xr8w=s10000",
+   "amenities": [
+    "Free breakfast",
+    "Free Wi-Fi",
+    "Free parking",
+    "Hot tub",
+    "Air conditioning",
+    "Pet-friendly",
+    "Beach access",
+    "Bar"
+   ],
+   "zone": "lido",
+   "refundable": null,
+   "refundable_total": null,
+   "first_seen": "2026-11-17T07:16:12Z",
+   "last_seen": "2026-12-19T21:21:15Z",
+   "available": true,
+   "misses": 0,
+   "history": [],
+   "min_total": null,
    "change": 0,
    "badge": null,
    "badge_at": null
@@ -4508,43 +4309,7 @@
    "refundable": null,
    "refundable_total": null,
    "first_seen": "2026-11-17T07:16:12Z",
-   "last_seen": "2026-12-19T12:22:35Z",
-   "available": true,
-   "misses": 0,
-   "history": [],
-   "min_total": null,
-   "change": 0,
-   "badge": null,
-   "badge_at": null
-  },
-  {
-   "id": "2000",
-   "token": "ChcI5q6uoMnwocd6GgsvZy8xdl93MTY4eRAB",
-   "name": "Hotel Venezia 2000",
-   "lat": 45.4192566,
-   "lon": 12.379993899999999,
-   "stars": 3,
-   "rating": 4.2,
-   "reviews": 744,
-   "total": null,
-   "per_night": null,
-   "link": "https://thecaesarhotels.com/venezia-2000/",
-   "image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiU5qKq1gzNqV6eVusrN3HmgKAcCl99FBINjQoJHmP44xutsKCo7xZum61f6JR_iUUl_GklcGqfgPc2zB4VszGKKqHNWLED0UlPPh27tuWbTfxgQUj3tJDFGfrdgYyBt90qafVL=s10000",
-   "amenities": [
-    "Free breakfast",
-    "Free Wi-Fi",
-    "Free parking",
-    "Hot tub",
-    "Air conditioning",
-    "Pet-friendly",
-    "Beach access",
-    "Bar"
-   ],
-   "zone": "lido",
-   "refundable": null,
-   "refundable_total": null,
-   "first_seen": "2026-11-17T07:16:12Z",
-   "last_seen": "2026-12-19T12:22:35Z",
+   "last_seen": "2026-12-19T21:21:15Z",
    "available": true,
    "misses": 0,
    "history": [],
@@ -4580,7 +4345,7 @@
    "refundable": null,
    "refundable_total": null,
    "first_seen": "2026-11-17T07:16:12Z",
-   "last_seen": "2026-12-19T12:22:35Z",
+   "last_seen": "2026-12-19T21:21:15Z",
    "available": true,
    "misses": 0,
    "history": [],
@@ -4616,7 +4381,7 @@
    "refundable": null,
    "refundable_total": null,
    "first_seen": "2026-11-17T07:16:12Z",
-   "last_seen": "2026-12-19T12:22:35Z",
+   "last_seen": "2026-12-19T21:21:15Z",
    "available": true,
    "misses": 0,
    "history": [],
@@ -4652,7 +4417,7 @@
    "refundable": null,
    "refundable_total": null,
    "first_seen": "2026-11-17T07:16:12Z",
-   "last_seen": "2026-12-19T12:22:35Z",
+   "last_seen": "2026-12-19T21:21:15Z",
    "available": true,
    "misses": 0,
    "history": [],
@@ -4688,7 +4453,7 @@
    "refundable": null,
    "refundable_total": null,
    "first_seen": "2026-11-17T07:16:12Z",
-   "last_seen": "2026-12-19T12:22:35Z",
+   "last_seen": "2026-12-19T21:21:15Z",
    "available": true,
    "misses": 0,
    "history": [],
@@ -4724,7 +4489,7 @@
    "refundable": null,
    "refundable_total": null,
    "first_seen": "2026-11-17T07:16:12Z",
-   "last_seen": "2026-12-19T12:22:35Z",
+   "last_seen": "2026-12-19T21:21:15Z",
    "available": true,
    "misses": 0,
    "history": [],
@@ -4760,7 +4525,7 @@
    "refundable": null,
    "refundable_total": null,
    "first_seen": "2026-11-17T07:16:12Z",
-   "last_seen": "2026-12-19T12:22:35Z",
+   "last_seen": "2026-12-19T21:21:15Z",
    "available": true,
    "misses": 0,
    "history": [],
@@ -4796,7 +4561,7 @@
    "refundable": null,
    "refundable_total": null,
    "first_seen": "2026-11-17T07:16:12Z",
-   "last_seen": "2026-12-19T12:22:35Z",
+   "last_seen": "2026-12-19T21:21:15Z",
    "available": true,
    "misses": 0,
    "history": [],
@@ -4806,33 +4571,33 @@
    "badge_at": null
   },
   {
-   "id": "belvedere-dal-1857",
-   "token": "ChgI973X__GhxqxdGgwvZy8xMnFmZG5waDQQAQ",
-   "name": "Hotel Belvedere dal 1857",
-   "lat": 45.4175282,
-   "lon": 12.369176500000002,
-   "stars": 3,
-   "rating": 4.3,
-   "reviews": 245,
+   "id": "relais-alberti",
+   "token": "ChoIkZXC2t_NidT-ARoNL2cvMTFkeXd4andzNhAB",
+   "name": "Relais Alberti",
+   "lat": 45.3726426,
+   "lon": 12.338044499999999,
+   "stars": 4,
+   "rating": 4.6,
+   "reviews": 127,
    "total": null,
    "per_night": null,
-   "link": "http://www.belvedere-venezia.com/",
-   "image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiRo0vXNEdeZ219CmNOevi2kFPZHfrDRl6NAJMQltYHsQEnOVKJS1fhI5jX_0YB1EPFNI2xgGp0v7_b9t7BdycE6uxuAQsfg15DCK7PVg2l_bn_QCTbdx1EIYDnEtZpUiWPBmxL1Q=s10000",
+   "link": "http://www.relaisalberti.com/",
+   "image": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wi4qN2aZzVI8MKMlwREdI85xCxEqtc-tmAKRZrsOYIXLNtlVUAuDKBwrTGlzLZR5r1iMUlGw2K_eu9xnH6xakJG1I_A6UGvZGd1mYvwyPLK4Yd7ypBvyWqrfBuj9RatNcINjl7ndPIJOps=s10000",
    "amenities": [
     "Free breakfast",
     "Free Wi-Fi",
-    "Free parking",
+    "Parking",
     "Air conditioning",
     "Pet-friendly",
     "Bar",
     "Restaurant",
-    "Kid-friendly"
+    "Airport shuttle"
    ],
    "zone": "lido",
    "refundable": null,
    "refundable_total": null,
    "first_seen": "2026-11-17T07:16:12Z",
-   "last_seen": "2026-12-19T12:22:35Z",
+   "last_seen": "2026-12-19T21:21:15Z",
    "available": true,
    "misses": 0,
    "history": [],
@@ -4867,7 +4632,7 @@
    "refundable": null,
    "refundable_total": null,
    "first_seen": "2026-11-17T07:16:12Z",
-   "last_seen": "2026-12-19T12:22:35Z",
+   "last_seen": "2026-12-19T21:21:15Z",
    "available": true,
    "misses": 0,
    "history": [],
@@ -4877,33 +4642,68 @@
    "badge_at": null
   },
   {
-   "id": "relais-alberti",
-   "token": "ChoIkZXC2t_NidT-ARoNL2cvMTFkeXd4andzNhAB",
-   "name": "Relais Alberti",
-   "lat": 45.3726426,
-   "lon": 12.338044499999999,
+   "id": "villa-ines",
+   "token": "ChcI6bfP-pXu9tsFGgsvZy8xdGdwcmc5dBAB",
+   "name": "Villa Ines",
+   "lat": 45.4133491,
+   "lon": 12.3709043,
    "stars": 4,
-   "rating": 4.6,
-   "reviews": 127,
+   "rating": 4.8,
+   "reviews": 93,
    "total": null,
    "per_night": null,
-   "link": "http://www.relaisalberti.com/",
-   "image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhYIswWiCnc-yFh4W3kOoNHudbU789GW-xIREhNzMpKwbMrIPPlSZsozqnHnRsVCnZUT0TJ9IK3VgC-VDFBb0qUAAgU-0-htAThntUPMhj99oqr9UxBmIkW1elTGlCR3TWv1Ssh=s10000",
+   "link": "http://www.villa-ines.com/",
+   "image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhlFHvA5Cgu66uKyRFkvCg75K4XMlbH6rRgRicsPbneaF1wQ9IyqeLTwjGuCSrSfwQ_rvbOnCJtKJSEhlU6idbG28a3MGET-mh8FsxUmL65pB4YLUgnSVKimrIkBFiiycfaOmk3kg=s10000",
    "amenities": [
     "Free breakfast",
     "Free Wi-Fi",
-    "Parking",
+    "Free parking",
     "Air conditioning",
     "Pet-friendly",
-    "Bar",
-    "Restaurant",
-    "Airport shuttle"
+    "Kid-friendly",
+    "Smoke-free property"
    ],
    "zone": "lido",
    "refundable": null,
    "refundable_total": null,
    "first_seen": "2026-11-17T07:16:12Z",
-   "last_seen": "2026-12-19T12:22:35Z",
+   "last_seen": "2026-12-19T21:21:15Z",
+   "available": true,
+   "misses": 0,
+   "history": [],
+   "min_total": null,
+   "change": 0,
+   "badge": null,
+   "badge_at": null
+  },
+  {
+   "id": "biasutti",
+   "token": "ChcI2amGsfSFo5woGgsvZy8xdm1yMDZ2XxAB",
+   "name": "Biasutti Hotel",
+   "lat": 45.41484560000001,
+   "lon": 12.371427899999999,
+   "stars": 4,
+   "rating": 4.2,
+   "reviews": 354,
+   "total": null,
+   "per_night": null,
+   "link": "http://www.hotelbiasutti.it/",
+   "image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WimMATP-t6Ahl1ls9tBZM6QGWO-7MqRtyQ1AcnNkcujRR1fkTFBtILS61-e40eL17SBSwQwsaQVc5yMC-P9lAgsL9aMr2NW9SutFmK-RHomH5draevBaaNYXALc_InX2p0cDnUbsg=s10000",
+   "amenities": [
+    "Breakfast ($)",
+    "Free Wi-Fi",
+    "Parking",
+    "Air conditioning",
+    "Bar",
+    "Full-service laundry",
+    "Kid-friendly",
+    "Smoke-free property"
+   ],
+   "zone": "lido",
+   "refundable": null,
+   "refundable_total": null,
+   "first_seen": "2026-11-17T07:16:12Z",
+   "last_seen": "2026-12-19T21:21:15Z",
    "available": true,
    "misses": 0,
    "history": [],
@@ -4939,7 +4739,7 @@
    "refundable": null,
    "refundable_total": null,
    "first_seen": "2026-11-17T07:16:12Z",
-   "last_seen": "2026-12-19T12:22:35Z",
+   "last_seen": "2026-12-19T21:21:15Z",
    "available": true,
    "misses": 0,
    "history": [],
@@ -4949,32 +4749,33 @@
    "badge_at": null
   },
   {
-   "id": "villa-ines",
-   "token": "ChcI6bfP-pXu9tsFGgsvZy8xdGdwcmc5dBAB",
-   "name": "Villa Ines",
-   "lat": 45.4133491,
-   "lon": 12.3709043,
-   "stars": 4,
-   "rating": 4.8,
-   "reviews": 93,
+   "id": "belvedere-dal-1857",
+   "token": "ChgI973X__GhxqxdGgwvZy8xMnFmZG5waDQQAQ",
+   "name": "Hotel Belvedere dal 1857",
+   "lat": 45.4175282,
+   "lon": 12.369176500000002,
+   "stars": 3,
+   "rating": 4.3,
+   "reviews": 245,
    "total": null,
    "per_night": null,
-   "link": "http://www.villa-ines.com/",
-   "image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhlFHvA5Cgu66uKyRFkvCg75K4XMlbH6rRgRicsPbneaF1wQ9IyqeLTwjGuCSrSfwQ_rvbOnCJtKJSEhlU6idbG28a3MGET-mh8FsxUmL65pB4YLUgnSVKimrIkBFiiycfaOmk3kg=s10000",
+   "link": "http://www.belvedere-venezia.com/",
+   "image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiRo0vXNEdeZ219CmNOevi2kFPZHfrDRl6NAJMQltYHsQEnOVKJS1fhI5jX_0YB1EPFNI2xgGp0v7_b9t7BdycE6uxuAQsfg15DCK7PVg2l_bn_QCTbdx1EIYDnEtZpUiWPBmxL1Q=s10000",
    "amenities": [
     "Free breakfast",
     "Free Wi-Fi",
     "Free parking",
     "Air conditioning",
     "Pet-friendly",
-    "Kid-friendly",
-    "Smoke-free property"
+    "Bar",
+    "Restaurant",
+    "Kid-friendly"
    ],
    "zone": "lido",
    "refundable": null,
    "refundable_total": null,
    "first_seen": "2026-11-17T07:16:12Z",
-   "last_seen": "2026-12-19T12:22:35Z",
+   "last_seen": "2026-12-19T21:21:15Z",
    "available": true,
    "misses": 0,
    "history": [],
@@ -5010,43 +4811,7 @@
    "refundable": null,
    "refundable_total": null,
    "first_seen": "2026-11-17T07:16:12Z",
-   "last_seen": "2026-12-19T12:22:35Z",
-   "available": true,
-   "misses": 0,
-   "history": [],
-   "min_total": null,
-   "change": 0,
-   "badge": null,
-   "badge_at": null
-  },
-  {
-   "id": "biasutti",
-   "token": "ChcI2amGsfSFo5woGgsvZy8xdm1yMDZ2XxAB",
-   "name": "Biasutti Hotel",
-   "lat": 45.41484560000001,
-   "lon": 12.371427899999999,
-   "stars": 4,
-   "rating": 4.2,
-   "reviews": 354,
-   "total": null,
-   "per_night": null,
-   "link": "http://www.hotelbiasutti.it/",
-   "image": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wjg1GCW5iXRkwpxrI4PiO6B-3Dkx_8luCQ58uxE7QVHQaqxv5ZlX0boRYufka9LMleax_cGwUWV2alXzfTKPwOaocT_LGDV000VjELD8zAhpj-GqbYDbVroSElpcY3ajAMhzmBX=s10000",
-   "amenities": [
-    "Breakfast ($)",
-    "Free Wi-Fi",
-    "Parking",
-    "Air conditioning",
-    "Bar",
-    "Full-service laundry",
-    "Kid-friendly",
-    "Smoke-free property"
-   ],
-   "zone": "lido",
-   "refundable": null,
-   "refundable_total": null,
-   "first_seen": "2026-11-17T07:16:12Z",
-   "last_seen": "2026-12-19T12:22:35Z",
+   "last_seen": "2026-12-19T21:21:15Z",
    "available": true,
    "misses": 0,
    "history": [],
@@ -5082,7 +4847,7 @@
    "refundable": null,
    "refundable_total": null,
    "first_seen": "2026-11-17T07:16:12Z",
-   "last_seen": "2026-12-19T12:22:35Z",
+   "last_seen": "2026-12-19T21:21:15Z",
    "available": true,
    "misses": 0,
    "history": [],
@@ -5118,7 +4883,36 @@
    "refundable": null,
    "refundable_total": null,
    "first_seen": "2026-11-17T12:03:43Z",
-   "last_seen": "2026-12-19T12:22:35Z",
+   "last_seen": "2026-12-19T21:21:15Z",
+   "available": true,
+   "misses": 0,
+   "history": [],
+   "min_total": null,
+   "change": 0,
+   "badge": null,
+   "badge_at": null
+  },
+  {
+   "id": "villa-movie",
+   "token": "ChoIpfLZzPOgzZKdARoNL2cvMTFiNnhoX2xraxAB",
+   "name": "Hotel Villa Venice Movie",
+   "lat": 45.4091744,
+   "lon": 12.368682999999999,
+   "stars": 3,
+   "rating": 4.6,
+   "reviews": 65,
+   "total": null,
+   "per_night": null,
+   "link": "http://www.villavenicemovie.com/en",
+   "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/04/a4/b4/af/villa-venice-movie.jpg?w=1000&h=700&s=1",
+   "amenities": [
+    "Air conditioning"
+   ],
+   "zone": "lido",
+   "refundable": null,
+   "refundable_total": null,
+   "first_seen": "2026-11-17T07:16:12Z",
+   "last_seen": "2026-12-19T21:21:15Z",
    "available": true,
    "misses": 0,
    "history": [],
@@ -5154,177 +4948,7 @@
    "refundable": null,
    "refundable_total": null,
    "first_seen": "2026-11-17T07:16:12Z",
-   "last_seen": "2026-12-19T12:22:35Z",
-   "available": true,
-   "misses": 0,
-   "history": [],
-   "min_total": null,
-   "change": 0,
-   "badge": null,
-   "badge_at": null
-  },
-  {
-   "id": "villa-laguna",
-   "token": "ChcI9ozt6oyshZh4GgsvZy8xdnh2Z3EyZBAB",
-   "name": "Hotel Villa Laguna",
-   "lat": 45.416325099999995,
-   "lon": 12.3677054,
-   "stars": 4,
-   "rating": 4.6,
-   "reviews": 387,
-   "total": null,
-   "per_night": null,
-   "link": "https://hotelvillalaguna.com/",
-   "image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhkOX9QKUS_viAc056Am8rL1Upck0ik13Rt2NJVdu8rrTHmSSDa0BNPYuxHlULwcxrEqhce417BDHyyxlF6wjf9QgWQn8wkHK2Ky9c40mbz26yrGA1CPmZO1rx5D5ZFWXbFZvjE=s10000",
-   "amenities": [
-    "Free breakfast",
-    "Free Wi-Fi",
-    "Parking ($)",
-    "Air conditioning",
-    "Pet-friendly",
-    "Bar",
-    "Restaurant",
-    "Room service"
-   ],
-   "zone": "lido",
-   "refundable": null,
-   "refundable_total": null,
-   "first_seen": "2026-11-17T07:16:12Z",
-   "last_seen": "2026-12-19T12:22:35Z",
-   "available": true,
-   "misses": 0,
-   "history": [],
-   "min_total": null,
-   "change": 0,
-   "badge": null,
-   "badge_at": null
-  },
-  {
-   "id": "villa-movie",
-   "token": "ChoIpfLZzPOgzZKdARoNL2cvMTFiNnhoX2xraxAB",
-   "name": "Hotel Villa Venice Movie",
-   "lat": 45.4091744,
-   "lon": 12.368682999999999,
-   "stars": 3,
-   "rating": 4.6,
-   "reviews": 65,
-   "total": null,
-   "per_night": null,
-   "link": "http://www.villavenicemovie.com/en",
-   "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/04/a4/b4/af/villa-venice-movie.jpg?w=1000&h=700&s=1",
-   "amenities": [
-    "Air conditioning"
-   ],
-   "zone": "lido",
-   "refundable": null,
-   "refundable_total": null,
-   "first_seen": "2026-11-17T07:16:12Z",
-   "last_seen": "2026-12-19T12:22:35Z",
-   "available": true,
-   "misses": 0,
-   "history": [],
-   "min_total": null,
-   "change": 0,
-   "badge": null,
-   "badge_at": null
-  },
-  {
-   "id": "villa-marina",
-   "token": "ChkI58n1wb6-vswIGg0vZy8xMWo3aG50ODBrEAE",
-   "name": "Villa Marina",
-   "lat": 45.3729647,
-   "lon": 12.3399138,
-   "stars": 4,
-   "rating": 4.6,
-   "reviews": 42,
-   "total": null,
-   "per_night": null,
-   "link": "http://www.villamarinavenezia.it/",
-   "image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhvY5zEty-STcqe-s0B7DE_KQHncFYBni8Wf2jvKKcJwBkSPGW8uXrKfjLADsMyYcCubQZ5mXaH9StvrDqU0hpbNrl2wrnR5S-rW6IEp5BVdMg0z85MkUuB16ervrrGSIWhodqnpw=s10000",
-   "amenities": [
-    "Free breakfast",
-    "Free Wi-Fi",
-    "Free parking",
-    "Air conditioning",
-    "Pet-friendly",
-    "Smoke-free property"
-   ],
-   "zone": "lido",
-   "refundable": null,
-   "refundable_total": null,
-   "first_seen": "2026-11-17T07:16:12Z",
-   "last_seen": "2026-12-19T12:22:35Z",
-   "available": true,
-   "misses": 0,
-   "history": [],
-   "min_total": null,
-   "change": 0,
-   "badge": null,
-   "badge_at": null
-  },
-  {
-   "id": "villa-edera",
-   "token": "ChgIss2Kkaams_z5ARoLL2cvMXRkMjk0eTYQAQ",
-   "name": "Hotel Villa Edera",
-   "lat": 45.4172839,
-   "lon": 12.3722335,
-   "stars": 3,
-   "rating": 3.9,
-   "reviews": 261,
-   "total": null,
-   "per_night": null,
-   "link": "https://www.hotelvillaedera.com/?utm_source=google&utm_medium=organic&utm_campaign=GoogleMyBusiness",
-   "image": "https://photos.hotelbeds.com/giata/original/14/143588/143588a_hb_ro_029_20250529_174359.jpg",
-   "amenities": [
-    "Free breakfast",
-    "Free Wi-Fi",
-    "Parking ($)",
-    "Air conditioning",
-    "Pet-friendly",
-    "Restaurant",
-    "Kid-friendly"
-   ],
-   "zone": "lido",
-   "refundable": null,
-   "refundable_total": null,
-   "first_seen": "2026-11-17T07:16:12Z",
-   "last_seen": "2026-12-19T12:22:35Z",
-   "available": true,
-   "misses": 0,
-   "history": [],
-   "min_total": null,
-   "change": 0,
-   "badge": null,
-   "badge_at": null
-  },
-  {
-   "id": "viktoria-palace",
-   "token": "ChoIivDbpo2NjL3iARoNL2cvMTFiNmh3ZF9zdhAB",
-   "name": "Viktoria Palace Hotel",
-   "lat": 45.4298879,
-   "lon": 12.382403499999999,
-   "stars": 4,
-   "rating": 4.3,
-   "reviews": 335,
-   "total": null,
-   "per_night": null,
-   "link": "https://www.viktoriapalacehotel.com/?utm_source=google&utm_medium=organic&utm_campaign=GoogleMyBusiness",
-   "image": "https://photos.hotelbeds.com/giata/original/14/143587/143587a_hb_p_002_20250616_083739.jpg",
-   "amenities": [
-    "Free breakfast",
-    "Free Wi-Fi",
-    "Free parking",
-    "Air conditioning",
-    "Pet-friendly",
-    "Bar",
-    "Restaurant",
-    "Full-service laundry"
-   ],
-   "zone": "lido",
-   "refundable": null,
-   "refundable_total": null,
-   "first_seen": "2026-11-17T07:16:12Z",
-   "last_seen": "2026-12-19T12:22:35Z",
+   "last_seen": "2026-12-19T21:21:15Z",
    "available": true,
    "misses": 0,
    "history": [],
@@ -5360,7 +4984,206 @@
    "refundable": null,
    "refundable_total": null,
    "first_seen": "2026-11-17T07:16:12Z",
-   "last_seen": "2026-12-19T12:22:35Z",
+   "last_seen": "2026-12-19T21:21:15Z",
+   "available": true,
+   "misses": 0,
+   "history": [],
+   "min_total": null,
+   "change": 0,
+   "badge": null,
+   "badge_at": null
+  },
+  {
+   "id": "villa-laguna",
+   "token": "ChcI9ozt6oyshZh4GgsvZy8xdnh2Z3EyZBAB",
+   "name": "Hotel Villa Laguna",
+   "lat": 45.416325099999995,
+   "lon": 12.3677054,
+   "stars": 4,
+   "rating": 4.6,
+   "reviews": 387,
+   "total": null,
+   "per_night": null,
+   "link": "https://hotelvillalaguna.com/",
+   "image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgBPzxeBaFYaHuWDrgQky43uHDth4nxy0PV3bKnKq41f8vfQ57rB0Vp_OJc0Ff264zVYAVuSqTK-vc3WyBDgdaxv5nmHL_AR47hfR7SIadm_4M5ERHSFGgmCnOnGVnWKxke8Rdc=s10000",
+   "amenities": [
+    "Free breakfast",
+    "Free Wi-Fi",
+    "Parking ($)",
+    "Air conditioning",
+    "Pet-friendly",
+    "Bar",
+    "Restaurant",
+    "Room service"
+   ],
+   "zone": "lido",
+   "refundable": null,
+   "refundable_total": null,
+   "first_seen": "2026-11-17T07:16:12Z",
+   "last_seen": "2026-12-19T21:21:15Z",
+   "available": true,
+   "misses": 0,
+   "history": [],
+   "min_total": null,
+   "change": 0,
+   "badge": null,
+   "badge_at": null
+  },
+  {
+   "id": "villa-marina",
+   "token": "ChkI58n1wb6-vswIGg0vZy8xMWo3aG50ODBrEAE",
+   "name": "Villa Marina",
+   "lat": 45.3729647,
+   "lon": 12.3399138,
+   "stars": 4,
+   "rating": 4.6,
+   "reviews": 42,
+   "total": null,
+   "per_night": null,
+   "link": "http://www.villamarinavenezia.it/",
+   "image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhvY5zEty-STcqe-s0B7DE_KQHncFYBni8Wf2jvKKcJwBkSPGW8uXrKfjLADsMyYcCubQZ5mXaH9StvrDqU0hpbNrl2wrnR5S-rW6IEp5BVdMg0z85MkUuB16ervrrGSIWhodqnpw=s10000",
+   "amenities": [
+    "Free breakfast",
+    "Free Wi-Fi",
+    "Free parking",
+    "Air conditioning",
+    "Pet-friendly",
+    "Smoke-free property"
+   ],
+   "zone": "lido",
+   "refundable": null,
+   "refundable_total": null,
+   "first_seen": "2026-11-17T07:16:12Z",
+   "last_seen": "2026-12-19T21:21:15Z",
+   "available": true,
+   "misses": 0,
+   "history": [],
+   "min_total": null,
+   "change": 0,
+   "badge": null,
+   "badge_at": null
+  },
+  {
+   "id": "marina-santelena-resort",
+   "token": "ChoIiK7E1ZS0uNbiARoNL2cvMTFoMHpfaGc1NxAB",
+   "name": "Marina Santelena Resort",
+   "lat": 45.3724588,
+   "lon": 12.3384033,
+   "stars": null,
+   "rating": 5.0,
+   "reviews": 1,
+   "total": null,
+   "per_night": null,
+   "link": "https://www.marinasantelena.com/",
+   "image": null,
+   "amenities": [
+    "Kid-friendly"
+   ],
+   "zone": "lido",
+   "refundable": null,
+   "refundable_total": null,
+   "first_seen": "2026-11-17T07:16:12Z",
+   "last_seen": "2026-12-19T21:21:15Z",
+   "available": true,
+   "misses": 0,
+   "history": [],
+   "min_total": null,
+   "change": 0,
+   "badge": null,
+   "badge_at": null
+  },
+  {
+   "id": "viktoria-palace",
+   "token": "ChoIivDbpo2NjL3iARoNL2cvMTFiNmh3ZF9zdhAB",
+   "name": "Viktoria Palace Hotel",
+   "lat": 45.4298879,
+   "lon": 12.382403499999999,
+   "stars": 4,
+   "rating": 4.3,
+   "reviews": 335,
+   "total": null,
+   "per_night": null,
+   "link": "https://www.viktoriapalacehotel.com/?utm_source=google&utm_medium=organic&utm_campaign=GoogleMyBusiness",
+   "image": "https://photos.hotelbeds.com/giata/original/14/143587/143587a_hb_p_002_20250616_083739.jpg",
+   "amenities": [
+    "Free breakfast",
+    "Free Wi-Fi",
+    "Free parking",
+    "Air conditioning",
+    "Pet-friendly",
+    "Bar",
+    "Restaurant",
+    "Full-service laundry"
+   ],
+   "zone": "lido",
+   "refundable": null,
+   "refundable_total": null,
+   "first_seen": "2026-11-17T07:16:12Z",
+   "last_seen": "2026-12-19T21:21:15Z",
+   "available": true,
+   "misses": 0,
+   "history": [],
+   "min_total": null,
+   "change": 0,
+   "badge": null,
+   "badge_at": null
+  },
+  {
+   "id": "b-b",
+   "token": "ChoIydWYvcOOuYfFARoNL2cvMTFjMmt2eDF6dxAB",
+   "name": "B&B Lido Venezia",
+   "lat": 45.4183587,
+   "lon": 12.374614099999999,
+   "stars": null,
+   "rating": 5.0,
+   "reviews": 5,
+   "total": null,
+   "per_night": null,
+   "link": "https://www.bnblidovenezia.it/",
+   "image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhtJ5TVpA0FcFl41__4ewI-BvGAv49Ozu-yOeTjr_-VsO1vnR68v7RrCtT6DZYmzu-GvZKWBQVKWLB-3et2MkoHF-KRTcADAAlA0GT0bM3kn-QvVnRKQzi54e14SIDqPG6R8bqWoA=s10000",
+   "amenities": [
+    "Kid-friendly"
+   ],
+   "zone": "lido",
+   "refundable": null,
+   "refundable_total": null,
+   "first_seen": "2026-11-17T07:16:12Z",
+   "last_seen": "2026-12-19T21:21:15Z",
+   "available": true,
+   "misses": 0,
+   "history": [],
+   "min_total": null,
+   "change": 0,
+   "badge": null,
+   "badge_at": null
+  },
+  {
+   "id": "villa-edera",
+   "token": "ChgIss2Kkaams_z5ARoLL2cvMXRkMjk0eTYQAQ",
+   "name": "Hotel Villa Edera",
+   "lat": 45.4172839,
+   "lon": 12.3722335,
+   "stars": 3,
+   "rating": 3.9,
+   "reviews": 261,
+   "total": null,
+   "per_night": null,
+   "link": "https://www.hotelvillaedera.com/?utm_source=google&utm_medium=organic&utm_campaign=GoogleMyBusiness",
+   "image": "https://photos.hotelbeds.com/giata/original/14/143588/143588a_hb_ro_029_20250529_174359.jpg",
+   "amenities": [
+    "Free breakfast",
+    "Free Wi-Fi",
+    "Parking ($)",
+    "Air conditioning",
+    "Pet-friendly",
+    "Restaurant",
+    "Kid-friendly"
+   ],
+   "zone": "lido",
+   "refundable": null,
+   "refundable_total": null,
+   "first_seen": "2026-11-17T07:16:12Z",
+   "last_seen": "2026-12-19T21:21:15Z",
    "available": true,
    "misses": 0,
    "history": [],
@@ -5396,7 +5219,7 @@
    "refundable": null,
    "refundable_total": null,
    "first_seen": "2026-11-17T07:16:12Z",
-   "last_seen": "2026-12-19T12:22:35Z",
+   "last_seen": "2026-12-19T21:21:15Z",
    "available": true,
    "misses": 0,
    "history": [],
@@ -5404,6 +5227,60 @@
    "change": 0,
    "badge": null,
    "badge_at": null
+  },
+  {
+   "id": "central-holiday",
+   "token": "ChoIuubJjvii2I7vARoNL2cvMTFuOXAxYnc2cBAB",
+   "name": "Lido Central Holiday Venice-Lido",
+   "lat": 45.4122384,
+   "lon": 12.3712219,
+   "stars": null,
+   "rating": null,
+   "reviews": null,
+   "total": null,
+   "per_night": null,
+   "link": "https://bestplacesinmap.eu/lido-central-sea-amp-holiday-italy?correlationID=d2cf07ae-871d-418f-b4a3-89f5e95d082f",
+   "image": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wj3782FGgqTOQwj_ZRMrneZWn_8h1A8UpWiTBKJ5ViVhhcBgOTGqdQyErhmXHU1JrCOKFlQ7GOIH_abbE7NywC_oKiGmOR37FKPtp_JRvw4FIC-QTWgFYhhBGuY8x2eiozuR_FyIN8yDkZ2=s10000",
+   "amenities": [],
+   "zone": "lido",
+   "refundable": null,
+   "refundable_total": null,
+   "first_seen": "2026-11-17T16:08:32Z",
+   "last_seen": "2026-12-19T21:21:15Z",
+   "available": true,
+   "misses": 0,
+   "history": [],
+   "min_total": null,
+   "change": 0,
+   "badge": "back",
+   "badge_at": "2026-12-18T22:01:12Z"
+  },
+  {
+   "id": "centro-soggiorno-f-morosini",
+   "token": "ChoIy9it-L_UhYzHARoNL2cvMTFjNTQzMWIzehAB",
+   "name": "Centro di Soggiorno F. Morosini",
+   "lat": 45.3574118,
+   "lon": 12.330882299999999,
+   "stars": null,
+   "rating": 4.3,
+   "reviews": 103,
+   "total": null,
+   "per_night": null,
+   "link": null,
+   "image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgKsJoFahNAhHpqy0g8apmSL6w-18TAfcd-O9LPUNHkgzt1d8zuYII8TPp4ZKD1Lp39L-XmMyDAAbJThS9rzPvV0CZyBvygHRIjs9tHa3HYWrrvqxpNapBNn_ZFnnLWRhecjb4M=s10000",
+   "amenities": [],
+   "zone": "lido",
+   "refundable": null,
+   "refundable_total": null,
+   "first_seen": "2026-11-24T03:57:54Z",
+   "last_seen": "2026-12-19T21:21:15Z",
+   "available": true,
+   "misses": 0,
+   "history": [],
+   "min_total": null,
+   "change": 0,
+   "badge": "back",
+   "badge_at": "2026-12-18T22:01:12Z"
   },
   {
    "id": "b-b-casa-delle-rose-cin-it027042b4lfya3am",
@@ -5431,7 +5308,7 @@
    "refundable": null,
    "refundable_total": null,
    "first_seen": "2026-11-17T07:16:12Z",
-   "last_seen": "2026-12-19T12:22:35Z",
+   "last_seen": "2026-12-19T21:21:15Z",
    "available": true,
    "misses": 0,
    "history": [],
@@ -5462,65 +5339,7 @@
    "first_seen": "2026-11-17T07:16:12Z",
    "last_seen": "2026-12-19T12:22:35Z",
    "available": true,
-   "misses": 0,
-   "history": [],
-   "min_total": null,
-   "change": 0,
-   "badge": null,
-   "badge_at": null
-  },
-  {
-   "id": "b-b",
-   "token": "ChoIydWYvcOOuYfFARoNL2cvMTFjMmt2eDF6dxAB",
-   "name": "B&B Lido Venezia",
-   "lat": 45.4183587,
-   "lon": 12.374614099999999,
-   "stars": null,
-   "rating": 5.0,
-   "reviews": 5,
-   "total": null,
-   "per_night": null,
-   "link": "https://www.bnblidovenezia.it/",
-   "image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhtJ5TVpA0FcFl41__4ewI-BvGAv49Ozu-yOeTjr_-VsO1vnR68v7RrCtT6DZYmzu-GvZKWBQVKWLB-3et2MkoHF-KRTcADAAlA0GT0bM3kn-QvVnRKQzi54e14SIDqPG6R8bqWoA=s10000",
-   "amenities": [
-    "Kid-friendly"
-   ],
-   "zone": "lido",
-   "refundable": null,
-   "refundable_total": null,
-   "first_seen": "2026-11-17T07:16:12Z",
-   "last_seen": "2026-12-19T12:22:35Z",
-   "available": true,
-   "misses": 0,
-   "history": [],
-   "min_total": null,
-   "change": 0,
-   "badge": null,
-   "badge_at": null
-  },
-  {
-   "id": "marina-santelena-resort",
-   "token": "ChoIiK7E1ZS0uNbiARoNL2cvMTFoMHpfaGc1NxAB",
-   "name": "Marina Santelena Resort",
-   "lat": 45.3724588,
-   "lon": 12.3384033,
-   "stars": null,
-   "rating": 5.0,
-   "reviews": 1,
-   "total": null,
-   "per_night": null,
-   "link": "https://www.marinasantelena.com/",
-   "image": null,
-   "amenities": [
-    "Kid-friendly"
-   ],
-   "zone": "lido",
-   "refundable": null,
-   "refundable_total": null,
-   "first_seen": "2026-11-17T07:16:12Z",
-   "last_seen": "2026-12-19T12:22:35Z",
-   "available": true,
-   "misses": 0,
+   "misses": 1,
    "history": [],
    "min_total": null,
    "change": 0,
@@ -5556,66 +5375,12 @@
    "first_seen": "2026-11-17T07:16:12Z",
    "last_seen": "2026-12-19T12:22:35Z",
    "available": true,
-   "misses": 0,
+   "misses": 1,
    "history": [],
    "min_total": null,
    "change": 0,
    "badge": null,
    "badge_at": null
-  },
-  {
-   "id": "central-holiday",
-   "token": "ChoIuubJjvii2I7vARoNL2cvMTFuOXAxYnc2cBAB",
-   "name": "Lido Central Holiday Venice-Lido",
-   "lat": 45.4122384,
-   "lon": 12.3712219,
-   "stars": null,
-   "rating": null,
-   "reviews": null,
-   "total": null,
-   "per_night": null,
-   "link": "https://bestplacesinmap.eu/lido-central-sea-amp-holiday-italy?correlationID=d2cf07ae-871d-418f-b4a3-89f5e95d082f",
-   "image": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wgopb3L7GOwvyuQDIDv03j3Hz2LtJqGgFjJgm-c0pD__dfB84cznGm3ebS8QkQSLUftaUTA3ZHL7BTnDIAslfmpi3q0GbE78Jg4YX4Mkzl71bINIgb2da5LdwfI40m06jwUCOgsNW0oW-W5=s10000",
-   "amenities": [],
-   "zone": "lido",
-   "refundable": null,
-   "refundable_total": null,
-   "first_seen": "2026-11-17T16:08:32Z",
-   "last_seen": "2026-12-18T22:01:12Z",
-   "available": true,
-   "misses": 1,
-   "history": [],
-   "min_total": null,
-   "change": 0,
-   "badge": "back",
-   "badge_at": "2026-12-18T22:01:12Z"
-  },
-  {
-   "id": "centro-soggiorno-f-morosini",
-   "token": "ChoIy9it-L_UhYzHARoNL2cvMTFjNTQzMWIzehAB",
-   "name": "Centro di Soggiorno F. Morosini",
-   "lat": 45.3574118,
-   "lon": 12.330882299999999,
-   "stars": null,
-   "rating": 4.3,
-   "reviews": 103,
-   "total": null,
-   "per_night": null,
-   "link": null,
-   "image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgKsJoFahNAhHpqy0g8apmSL6w-18TAfcd-O9LPUNHkgzt1d8zuYII8TPp4ZKD1Lp39L-XmMyDAAbJThS9rzPvV0CZyBvygHRIjs9tHa3HYWrrvqxpNapBNn_ZFnnLWRhecjb4M=s10000",
-   "amenities": [],
-   "zone": "lido",
-   "refundable": null,
-   "refundable_total": null,
-   "first_seen": "2026-11-24T03:57:54Z",
-   "last_seen": "2026-12-18T22:01:12Z",
-   "available": true,
-   "misses": 1,
-   "history": [],
-   "min_total": null,
-   "change": 0,
-   "badge": "back",
-   "badge_at": "2026-12-18T22:01:12Z"
   },
   {
    "id": "oceano-mare-b-b",
@@ -5642,7 +5407,7 @@
    "first_seen": "2026-11-27T16:45:05Z",
    "last_seen": "2026-11-27T16:45:05Z",
    "available": false,
-   "misses": 43,
+   "misses": 44,
    "history": [
     {
      "d": "2026-11-27",
@@ -5679,7 +5444,7 @@
    "first_seen": "2026-12-02T02:49:28Z",
    "last_seen": "2026-12-02T02:49:28Z",
    "available": false,
-   "misses": 35,
+   "misses": 36,
    "history": [
     {
      "d": "2026-12-02",
@@ -5718,7 +5483,7 @@
    "first_seen": "2026-11-17T16:08:32Z",
    "last_seen": "2026-12-17T13:18:18Z",
    "available": false,
-   "misses": 4,
+   "misses": 5,
    "history": [
     {
      "d": "2026-11-17",
@@ -5830,7 +5595,7 @@
    "first_seen": "2026-11-27T16:45:05Z",
    "last_seen": "2026-11-27T16:45:05Z",
    "available": false,
-   "misses": 43,
+   "misses": 44,
    "history": [
     {
      "d": "2026-11-27",
@@ -5863,7 +5628,7 @@
    "first_seen": "2026-11-27T16:45:05Z",
    "last_seen": "2026-11-27T16:45:05Z",
    "available": false,
-   "misses": 43,
+   "misses": 44,
    "history": [
     {
      "d": "2026-11-27",
@@ -5899,7 +5664,7 @@
    "first_seen": "2026-11-17T12:20:24Z",
    "last_seen": "2026-12-11T11:00:19Z",
    "available": false,
-   "misses": 17,
+   "misses": 18,
    "history": [
     {
      "d": "2026-11-17",
@@ -5941,7 +5706,7 @@
    "first_seen": "2026-11-24T17:52:34Z",
    "last_seen": "2026-12-12T22:20:22Z",
    "available": false,
-   "misses": 14,
+   "misses": 15,
    "history": [
     {
      "d": "2026-11-24",
@@ -5982,7 +5747,7 @@
    "first_seen": "2026-11-24T17:52:34Z",
    "last_seen": "2026-12-12T22:20:22Z",
    "available": false,
-   "misses": 14,
+   "misses": 15,
    "history": [
     {
      "d": "2026-11-24",
@@ -6025,7 +5790,7 @@
    "first_seen": "2026-12-11T09:15:07Z",
    "last_seen": "2026-12-11T09:15:07Z",
    "available": false,
-   "misses": 18,
+   "misses": 19,
    "history": [
     {
      "d": "2026-12-11",
@@ -6059,7 +5824,7 @@
    "first_seen": "2026-12-13T07:34:40Z",
    "last_seen": "2026-12-13T07:34:40Z",
    "available": false,
-   "misses": 13,
+   "misses": 14,
    "history": [
     {
      "d": "2026-12-13",
@@ -6093,7 +5858,7 @@
    "first_seen": "2026-12-12T22:20:22Z",
    "last_seen": "2026-12-12T22:20:22Z",
    "available": false,
-   "misses": 14,
+   "misses": 15,
    "history": [
     {
      "d": "2026-12-12",
@@ -6128,7 +5893,7 @@
    "first_seen": "2026-12-08T06:06:45Z",
    "last_seen": "2026-12-13T21:49:02Z",
    "available": false,
-   "misses": 12,
+   "misses": 13,
    "history": [
     {
      "d": "2026-12-08",
@@ -6173,7 +5938,7 @@
    "first_seen": "2026-11-24T17:52:34Z",
    "last_seen": "2026-12-15T01:58:55Z",
    "available": false,
-   "misses": 10,
+   "misses": 11,
    "history": [
     {
      "d": "2026-11-24",
@@ -6227,7 +5992,7 @@
    "first_seen": "2026-11-24T17:52:34Z",
    "last_seen": "2026-12-12T22:20:22Z",
    "available": false,
-   "misses": 14,
+   "misses": 15,
    "history": [
     {
      "d": "2026-11-24",
@@ -6269,7 +6034,7 @@
    "first_seen": "2026-12-18T12:54:57Z",
    "last_seen": "2026-12-18T12:54:57Z",
    "available": false,
-   "misses": 2,
+   "misses": 3,
    "history": [
     {
      "d": "2026-12-18",
@@ -6309,7 +6074,7 @@
    "first_seen": "2026-12-11T09:15:07Z",
    "last_seen": "2026-12-12T22:20:22Z",
    "available": false,
-   "misses": 14,
+   "misses": 15,
    "history": [
     {
      "d": "2026-12-11",
@@ -6347,7 +6112,7 @@
    "first_seen": "2026-11-28T01:27:59Z",
    "last_seen": "2026-11-28T01:27:59Z",
    "available": false,
-   "misses": 42,
+   "misses": 43,
    "history": [
     {
      "d": "2026-11-28",
@@ -6384,7 +6149,7 @@
    "first_seen": "2026-11-27T16:45:05Z",
    "last_seen": "2026-11-27T16:45:05Z",
    "available": false,
-   "misses": 43,
+   "misses": 44,
    "history": [
     {
      "d": "2026-11-27",
@@ -6422,7 +6187,7 @@
    "first_seen": "2026-11-24T17:52:34Z",
    "last_seen": "2026-12-12T22:20:22Z",
    "available": false,
-   "misses": 14,
+   "misses": 15,
    "history": [
     {
      "d": "2026-11-24",
@@ -6465,7 +6230,7 @@
    "first_seen": "2026-11-18T15:44:57Z",
    "last_seen": "2026-12-11T23:39:23Z",
    "available": false,
-   "misses": 16,
+   "misses": 17,
    "history": [
     {
      "d": "2026-11-18",
@@ -6528,7 +6293,7 @@
    "first_seen": "2026-12-18T12:54:57Z",
    "last_seen": "2026-12-18T12:54:57Z",
    "available": false,
-   "misses": 2,
+   "misses": 3,
    "history": [
     {
      "d": "2026-12-18",
@@ -6563,7 +6328,7 @@
    "first_seen": "2026-12-09T03:45:31Z",
    "last_seen": "2026-12-09T03:45:31Z",
    "available": false,
-   "misses": 22,
+   "misses": 23,
    "history": [
     {
      "d": "2026-12-09",
@@ -6602,7 +6367,7 @@
    "first_seen": "2026-11-27T16:45:05Z",
    "last_seen": "2026-11-27T16:45:05Z",
    "available": false,
-   "misses": 43,
+   "misses": 44,
    "history": [
     {
      "d": "2026-11-27",
@@ -6638,7 +6403,7 @@
    "first_seen": "2026-11-27T01:44:42Z",
    "last_seen": "2026-12-11T23:39:23Z",
    "available": false,
-   "misses": 16,
+   "misses": 17,
    "history": [
     {
      "d": "2026-11-27",
@@ -6689,7 +6454,7 @@
    "first_seen": "2026-11-21T23:19:14Z",
    "last_seen": "2026-12-17T22:07:33Z",
    "available": false,
-   "misses": 3,
+   "misses": 4,
    "history": [
     {
      "d": "2026-11-21",
@@ -6778,74 +6543,6 @@
    "badge_at": null
   },
   {
-   "id": "ca-pagan",
-   "token": "ChgIg-3vrOGu8f_lARoLL2cvMXRnX3Z5YzQQAQ",
-   "name": "Ca' Pagan",
-   "lat": 45.4339193,
-   "lon": 12.3287066,
-   "stars": 4,
-   "rating": 4.5,
-   "reviews": 244,
-   "total": 678,
-   "per_night": 226,
-   "link": "https://www.capagan.com/",
-   "image": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wg2KSdDuUDZNOXleU3bMx5gTcnXpIqjCECKyyrvtKnMqUAV5ajtqFd59NE-mjHbtFMooxbkMF1WdqfSgwwxTo3R5npRDSNT3u8cGENN9MXTRssfDFlufcsMY7yRaLXxYrzNveg=s10000",
-   "amenities": [
-    "Free breakfast",
-    "Free Wi-Fi",
-    "Parking ($)",
-    "Air conditioning",
-    "Airport shuttle",
-    "Kid-friendly",
-    "Smoke-free property"
-   ],
-   "zone": "centro",
-   "refundable": null,
-   "refundable_total": null,
-   "first_seen": "2026-11-30T19:24:17Z",
-   "last_seen": "2026-12-18T12:54:57Z",
-   "available": false,
-   "misses": 2,
-   "history": [
-    {
-     "d": "2026-11-30",
-     "total": 991
-    },
-    {
-     "d": "2026-12-02",
-     "total": 991
-    },
-    {
-     "d": "2026-12-03",
-     "total": 991
-    },
-    {
-     "d": "2026-12-05",
-     "total": 991
-    },
-    {
-     "d": "2026-12-15",
-     "total": 672
-    },
-    {
-     "d": "2026-12-16",
-     "total": 672
-    },
-    {
-     "d": "2026-12-17",
-     "total": 675
-    },
-    {
-     "d": "2026-12-18",
-     "total": 678
-    }
-   ],
-   "min_total": 672,
-   "change": 3,
-   "badge": "gone",
-   "badge_at": "2026-12-18T12:54:57Z"
-  },
-  {
    "id": "palazzo-cendon-residenze-charme",
    "token": "CgoIj9Pvi73_p_B0EAE",
    "name": "Palazzo Cendon - Residenze di Charme",
@@ -6867,7 +6564,7 @@
    "first_seen": "2026-12-10T07:38:40Z",
    "last_seen": "2026-12-10T07:38:40Z",
    "available": false,
-   "misses": 20,
+   "misses": 21,
    "history": [
     {
      "d": "2026-12-10",
@@ -6903,7 +6600,7 @@
    "first_seen": "2026-11-17T16:08:32Z",
    "last_seen": "2026-12-01T08:32:53Z",
    "available": false,
-   "misses": 36,
+   "misses": 37,
    "history": [
     {
      "d": "2026-11-17",
@@ -6980,7 +6677,7 @@
    "first_seen": "2026-11-27T16:45:05Z",
    "last_seen": "2026-12-18T12:54:57Z",
    "available": false,
-   "misses": 2,
+   "misses": 3,
    "history": [
     {
      "d": "2026-11-27",
@@ -7026,7 +6723,7 @@
    "first_seen": "2026-12-14T07:57:18Z",
    "last_seen": "2026-12-18T12:54:57Z",
    "available": false,
-   "misses": 2,
+   "misses": 3,
    "history": [
     {
      "d": "2026-12-14",
@@ -7075,7 +6772,7 @@
    "first_seen": "2026-11-25T17:19:45Z",
    "last_seen": "2026-11-27T16:45:05Z",
    "available": false,
-   "misses": 43,
+   "misses": 44,
    "history": [
     {
      "d": "2026-11-25",
@@ -7118,7 +6815,7 @@
    "first_seen": "2026-12-14T07:57:18Z",
    "last_seen": "2026-12-14T07:57:18Z",
    "available": false,
-   "misses": 11,
+   "misses": 12,
    "history": [
     {
      "d": "2026-12-14",
@@ -7157,7 +6854,7 @@
    "first_seen": "2026-11-27T16:45:05Z",
    "last_seen": "2026-11-27T16:45:05Z",
    "available": false,
-   "misses": 43,
+   "misses": 44,
    "history": [
     {
      "d": "2026-11-27",
@@ -7168,79 +6865,6 @@
    "change": 0,
    "badge": "gone",
    "badge_at": "2026-11-27T16:45:05Z"
-  },
-  {
-   "id": "pensione-accademia-villa-maravege",
-   "token": "ChoI-ZC_mpaHy8flARoNL2cvMTFiYnJsejB0axAB",
-   "name": "Pensione Accademia - Villa Maravege",
-   "lat": 45.43206610000001,
-   "lon": 12.327058,
-   "stars": 3,
-   "rating": 4.8,
-   "reviews": 331,
-   "total": 761,
-   "per_night": 254,
-   "link": "http://www.pensioneaccademia.it/",
-   "image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WinIYHDqSlV5ikk-vSm9jGiMfKoCsfKJotX9n3OsW4TIslPZdZkrAP-pCpe1Hjf6NSOJ-b5ciqPKzgksOFs6oRgUVWfBUylekyQbXtJhJbUo1PsShzFyzhaiMSlGIgfcxjgo3MK0XCoYfQ=s10000",
-   "amenities": [
-    "Free breakfast",
-    "Free Wi-Fi",
-    "Bar",
-    "Restaurant",
-    "Room service",
-    "Airport shuttle",
-    "Full-service laundry",
-    "Kid-friendly"
-   ],
-   "zone": "centro",
-   "refundable": null,
-   "refundable_total": null,
-   "first_seen": "2026-11-19T15:50:09Z",
-   "last_seen": "2026-12-15T01:58:55Z",
-   "available": false,
-   "misses": 10,
-   "history": [
-    {
-     "d": "2026-11-19",
-     "total": 772
-    },
-    {
-     "d": "2026-11-25",
-     "total": 771
-    },
-    {
-     "d": "2026-11-26",
-     "total": 767
-    },
-    {
-     "d": "2026-11-28",
-     "total": 748
-    },
-    {
-     "d": "2026-12-05",
-     "total": 786
-    },
-    {
-     "d": "2026-12-06",
-     "total": 786
-    },
-    {
-     "d": "2026-12-09",
-     "total": 772
-    },
-    {
-     "d": "2026-12-13",
-     "total": 775
-    },
-    {
-     "d": "2026-12-15",
-     "total": 761
-    }
-   ],
-   "min_total": 748,
-   "change": -14,
-   "badge": "gone",
-   "badge_at": "2026-12-15T01:58:55Z"
   },
   {
    "id": "do-pozzi",
@@ -7266,7 +6890,7 @@
    "first_seen": "2026-12-12T22:20:22Z",
    "last_seen": "2026-12-12T22:20:22Z",
    "available": false,
-   "misses": 14,
+   "misses": 15,
    "history": [
     {
      "d": "2026-12-12",
@@ -7307,7 +6931,7 @@
    "first_seen": "2026-11-17T16:08:32Z",
    "last_seen": "2026-12-05T00:59:24Z",
    "available": false,
-   "misses": 30,
+   "misses": 31,
    "history": [
     {
      "d": "2026-11-17",
@@ -7364,7 +6988,7 @@
    "first_seen": "2026-12-04T14:57:21Z",
    "last_seen": "2026-12-11T11:00:19Z",
    "available": false,
-   "misses": 17,
+   "misses": 18,
    "history": [
     {
      "d": "2026-12-04",
@@ -7411,7 +7035,7 @@
    "first_seen": "2026-12-14T07:57:18Z",
    "last_seen": "2026-12-14T07:57:18Z",
    "available": false,
-   "misses": 11,
+   "misses": 12,
    "history": [
     {
      "d": "2026-12-14",
@@ -7422,6 +7046,89 @@
    "change": 0,
    "badge": "gone",
    "badge_at": "2026-12-14T07:57:18Z"
+  },
+  {
+   "id": "palazzo-pianca",
+   "token": "ChkIs47biNj1kaINGg0vZy8xMXE4dnFmeTc2EAE",
+   "name": "PALAZZO PIANCA",
+   "lat": 45.4320936,
+   "lon": 12.3328679,
+   "stars": null,
+   "rating": 4.3,
+   "reviews": 191,
+   "total": 798,
+   "per_night": 266,
+   "link": "https://www.palazzopianca.com/",
+   "image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiqlVGdMb89FPBNb47tfO9I49ih-ge2y-Q6LHE2xaXUes8f7HBh0FN6VaKMxSNSg_KNSrF2WbWl1-STkJQiwknEF70BQTxRYSnnRRQ30yYOOGyfLq_0d5o-hzizFQJdAKxBvu0=s10000",
+   "amenities": [
+    "Free Wi-Fi",
+    "Air conditioning",
+    "Pet-friendly",
+    "Kitchen in some rooms",
+    "Kid-friendly",
+    "Smoke-free property"
+   ],
+   "zone": "centro",
+   "refundable": true,
+   "refundable_total": 790,
+   "first_seen": "2026-11-17T07:16:12Z",
+   "last_seen": "2026-12-18T22:01:12Z",
+   "available": false,
+   "misses": 2,
+   "history": [
+    {
+     "d": "2026-11-17",
+     "total": 670
+    },
+    {
+     "d": "2026-11-18",
+     "total": 670
+    },
+    {
+     "d": "2026-11-23",
+     "total": 844
+    },
+    {
+     "d": "2026-11-25",
+     "total": 827
+    },
+    {
+     "d": "2026-11-28",
+     "total": 876
+    },
+    {
+     "d": "2026-12-05",
+     "total": 799
+    },
+    {
+     "d": "2026-12-06",
+     "total": 799
+    },
+    {
+     "d": "2026-12-09",
+     "total": 769
+    },
+    {
+     "d": "2026-12-10",
+     "total": 783
+    },
+    {
+     "d": "2026-12-13",
+     "total": 798
+    },
+    {
+     "d": "2026-12-15",
+     "total": 813
+    },
+    {
+     "d": "2026-12-18",
+     "total": 798
+    }
+   ],
+   "min_total": 670,
+   "change": 0,
+   "badge": "gone",
+   "badge_at": "2026-12-18T22:01:12Z"
   },
   {
    "id": "sant-antonin",
@@ -7452,7 +7159,7 @@
    "first_seen": "2026-11-20T23:59:25Z",
    "last_seen": "2026-12-03T07:37:20Z",
    "available": false,
-   "misses": 33,
+   "misses": 34,
    "history": [
     {
      "d": "2026-11-20",
@@ -7499,7 +7206,7 @@
    "first_seen": "2026-11-27T16:45:05Z",
    "last_seen": "2026-11-27T16:45:05Z",
    "available": false,
-   "misses": 43,
+   "misses": 44,
    "history": [
     {
      "d": "2026-11-27",
@@ -7535,7 +7242,7 @@
    "first_seen": "2026-12-03T07:37:20Z",
    "last_seen": "2026-12-03T07:37:20Z",
    "available": false,
-   "misses": 33,
+   "misses": 34,
    "history": [
     {
      "d": "2026-12-03",
@@ -7548,53 +7255,97 @@
    "badge_at": "2026-12-03T07:37:20Z"
   },
   {
-   "id": "locanda-la-corte",
-   "token": "CgoI2K6Bx6jMu5pJEAE",
-   "name": "Locanda La Corte",
-   "lat": 45.438507,
-   "lon": 12.341591999999999,
+   "id": "santo-stefano",
+   "token": "ChgIqI2pg_agusr2ARoLL2cvMXYzZ3FyajgQAQ",
+   "name": "Hotel Santo Stefano",
+   "lat": 45.4335753,
+   "lon": 12.330374599999999,
    "stars": 3,
-   "rating": 4.6,
-   "reviews": 338,
-   "total": 870,
+   "rating": 4.4,
+   "reviews": 241,
+   "total": 869,
    "per_night": 290,
-   "link": "https://www.google.com/aclk?sa=l&ai=DChsSEwipv4SortGYAxWlkYMHHXIRBfkYACICCAEQCRoCZWY&co=1&ase=2&gclid=EAIaIQobChMIqb-EqK7RmAMVpZGDBx1yEQX5EA0YCSABEgIaxfD_BwE&cid=CAASlwHkaCl9EeP6ovM4DCuYJ_2ogcTs1nuhVtKXH56AOMsVR4mVVDR7hvXJBwYCCtCk0BxKVPmg7xao6uQ-M68qEaeunCzddluE9hE-YZfg5qMJmNiwGSwWzSCAFcZubG8Xaydjg6H061QFl-zLXPUNPoj5kIT9O67Z5w9ATs1uMUi2n1HiBUDvf7o4E8eXIDGR1lfs7xZ30oaH&category=acrcp_v1_48&sig=AOD64_2ZcpTFynIrQvRHVWkKjCbfpDHKMg&adurl=",
-   "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSh-4-HZM8HsIh0aTIdAUo81JiYfNe7DQAiLVx6R0oVOK6cTQ&s=10",
+   "link": "http://www.hotelsantostefanovenezia.com/",
+   "image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgeFOmfszyMrNhjlzFxPMhIb6lNjAI-YFd0Zi4QC9KWsStNUtyCwyCADsL4HfRjs7H2_z_UecCY7OcJEmYxZu2IcXdqEWDIp4xB_nAZ5DJMHqZ9LgUL83UtRhKFdBu-K029gfwLsw=s10000",
    "amenities": [
-    "Pet-friendly",
+    "Free breakfast",
     "Free Wi-Fi",
-    "Free breakfast"
+    "Parking",
+    "Air conditioning",
+    "Pet-friendly",
+    "Restaurant",
+    "Airport shuttle",
+    "Kid-friendly"
    ],
-   "source": "Booking.com",
    "zone": "centro",
-   "refundable": null,
-   "refundable_total": null,
-   "first_seen": "2026-11-25T17:19:45Z",
-   "last_seen": "2026-12-13T21:49:02Z",
+   "refundable": true,
+   "refundable_total": 974,
+   "first_seen": "2026-11-19T00:24:05Z",
+   "last_seen": "2026-12-18T22:01:12Z",
    "available": false,
-   "misses": 12,
+   "misses": 2,
    "history": [
     {
-     "d": "2026-11-25",
-     "total": 870
+     "d": "2026-11-19",
+     "total": 804
     },
     {
-     "d": "2026-11-26",
-     "total": 702
+     "d": "2026-11-20",
+     "total": 761
+    },
+    {
+     "d": "2026-11-21",
+     "total": 758
+    },
+    {
+     "d": "2026-11-22",
+     "total": 769
+    },
+    {
+     "d": "2026-11-23",
+     "total": 762
+    },
+    {
+     "d": "2026-11-25",
+     "total": 738
+    },
+    {
+     "d": "2026-11-28",
+     "total": 848
     },
     {
      "d": "2026-11-30",
-     "total": 593
+     "total": 873
     },
     {
-     "d": "2026-12-13",
-     "total": 870
+     "d": "2026-12-01",
+     "total": 850
+    },
+    {
+     "d": "2026-12-05",
+     "total": 840
+    },
+    {
+     "d": "2026-12-07",
+     "total": 840
+    },
+    {
+     "d": "2026-12-11",
+     "total": 849
+    },
+    {
+     "d": "2026-12-15",
+     "total": 848
+    },
+    {
+     "d": "2026-12-18",
+     "total": 869
     }
    ],
-   "min_total": 593,
+   "min_total": 738,
    "change": 0,
    "badge": "gone",
-   "badge_at": "2026-12-13T21:49:02Z"
+   "badge_at": "2026-12-18T22:01:12Z"
   },
   {
    "id": "abbazia-de-luxe",
@@ -7622,7 +7373,7 @@
    "first_seen": "2026-11-18T00:58:42Z",
    "last_seen": "2026-12-09T21:12:56Z",
    "available": false,
-   "misses": 21,
+   "misses": 22,
    "history": [
     {
      "d": "2026-11-18",
@@ -7662,7 +7413,7 @@
    "first_seen": "2026-11-28T01:27:59Z",
    "last_seen": "2026-11-28T01:27:59Z",
    "available": false,
-   "misses": 42,
+   "misses": 43,
    "history": [
     {
      "d": "2026-11-28",
@@ -7698,7 +7449,7 @@
    "first_seen": "2026-11-22T14:40:12Z",
    "last_seen": "2026-11-22T14:40:12Z",
    "available": false,
-   "misses": 53,
+   "misses": 54,
    "history": [
     {
      "d": "2026-11-22",
@@ -7709,76 +7460,6 @@
    "change": 0,
    "badge": "gone",
    "badge_at": "2026-11-22T14:40:12Z"
-  },
-  {
-   "id": "montecarlo",
-   "token": "CgsIprqHq86TgKDwARAB",
-   "name": "Hotel Montecarlo",
-   "lat": 45.435617,
-   "lon": 12.339186000000002,
-   "stars": 3,
-   "rating": 4.5,
-   "reviews": 1533,
-   "total": 903,
-   "per_night": 301,
-   "link": "https://www.google.com/aclk?sa=l&ai=DChsSEwik7N7zt9iYAxVzowMAHRXTMXsYACICCAEQBRoCb2E&co=1&gclid=EAIaIQobChMIpOze87fYmAMVc6MDAB0V0zF7EA0YASABEgJbgvD_BwE&cid=CAASugHkaII71MZuj1ometMO0dlIFvEIJQiSoyL5QeJYTqjiW6oDbZa6hvu3sVYL2TLLX7bTHVTh2eKMnPVh0j3FIbzIv-V9Kqc19JkOTdoUv4A1JnNb0lhfcInC1IQZvrxkz9bXB0Dw3H_JVzlXeZZNPdr53kSNQJANT7DBx8hPApUZ_G0s3_C6v__KjO2qShoy70KnrfaJHwIOVGETJjoqc6e5PHJ_h4AHvSBzWqDxawBITOe4fVosEvCOjhU&sig=AOD64_1d1C9dLXWu2jZ50NcPiHzAzV-OmQ&adurl=",
-   "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcToN4afKN_pNnSNSuErXwPoG4PUkzaqnOvlN5eKWZ0EIewroQ&s=10",
-   "amenities": [
-    "Pet-friendly",
-    "Parking",
-    "Free Wi-Fi",
-    "Free breakfast"
-   ],
-   "source": "Booking.com",
-   "zone": "centro",
-   "refundable": null,
-   "refundable_total": null,
-   "first_seen": "2026-11-18T00:58:42Z",
-   "last_seen": "2026-12-16T17:20:30Z",
-   "available": false,
-   "misses": 6,
-   "history": [
-    {
-     "d": "2026-11-18",
-     "total": 903
-    },
-    {
-     "d": "2026-11-28",
-     "total": 870
-    },
-    {
-     "d": "2026-12-03",
-     "total": 825
-    },
-    {
-     "d": "2026-12-08",
-     "total": 879
-    },
-    {
-     "d": "2026-12-10",
-     "total": 903
-    },
-    {
-     "d": "2026-12-11",
-     "total": 903
-    },
-    {
-     "d": "2026-12-12",
-     "total": 903
-    },
-    {
-     "d": "2026-12-14",
-     "total": 903
-    },
-    {
-     "d": "2026-12-16",
-     "total": 903
-    }
-   ],
-   "min_total": 825,
-   "change": 0,
-   "badge": "gone",
-   "badge_at": "2026-12-16T17:20:30Z"
   },
   {
    "id": "al-gazzettino",
@@ -7805,7 +7486,7 @@
    "first_seen": "2026-12-12T09:37:07Z",
    "last_seen": "2026-12-16T08:36:15Z",
    "available": false,
-   "misses": 7,
+   "misses": 8,
    "history": [
     {
      "d": "2026-12-12",
@@ -7821,48 +7502,6 @@
     }
    ],
    "min_total": 723,
-   "change": 0,
-   "badge": "gone",
-   "badge_at": "2026-12-16T08:36:15Z"
-  },
-  {
-   "id": "principe",
-   "token": "CgoI16zR2MHhhPBLEAE",
-   "name": "Hotel Principe",
-   "lat": 45.442097,
-   "lon": 12.323547999999999,
-   "stars": 4,
-   "rating": 4.1,
-   "reviews": 2640,
-   "total": 930,
-   "per_night": 310,
-   "link": "https://www.google.com/aclk?sa=l&ai=DChsSEwiW-8bYwteYAxUmh_0FHRQBIIEYACICCAEQAxoCd2Y&co=1&gclid=EAIaIQobChMIlvvG2MLXmAMVJof9BR0UASCBEA0YBSABEgLEGfD_BwE&cid=CAASlwHkaFH6IoSMvWguNKUBBaCcRJLByhIfFkauqJXHYw5NbFQmHc7L0oB39KOZ7J4HdmKPEHfpyMJ3Wmakv1F6_sMENXZpdRXqh9DAcrsKtxm6FpxKw7_HpIz8rl_w1tdv60Sxqwl35eNdT22nTefO80pdEqVF4XKygDIOdsjMcfbfpX99D2BvIJc3NWJRC6J4S55nGAHbOZ0i&sig=AOD64_1eEtCF-D9GG0ClRURaZLTNWZ9TwA&adurl=",
-   "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWDB2zRhyGvry2QS9e5Un1Bys3owr6GAMImSl6nGDA4T0DrA&s=10",
-   "amenities": [
-    "Parking",
-    "Free Wi-Fi",
-    "Wi-Fi",
-    "Free breakfast"
-   ],
-   "source": "Hotels.com",
-   "refundable": true,
-   "refundable_total": 930,
-   "zone": "centro",
-   "first_seen": "2026-11-27T16:45:05Z",
-   "last_seen": "2026-12-16T08:36:15Z",
-   "available": false,
-   "misses": 7,
-   "history": [
-    {
-     "d": "2026-11-27",
-     "total": 810
-    },
-    {
-     "d": "2026-12-16",
-     "total": 930
-    }
-   ],
-   "min_total": 810,
    "change": 0,
    "badge": "gone",
    "badge_at": "2026-12-16T08:36:15Z"
@@ -7891,7 +7530,7 @@
    "first_seen": "2026-12-12T09:37:07Z",
    "last_seen": "2026-12-12T09:37:07Z",
    "available": false,
-   "misses": 15,
+   "misses": 16,
    "history": [
     {
      "d": "2026-12-12",
@@ -7926,7 +7565,7 @@
    "first_seen": "2026-12-13T07:34:40Z",
    "last_seen": "2026-12-13T07:34:40Z",
    "available": false,
-   "misses": 13,
+   "misses": 14,
    "history": [
     {
      "d": "2026-12-13",
@@ -7961,7 +7600,7 @@
    "first_seen": "2026-12-11T11:00:19Z",
    "last_seen": "2026-12-11T11:00:19Z",
    "available": false,
-   "misses": 17,
+   "misses": 18,
    "history": [
     {
      "d": "2026-12-11",
@@ -7998,7 +7637,7 @@
    "first_seen": "2026-11-17T12:20:24Z",
    "last_seen": "2026-12-15T01:58:55Z",
    "available": false,
-   "misses": 10,
+   "misses": 11,
    "history": [
     {
      "d": "2026-11-17",
@@ -8069,7 +7708,7 @@
    "first_seen": "2026-12-13T07:34:40Z",
    "last_seen": "2026-12-13T07:34:40Z",
    "available": false,
-   "misses": 13,
+   "misses": 14,
    "history": [
     {
      "d": "2026-12-13",
@@ -8105,7 +7744,7 @@
    "first_seen": "2026-12-15T13:57:46Z",
    "last_seen": "2026-12-15T13:57:46Z",
    "available": false,
-   "misses": 9,
+   "misses": 10,
    "history": [
     {
      "d": "2026-12-15",
@@ -8144,7 +7783,7 @@
    "first_seen": "2026-12-09T03:45:31Z",
    "last_seen": "2026-12-11T09:15:07Z",
    "available": false,
-   "misses": 18,
+   "misses": 19,
    "history": [
     {
      "d": "2026-12-09",
@@ -8159,6 +7798,83 @@
    "change": 0,
    "badge": "gone",
    "badge_at": "2026-12-11T09:15:07Z"
+  },
+  {
+   "id": "al-theatro-palace",
+   "token": "ChoIrK336bfzmd3SARoNL2cvMTFmMDhweTBzXxAB",
+   "name": "Al Theatro Palace",
+   "lat": 45.434002799999995,
+   "lon": 12.3335142,
+   "stars": 4,
+   "rating": 4.6,
+   "reviews": 363,
+   "total": 982,
+   "per_night": 327,
+   "link": "http://altheatropalace.com/",
+   "image": "https://images.trvl-media.com/lodging/20000000/19650000/19645300/19645282/fdd1d7e3.jpg?impolicy=ccrop&w=1000&h=666&q=medium",
+   "amenities": [
+    "Free breakfast",
+    "Free Wi-Fi",
+    "Parking",
+    "Air conditioning",
+    "Bar",
+    "Restaurant",
+    "Airport shuttle",
+    "Kid-friendly"
+   ],
+   "zone": "centro",
+   "refundable": true,
+   "refundable_total": 1087,
+   "first_seen": "2026-11-20T15:33:04Z",
+   "last_seen": "2026-12-18T22:01:12Z",
+   "available": false,
+   "misses": 2,
+   "history": [
+    {
+     "d": "2026-11-20",
+     "total": 1026
+    },
+    {
+     "d": "2026-11-21",
+     "total": 1024
+    },
+    {
+     "d": "2026-12-07",
+     "total": 979
+    },
+    {
+     "d": "2026-12-08",
+     "total": 979
+    },
+    {
+     "d": "2026-12-09",
+     "total": 1072
+    },
+    {
+     "d": "2026-12-11",
+     "total": 977
+    },
+    {
+     "d": "2026-12-12",
+     "total": 977
+    },
+    {
+     "d": "2026-12-16",
+     "total": 982
+    },
+    {
+     "d": "2026-12-17",
+     "total": 977
+    },
+    {
+     "d": "2026-12-18",
+     "total": 982
+    }
+   ],
+   "min_total": 977,
+   "change": 5,
+   "badge": "gone",
+   "badge_at": "2026-12-18T22:01:12Z"
   },
   {
    "id": "abbazia",
@@ -8185,7 +7901,7 @@
    "first_seen": "2026-11-17T16:08:32Z",
    "last_seen": "2026-12-17T22:07:33Z",
    "available": false,
-   "misses": 3,
+   "misses": 4,
    "history": [
     {
      "d": "2026-11-17",
@@ -8276,7 +7992,7 @@
    "first_seen": "2026-12-11T23:39:23Z",
    "last_seen": "2026-12-16T02:25:36Z",
    "available": false,
-   "misses": 8,
+   "misses": 9,
    "history": [
     {
      "d": "2026-12-11",
@@ -8322,7 +8038,7 @@
    "first_seen": "2026-11-18T00:58:42Z",
    "last_seen": "2026-11-27T01:44:42Z",
    "available": false,
-   "misses": 44,
+   "misses": 45,
    "history": [
     {
      "d": "2026-11-18",
@@ -8372,7 +8088,7 @@
    "first_seen": "2026-11-17T12:20:24Z",
    "last_seen": "2026-12-18T12:54:57Z",
    "available": false,
-   "misses": 2,
+   "misses": 3,
    "history": [
     {
      "d": "2026-11-17",
@@ -8436,7 +8152,7 @@
    "first_seen": "2026-12-04T14:57:21Z",
    "last_seen": "2026-12-13T21:49:02Z",
    "available": false,
-   "misses": 12,
+   "misses": 13,
    "history": [
     {
      "d": "2026-12-04",
@@ -8481,7 +8197,7 @@
    "first_seen": "2026-12-09T03:45:31Z",
    "last_seen": "2026-12-09T03:45:31Z",
    "available": false,
-   "misses": 22,
+   "misses": 23,
    "history": [
     {
      "d": "2026-12-09",
@@ -8492,6 +8208,91 @@
    "change": 0,
    "badge": "gone",
    "badge_at": "2026-12-09T03:45:31Z"
+  },
+  {
+   "id": "suite735-boutique-house",
+   "token": "ChkIkqm_pMG5zIhHGg0vZy8xMWYwMW53YzN0EAE",
+   "name": "Suite735 - Venice Boutique House",
+   "lat": 45.430510500000004,
+   "lon": 12.3296795,
+   "stars": 4,
+   "rating": 4.9,
+   "reviews": 136,
+   "total": 1099,
+   "per_night": 366,
+   "link": "http://www.suite735.com/",
+   "image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjaV2QNXf6Lx34ZGdxdwtj9zljY_zN7ub-mNw1maFqP5kWDyLPSr0XuHSdvlEnMtf-V6tT8qwxb_Ysb6kCGpTUJNuh53gWr2TOlxjlK8Y_QWtzXgEluF5dCWTa1skS2mmJDD_M=s10000",
+   "amenities": [
+    "Breakfast ($)",
+    "Free Wi-Fi",
+    "Air conditioning",
+    "Pet-friendly",
+    "Bar",
+    "Room service",
+    "Kitchen in some rooms",
+    "Airport shuttle"
+   ],
+   "zone": "centro",
+   "refundable": true,
+   "refundable_total": 1201,
+   "first_seen": "2026-11-17T07:16:12Z",
+   "last_seen": "2026-12-18T22:01:12Z",
+   "available": false,
+   "misses": 2,
+   "history": [
+    {
+     "d": "2026-11-17",
+     "total": 1099
+    },
+    {
+     "d": "2026-11-18",
+     "total": 1099
+    },
+    {
+     "d": "2026-11-21",
+     "total": 1099
+    },
+    {
+     "d": "2026-11-22",
+     "total": 1099
+    },
+    {
+     "d": "2026-11-27",
+     "total": 1099
+    },
+    {
+     "d": "2026-11-28",
+     "total": 1099
+    },
+    {
+     "d": "2026-11-29",
+     "total": 1099
+    },
+    {
+     "d": "2026-12-01",
+     "total": 1099
+    },
+    {
+     "d": "2026-12-04",
+     "total": 1099
+    },
+    {
+     "d": "2026-12-06",
+     "total": 1099
+    },
+    {
+     "d": "2026-12-07",
+     "total": 1099
+    },
+    {
+     "d": "2026-12-18",
+     "total": 1099
+    }
+   ],
+   "min_total": 1099,
+   "change": 0,
+   "badge": "gone",
+   "badge_at": "2026-12-18T12:54:57Z"
   },
   {
    "id": "duodo-palace",
@@ -8517,7 +8318,7 @@
    "first_seen": "2026-12-13T07:34:40Z",
    "last_seen": "2026-12-13T07:34:40Z",
    "available": false,
-   "misses": 13,
+   "misses": 14,
    "history": [
     {
      "d": "2026-12-13",
@@ -8528,6 +8329,159 @@
    "change": 0,
    "badge": "gone",
    "badge_at": "2026-12-13T07:34:40Z"
+  },
+  {
+   "id": "becher",
+   "token": "ChgIgYySrsis3_q0ARoLL2cvMXZkNzRycHQQAQ",
+   "name": "Hotel Becher Venice",
+   "lat": 45.434255799999995,
+   "lon": 12.334619199999999,
+   "stars": 3,
+   "rating": 4.8,
+   "reviews": 321,
+   "total": 1108,
+   "per_night": 369,
+   "link": "http://www.hotelbecher.com/",
+   "image": "https://lh3.googleusercontent.com/grass-cs/AL4_8Whzh9bYEHvsTAdb3Wc6VaO71Yff2uri4NnRSE2XdOmuFZaWaZUCYUdPTH0APnQxbrcMF5VLwNn4CSfp59WlC-ASDJbi0MxjbrmEyoO-ODtJBdzJbEeQOS49AqRt5XTwReucZ9NxgA=s10000",
+   "amenities": [
+    "Free breakfast",
+    "Free Wi-Fi",
+    "Parking",
+    "Air conditioning",
+    "Bar",
+    "Restaurant",
+    "Room service",
+    "Airport shuttle"
+   ],
+   "zone": "centro",
+   "refundable": true,
+   "refundable_total": 1368,
+   "first_seen": "2026-11-17T07:16:12Z",
+   "last_seen": "2026-12-18T22:01:12Z",
+   "available": false,
+   "misses": 2,
+   "history": [
+    {
+     "d": "2026-11-17",
+     "total": 1148
+    },
+    {
+     "d": "2026-11-18",
+     "total": 1148
+    },
+    {
+     "d": "2026-11-19",
+     "total": 1140
+    },
+    {
+     "d": "2026-11-20",
+     "total": 1148
+    },
+    {
+     "d": "2026-11-21",
+     "total": 1119
+    },
+    {
+     "d": "2026-11-22",
+     "total": 1143
+    },
+    {
+     "d": "2026-11-23",
+     "total": 1122
+    },
+    {
+     "d": "2026-11-24",
+     "total": 1060
+    },
+    {
+     "d": "2026-11-25",
+     "total": 1130
+    },
+    {
+     "d": "2026-11-26",
+     "total": 1148
+    },
+    {
+     "d": "2026-11-27",
+     "total": 1148
+    },
+    {
+     "d": "2026-11-28",
+     "total": 1094
+    },
+    {
+     "d": "2026-11-29",
+     "total": 1091
+    },
+    {
+     "d": "2026-11-30",
+     "total": 1092
+    },
+    {
+     "d": "2026-12-01",
+     "total": 1075
+    },
+    {
+     "d": "2026-12-02",
+     "total": 1076
+    },
+    {
+     "d": "2026-12-03",
+     "total": 1148
+    },
+    {
+     "d": "2026-12-04",
+     "total": 1148
+    },
+    {
+     "d": "2026-12-05",
+     "total": 1116
+    },
+    {
+     "d": "2026-12-06",
+     "total": 1120
+    },
+    {
+     "d": "2026-12-07",
+     "total": 1096
+    },
+    {
+     "d": "2026-12-08",
+     "total": 1119
+    },
+    {
+     "d": "2026-12-10",
+     "total": 1100
+    },
+    {
+     "d": "2026-12-11",
+     "total": 1094
+    },
+    {
+     "d": "2026-12-13",
+     "total": 1084
+    },
+    {
+     "d": "2026-12-14",
+     "total": 1085
+    },
+    {
+     "d": "2026-12-15",
+     "total": 1083
+    },
+    {
+     "d": "2026-12-17",
+     "total": 1100
+    },
+    {
+     "d": "2026-12-18",
+     "total": 1108
+    }
+   ],
+   "min_total": 1060,
+   "change": 3,
+   "badge": "gone",
+   "badge_at": "2026-12-18T22:01:12Z"
   },
   {
    "id": "all-angelo-art",
@@ -8555,7 +8509,7 @@
    "first_seen": "2026-11-17T16:08:32Z",
    "last_seen": "2026-12-11T23:39:23Z",
    "available": false,
-   "misses": 16,
+   "misses": 17,
    "history": [
     {
      "d": "2026-11-17",
@@ -8614,7 +8568,7 @@
    "first_seen": "2026-11-28T15:37:42Z",
    "last_seen": "2026-11-28T15:37:42Z",
    "available": false,
-   "misses": 41,
+   "misses": 42,
    "history": [
     {
      "d": "2026-11-28",
@@ -8625,6 +8579,66 @@
    "change": 0,
    "badge": "gone",
    "badge_at": "2026-11-28T15:37:42Z"
+  },
+  {
+   "id": "ca-doro",
+   "token": "CgsIrcGG9oz9_rejARAB",
+   "name": "Hotel Ca’ d’Oro",
+   "lat": 45.441465,
+   "lon": 12.336634,
+   "stars": 3,
+   "rating": 4.5,
+   "reviews": 856,
+   "total": 1194,
+   "per_night": 398,
+   "link": "https://www.google.com/aclk?sa=l&ai=DChsSEwj79L2t-t2YAxXBgVAGHQYCL1UYACICCAEQARoCZGc&co=1&gclid=EAIaIQobChMI-_S9rfrdmAMVwYFQBh0GAi9VEA0YBCABEgJwdPD_BwE&sig=AOD64_3hmRQ5djM5egSpQSfqA5-B8JPsbg&adurl=",
+   "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-wSERlTtp5nEEO9ezsJc65E1UmZ5zza6W1AZQ6DBUF408kw&s=10",
+   "amenities": [
+    "Hot tub",
+    "Free Wi-Fi"
+   ],
+   "source": "Hotels.com",
+   "zone": "centro",
+   "refundable": null,
+   "refundable_total": null,
+   "first_seen": "2026-11-17T16:08:32Z",
+   "last_seen": "2026-12-18T22:01:12Z",
+   "available": false,
+   "misses": 2,
+   "history": [
+    {
+     "d": "2026-11-17",
+     "total": 1233
+    },
+    {
+     "d": "2026-11-30",
+     "total": 1218
+    },
+    {
+     "d": "2026-12-02",
+     "total": 1146
+    },
+    {
+     "d": "2026-12-13",
+     "total": 1239
+    },
+    {
+     "d": "2026-12-16",
+     "total": 1131
+    },
+    {
+     "d": "2026-12-17",
+     "total": 1242
+    },
+    {
+     "d": "2026-12-18",
+     "total": 1194
+    }
+   ],
+   "min_total": 1131,
+   "change": 114,
+   "badge": "gone",
+   "badge_at": "2026-12-18T22:01:12Z"
   },
   {
    "id": "ca-morosini",
@@ -8649,7 +8663,7 @@
    "first_seen": "2026-12-02T02:49:28Z",
    "last_seen": "2026-12-13T21:49:02Z",
    "available": false,
-   "misses": 12,
+   "misses": 13,
    "history": [
     {
      "d": "2026-12-02",
@@ -8689,7 +8703,7 @@
    "first_seen": "2026-11-26T01:46:46Z",
    "last_seen": "2026-12-17T00:07:08Z",
    "available": false,
-   "misses": 5,
+   "misses": 6,
    "history": [
     {
      "d": "2026-11-26",
@@ -8729,7 +8743,7 @@
    "first_seen": "2026-12-17T00:07:08Z",
    "last_seen": "2026-12-17T00:07:08Z",
    "available": false,
-   "misses": 5,
+   "misses": 6,
    "history": [
     {
      "d": "2026-12-17",
@@ -8768,7 +8782,7 @@
    "first_seen": "2026-12-03T07:37:20Z",
    "last_seen": "2026-12-03T07:37:20Z",
    "available": false,
-   "misses": 33,
+   "misses": 34,
    "history": [
     {
      "d": "2026-12-03",
@@ -8805,7 +8819,7 @@
    "first_seen": "2026-12-09T21:12:56Z",
    "last_seen": "2026-12-11T11:00:19Z",
    "available": false,
-   "misses": 17,
+   "misses": 18,
    "history": [
     {
      "d": "2026-12-09",
@@ -8820,6 +8834,91 @@
    "change": 0,
    "badge": "gone",
    "badge_at": "2026-12-11T11:00:19Z"
+  },
+  {
+   "id": "a-la-commedia",
+   "token": "ChcI3sKPorKGoOwSGgsvZy8xdGs4OXpjNBAB",
+   "name": "Hotel A La Commedia",
+   "lat": 45.436181999999995,
+   "lon": 12.3348179,
+   "stars": 4,
+   "rating": 4.8,
+   "reviews": 841,
+   "total": 1270,
+   "per_night": 423,
+   "link": "https://www.commediahotel.com/?utm_source=google&utm_medium=organic&utm_campaign=GoogleMyBusiness",
+   "image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjLxCwku1hWR0eXcyH72A5I5dwldP9tY2E6X6W6jUh9KDg_r3xkBzDh544wiZKXSK-V2dG9HfMvVLMv5NjR93DuFIXdNqLAhMaN-6_idiSRoEVIEg4Kd_xZA_wzw0ZIsij1lj7EA-fWgqQR=s10000",
+   "amenities": [
+    "Free breakfast",
+    "Free Wi-Fi",
+    "Parking",
+    "Air conditioning",
+    "Pet-friendly",
+    "Bar",
+    "Restaurant",
+    "Room service"
+   ],
+   "zone": "centro",
+   "refundable": null,
+   "refundable_total": null,
+   "first_seen": "2026-11-17T07:16:12Z",
+   "last_seen": "2026-12-18T22:01:12Z",
+   "available": false,
+   "misses": 2,
+   "history": [
+    {
+     "d": "2026-11-17",
+     "total": 1308
+    },
+    {
+     "d": "2026-11-21",
+     "total": 1231
+    },
+    {
+     "d": "2026-11-24",
+     "total": 1243
+    },
+    {
+     "d": "2026-11-27",
+     "total": 1255
+    },
+    {
+     "d": "2026-11-30",
+     "total": 1276
+    },
+    {
+     "d": "2026-12-02",
+     "total": 1264
+    },
+    {
+     "d": "2026-12-03",
+     "total": 1264
+    },
+    {
+     "d": "2026-12-10",
+     "total": 1268
+    },
+    {
+     "d": "2026-12-11",
+     "total": 1297
+    },
+    {
+     "d": "2026-12-13",
+     "total": 1252
+    },
+    {
+     "d": "2026-12-17",
+     "total": 1275
+    },
+    {
+     "d": "2026-12-18",
+     "total": 1270
+    }
+   ],
+   "min_total": 1231,
+   "change": 0,
+   "badge": "gone",
+   "badge_at": "2026-12-18T22:01:12Z"
   },
   {
    "id": "san-luca",
@@ -8847,7 +8946,7 @@
    "first_seen": "2026-12-05T15:43:25Z",
    "last_seen": "2026-12-15T01:58:55Z",
    "available": false,
-   "misses": 10,
+   "misses": 11,
    "history": [
     {
      "d": "2026-12-05",
@@ -8902,7 +9001,7 @@
    "first_seen": "2026-12-03T07:37:20Z",
    "last_seen": "2026-12-03T07:37:20Z",
    "available": false,
-   "misses": 33,
+   "misses": 34,
    "history": [
     {
      "d": "2026-12-03",
@@ -8938,7 +9037,7 @@
    "first_seen": "2026-12-02T15:07:58Z",
    "last_seen": "2026-12-17T00:07:08Z",
    "available": false,
-   "misses": 5,
+   "misses": 6,
    "history": [
     {
      "d": "2026-12-02",
@@ -8967,58 +9066,6 @@
    "badge_at": "2026-12-17T00:07:08Z"
   },
   {
-   "id": "casa-w",
-   "token": "CgoIi6KOjqHM4L0BEAE",
-   "name": "Hotel Casa W",
-   "lat": 45.435916999999996,
-   "lon": 12.326729,
-   "stars": null,
-   "rating": 4.8,
-   "reviews": 90,
-   "total": 1287,
-   "per_night": 429,
-   "link": "https://www.google.com/aclk?sa=l&ai=DChsSEwjCjqbawteYAxUCD2gBHTGhH0cYACICCAEQBxoCb2E&co=1&gclid=EAIaIQobChMIwo6m2sLXmAMVAg9oAR0xoR9HEA0YCSABEgJCxvD_BwE&cid=CAAS0gHkaLCN7H-pccY14oJqoEYTO91zbQs-1LJujpD9vbGDHhQVFiNwMOsmu9wisOzl9LZNTv8oIKO6bXsQJpNkcFC8JVZwr0f_WLsdrg5Cp8cquXcQshzspGdAcWcZUukTCwyuEEmelLV84v-LXvRBSAXY3MUKROR96Xz82pkN47w5-1JXGdNyIyOGmaan4TrlJV1nl8k0pKJkhT5WSShXVQOkXmvT7mrgRzi2iJ3B-vbyzV9IoiSlw3ZpbyN6N5v9zVi4qPZjm5o252_Vtw-_Dj-WScw&sig=AOD64_0kXOxPBiPHAeAl0Spbk1tuO0zuJA&adurl=",
-   "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQIE0xS-97-wxGBRquK5x4ETyTbbD_ov_ok6iACW2OXBAuNOQ&s=10",
-   "amenities": [
-    "Free Wi-Fi",
-    "Free breakfast"
-   ],
-   "source": "Hoteles.com",
-   "zone": "centro",
-   "refundable": null,
-   "refundable_total": null,
-   "first_seen": "2026-11-22T23:37:26Z",
-   "last_seen": "2026-12-16T08:36:15Z",
-   "available": false,
-   "misses": 7,
-   "history": [
-    {
-     "d": "2026-11-22",
-     "total": 1221
-    },
-    {
-     "d": "2026-11-23",
-     "total": 1224
-    },
-    {
-     "d": "2026-11-26",
-     "total": 1311
-    },
-    {
-     "d": "2026-12-15",
-     "total": 1302
-    },
-    {
-     "d": "2026-12-16",
-     "total": 1287
-    }
-   ],
-   "min_total": 1221,
-   "change": -15,
-   "badge": "gone",
-   "badge_at": "2026-12-16T08:36:15Z"
-  },
-  {
    "id": "bw-premier-collection-chc-continental",
    "token": "CgoIubq2xbr0g6ZZEAE",
    "name": "BW Premier Collection CHC Continental Venice",
@@ -9040,7 +9087,7 @@
    "first_seen": "2026-11-18T15:44:57Z",
    "last_seen": "2026-11-18T15:44:57Z",
    "available": false,
-   "misses": 61,
+   "misses": 62,
    "history": [
     {
      "d": "2026-11-18",
@@ -9078,7 +9125,7 @@
    "first_seen": "2026-12-03T07:37:20Z",
    "last_seen": "2026-12-13T21:49:02Z",
    "available": false,
-   "misses": 12,
+   "misses": 13,
    "history": [
     {
      "d": "2026-12-03",
@@ -9127,7 +9174,7 @@
    "first_seen": "2026-12-09T21:12:56Z",
    "last_seen": "2026-12-15T13:57:46Z",
    "available": false,
-   "misses": 9,
+   "misses": 10,
    "history": [
     {
      "d": "2026-12-09",
@@ -9168,7 +9215,7 @@
    "first_seen": "2026-11-28T15:37:42Z",
    "last_seen": "2026-12-13T21:49:02Z",
    "available": false,
-   "misses": 12,
+   "misses": 13,
    "history": [
     {
      "d": "2026-11-28",
@@ -9225,7 +9272,7 @@
    "first_seen": "2026-11-18T00:58:42Z",
    "last_seen": "2026-12-07T19:47:58Z",
    "available": false,
-   "misses": 25,
+   "misses": 26,
    "history": [
     {
      "d": "2026-11-18",
@@ -9295,7 +9342,7 @@
    "first_seen": "2026-12-15T01:58:55Z",
    "last_seen": "2026-12-15T01:58:55Z",
    "available": false,
-   "misses": 10,
+   "misses": 11,
    "history": [
     {
      "d": "2026-12-15",
@@ -9334,7 +9381,7 @@
    "first_seen": "2026-12-03T07:37:20Z",
    "last_seen": "2026-12-03T07:37:20Z",
    "available": false,
-   "misses": 33,
+   "misses": 34,
    "history": [
     {
      "d": "2026-12-03",
@@ -9370,7 +9417,7 @@
    "first_seen": "2026-11-19T15:50:09Z",
    "last_seen": "2026-12-15T13:57:46Z",
    "available": false,
-   "misses": 9,
+   "misses": 10,
    "history": [
     {
      "d": "2026-11-19",
@@ -9415,7 +9462,7 @@
    "first_seen": "2026-11-17T12:20:24Z",
    "last_seen": "2026-12-15T01:58:55Z",
    "available": false,
-   "misses": 10,
+   "misses": 11,
    "history": [
     {
      "d": "2026-11-17",
@@ -9457,7 +9504,7 @@
    "first_seen": "2026-11-17T16:08:32Z",
    "last_seen": "2026-12-17T13:18:18Z",
    "available": false,
-   "misses": 4,
+   "misses": 5,
    "history": [
     {
      "d": "2026-11-17",
@@ -9518,7 +9565,7 @@
    "first_seen": "2026-12-11T09:15:07Z",
    "last_seen": "2026-12-11T09:15:07Z",
    "available": false,
-   "misses": 18,
+   "misses": 19,
    "history": [
     {
      "d": "2026-12-11",
@@ -9557,7 +9604,7 @@
    "first_seen": "2026-11-22T14:40:12Z",
    "last_seen": "2026-11-22T14:40:12Z",
    "available": false,
-   "misses": 53,
+   "misses": 54,
    "history": [
     {
      "d": "2026-11-22",
@@ -9593,7 +9640,7 @@
    "first_seen": "2026-11-20T23:59:25Z",
    "last_seen": "2026-11-30T00:19:31Z",
    "available": false,
-   "misses": 38,
+   "misses": 39,
    "history": [
     {
      "d": "2026-11-20",
@@ -9629,7 +9676,7 @@
    "first_seen": "2026-11-17T16:08:32Z",
    "last_seen": "2026-12-15T01:58:55Z",
    "available": false,
-   "misses": 10,
+   "misses": 11,
    "history": [],
    "min_total": null,
    "change": 0,
@@ -9665,7 +9712,7 @@
    "first_seen": "2026-11-17T07:16:12Z",
    "last_seen": "2026-12-05T00:59:24Z",
    "available": false,
-   "misses": 30,
+   "misses": 31,
    "history": [],
    "min_total": null,
    "change": 0,
@@ -9701,7 +9748,7 @@
    "first_seen": "2026-11-17T07:16:12Z",
    "last_seen": "2026-12-02T15:07:58Z",
    "available": false,
-   "misses": 34,
+   "misses": 35,
    "history": [],
    "min_total": null,
    "change": 0,
@@ -9737,7 +9784,7 @@
    "first_seen": "2026-11-18T15:44:57Z",
    "last_seen": "2026-11-30T19:24:17Z",
    "available": false,
-   "misses": 37,
+   "misses": 38,
    "history": [],
    "min_total": null,
    "change": 0,
@@ -9771,7 +9818,7 @@
    "first_seen": "2026-11-28T23:41:39Z",
    "last_seen": "2026-11-28T23:41:39Z",
    "available": false,
-   "misses": 40,
+   "misses": 41,
    "history": [],
    "min_total": null,
    "change": 0,
@@ -9807,7 +9854,7 @@
    "first_seen": "2026-11-17T07:16:12Z",
    "last_seen": "2026-11-28T01:27:59Z",
    "available": false,
-   "misses": 42,
+   "misses": 43,
    "history": [],
    "min_total": null,
    "change": 0,
@@ -9841,7 +9888,7 @@
    "first_seen": "2026-11-26T16:59:30Z",
    "last_seen": "2026-11-26T16:59:30Z",
    "available": false,
-   "misses": 45,
+   "misses": 46,
    "history": [],
    "min_total": null,
    "change": 0,
@@ -9850,6 +9897,141 @@
   }
  ],
  "events": [
+  {
+   "t": "2026-12-19T21:21:15Z",
+   "type": "drop",
+   "id": "x",
+   "name": "Venezia",
+   "zone": "lido",
+   "total": 1504,
+   "prev_total": 1534
+  },
+  {
+   "t": "2026-12-19T21:21:15Z",
+   "type": "back",
+   "id": "montecarlo",
+   "name": "Hotel Montecarlo",
+   "zone": "centro",
+   "total": 903,
+   "prev_total": 903
+  },
+  {
+   "t": "2026-12-19T21:21:15Z",
+   "type": "back",
+   "id": "principe",
+   "name": "Hotel Principe",
+   "zone": "centro",
+   "total": 933,
+   "prev_total": 930
+  },
+  {
+   "t": "2026-12-19T21:21:15Z",
+   "type": "back",
+   "id": "ca-pagan",
+   "name": "Ca' Pagan",
+   "zone": "centro",
+   "total": 675,
+   "prev_total": 678
+  },
+  {
+   "t": "2026-12-19T21:21:15Z",
+   "type": "back",
+   "id": "pensione-accademia-villa-maravege",
+   "name": "Pensione Accademia - Villa Maravege",
+   "zone": "centro",
+   "total": 750,
+   "prev_total": 761
+  },
+  {
+   "t": "2026-12-19T21:21:15Z",
+   "type": "back",
+   "id": "locanda-la-corte",
+   "name": "Locanda La Corte",
+   "zone": "centro",
+   "total": 592,
+   "prev_total": 870
+  },
+  {
+   "t": "2026-12-19T21:21:15Z",
+   "type": "drop",
+   "id": "mercurio",
+   "name": "Hotel Mercurio",
+   "zone": "centro",
+   "total": 673,
+   "prev_total": 744
+  },
+  {
+   "t": "2026-12-19T21:21:15Z",
+   "type": "back",
+   "id": "casa-w",
+   "name": "Hotel Casa W",
+   "zone": "centro",
+   "total": 1293,
+   "prev_total": 1287
+  },
+  {
+   "t": "2026-12-19T21:21:15Z",
+   "type": "gone",
+   "id": "palazzo-pianca",
+   "name": "PALAZZO PIANCA",
+   "zone": "centro",
+   "total": 798,
+   "prev_total": 798
+  },
+  {
+   "t": "2026-12-19T21:21:15Z",
+   "type": "gone",
+   "id": "santo-stefano",
+   "name": "Hotel Santo Stefano",
+   "zone": "centro",
+   "total": 869,
+   "prev_total": 869
+  },
+  {
+   "t": "2026-12-19T21:21:15Z",
+   "type": "gone",
+   "id": "al-theatro-palace",
+   "name": "Al Theatro Palace",
+   "zone": "centro",
+   "total": 982,
+   "prev_total": 982
+  },
+  {
+   "t": "2026-12-19T21:21:15Z",
+   "type": "gone",
+   "id": "suite735-boutique-house",
+   "name": "Suite735 - Venice Boutique House",
+   "zone": "centro",
+   "total": 1099,
+   "prev_total": 1099
+  },
+  {
+   "t": "2026-12-19T21:21:15Z",
+   "type": "gone",
+   "id": "becher",
+   "name": "Hotel Becher Venice",
+   "zone": "centro",
+   "total": 1108,
+   "prev_total": 1108
+  },
+  {
+   "t": "2026-12-19T21:21:15Z",
+   "type": "gone",
+   "id": "ca-doro",
+   "name": "Hotel Ca’ d’Oro",
+   "zone": "centro",
+   "total": 1194,
+   "prev_total": 1194
+  },
+  {
+   "t": "2026-12-19T21:21:15Z",
+   "type": "gone",
+   "id": "a-la-commedia",
+   "name": "Hotel A La Commedia",
+   "zone": "centro",
+   "total": 1270,
+   "prev_total": 1270
+  },
   {
    "t": "2026-12-19T12:22:35Z",
    "type": "priced",
@@ -11064,141 +11246,6 @@
    "zone": "centro",
    "total": 735,
    "prev_total": 735
-  },
-  {
-   "t": "2026-12-15T13:57:46Z",
-   "type": "gone",
-   "id": "torino",
-   "name": "Hotel Torino",
-   "zone": "centro",
-   "total": 783,
-   "prev_total": 783
-  },
-  {
-   "t": "2026-12-15T13:57:46Z",
-   "type": "gone",
-   "id": "ca-angeli-luxury-guest-house",
-   "name": "Ca' Angeli Luxury Guest House",
-   "zone": "centro",
-   "total": 791,
-   "prev_total": 791
-  },
-  {
-   "t": "2026-12-15T13:57:46Z",
-   "type": "gone",
-   "id": "cavalletto-doge-orseolo",
-   "name": "Hotel Cavalletto & Doge Orseolo",
-   "zone": "centro",
-   "total": 854,
-   "prev_total": 854
-  },
-  {
-   "t": "2026-12-15T13:57:46Z",
-   "type": "gone",
-   "id": "h-o-t-e-l-s-a-n-g-a-l-l-o",
-   "name": "H O T E L S A N G A L L O",
-   "zone": "centro",
-   "total": 870,
-   "prev_total": 870
-  },
-  {
-   "t": "2026-12-15T13:57:46Z",
-   "type": "gone",
-   "id": "montecarlo",
-   "name": "Hotel Montecarlo",
-   "zone": "centro",
-   "total": 903,
-   "prev_total": 903
-  },
-  {
-   "t": "2026-12-15T13:57:46Z",
-   "type": "gone",
-   "id": "abbazia",
-   "name": "Hotel Abbazia",
-   "zone": "centro",
-   "total": 1023,
-   "prev_total": 1023
-  },
-  {
-   "t": "2026-12-15T13:57:46Z",
-   "type": "gone",
-   "id": "ai-cavalieri",
-   "name": "Hotel Ai Cavalieri di Venezia",
-   "zone": "centro",
-   "total": 1284,
-   "prev_total": 1284
-  },
-  {
-   "t": "2026-12-15T01:58:55Z",
-   "type": "priced",
-   "id": "x",
-   "name": "Venezia",
-   "zone": "lido",
-   "total": 1504,
-   "prev_total": null
-  },
-  {
-   "t": "2026-12-15T01:58:55Z",
-   "type": "drop",
-   "id": "firenze",
-   "name": "Hotel Firenze",
-   "zone": "centro",
-   "total": 675,
-   "prev_total": 709
-  },
-  {
-   "t": "2026-12-15T01:58:55Z",
-   "type": "back",
-   "id": "hilton-molino-stucky",
-   "name": "Hilton Molino Stucky Venice",
-   "zone": "centro",
-   "total": 1431,
-   "prev_total": 1446
-  },
-  {
-   "t": "2026-12-15T01:58:55Z",
-   "type": "back",
-   "id": "rigel",
-   "name": "Hotel Rigel",
-   "zone": "lido",
-   "total": null,
-   "prev_total": null
-  },
-  {
-   "t": "2026-12-15T01:58:55Z",
-   "type": "back",
-   "id": "calicanto",
-   "name": "Calicanto",
-   "zone": "lido",
-   "total": null,
-   "prev_total": null
-  },
-  {
-   "t": "2026-12-15T01:58:55Z",
-   "type": "drop",
-   "id": "al-ponte-dei-sospiri",
-   "name": "Hotel Al Ponte dei Sospiri",
-   "zone": "centro",
-   "total": 954,
-   "prev_total": 1060
-  },
-  {
-   "t": "2026-12-15T01:58:55Z",
-   "type": "back",
-   "id": "santo-stefano",
-   "name": "Hotel Santo Stefano",
-   "zone": "centro",
-   "total": 848,
-   "prev_total": 849
-  },
-  {
-   "t": "2026-12-15T01:58:55Z",
-   "type": "back",
-   "id": "locanda-barbarigo",
-   "name": "Locanda Barbarigo",
-   "zone": "centro",
-   "total": 547,
-   "prev_total": 575
   }
  ],
  "alt_stays": [
