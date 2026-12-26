@@ -29,9 +29,12 @@ jobs:
           distribution: temurin
           java-version: "17"
       - uses: gradle/actions/setup-gradle@v4
-      - name: Compila APK
+      - name: Test
         run: |
           chmod +x gradlew
+          ./gradlew testReleaseUnitTest --no-daemon
+      - name: Compila APK
+        run: |
           ./gradlew assembleRelease --no-daemon \
             -PdataUrl="https://raw.githubusercontent.com/${{ github.repository }}/main/data/hotels.json" \
             -PversionCode=${{ github.run_number }}
