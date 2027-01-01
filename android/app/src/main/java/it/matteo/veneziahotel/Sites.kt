@@ -27,7 +27,7 @@ var offers=[];(function w(x){if(!x||typeof x!=='object')return;
  for(var k in x)if(k!=='offers')w(x[k]);})(o);
 var items=offers.filter(function(f){return f.isAvailable!==false&&f.price&&f.price.total;}).map(function(f){
  var d=f.details||{},l=f.location||{},ph=(f.photos||[])[0]||{},r=f.rating||{};
- return {id:f.id,name:(d.name||'').replace(/<[^>]+>/g,' '),longName:d.longName||'',kind:d.apartmentTypeName||null,total:f.price.total,
+ return {id:f.id,name:(d.name||'').replace(/<[^>]+>/g,' '),longName:d.longName||'',kind:d.apartmentTypeName||null,total:f.price.total,exact:f.price.isExact===true,nights:f.price.nights||null,
   lat:l.lat,lon:l.lng,prov:(f.provider||{}).legalName||null,link:f.internalLink||null,img:ph.m||ph.l||null,
   rating:r.value||null,reviews:r.count||null,fc:!!(f.cancellationPolicy&&f.cancellationPolicy.freeCancellation)};});
 return JSON.stringify({state:'ok',n:items.length,items:items});
@@ -36,10 +36,16 @@ return JSON.stringify({state:'ok',n:items.length,items:items});
 /** "Booking.com B.V." → "Booking" */
 private fun providerName(p: String?): String? = p?.substringBefore(".com")?.substringBefore(" ")?.trim()?.ifEmpty { null }
 
-fun parseHolidu(o: JSONObject): List<BookingOffer> {
-    val items = o.optJSONArray("items") ?: return emptyList()
-    return (0 until items.length()).mapNotNull { i ->
-        val it = items.getJSONObject(i)
+/**
+ * Holidu a volte ignora le date e dà prezzi generici ("da 115 € a notte", per una settimana qualsiasi),
+ * segnati isExact=false: quelli non valgono per il soggiorno e si scartano.
+ */
+fun parseHolidu(o: JSONObject, nights: Int): List<BookingOffer> {
+    val all = o.optJSONArray("items") ?: return emptyList()
+    val items = (0 until all.length()).map { all.getJSONObject(it) }
+        .filter { it.optBoolean("exact") && it.optInt("nights", nights) == nights }
+    if (items.isEmpty() && all.length() > 0) error("per ora solo prezzi generici, non quelli delle tue date")
+    return items.mapNotNull {
         val lat = if (it.has("lat")) it.optDouble("lat") else null
         val lon = if (it.has("lon")) it.optDouble("lon") else null
         if (classifyZone(lat, lon) != "lido") return@mapNotNull null
@@ -73,7 +79,7 @@ fun parseHolidu(o: JSONObject): List<BookingOffer> {
 suspend fun fetchHoliduLido(ctx: Context, checkIn: String, checkOut: String, adults: Int): List<BookingOffer> {
     val o = readPageJson(ctx, holiduUrl(checkIn, checkOut, adults), HOLIDU_JS, "Holidu")
     if (o.optString("state") == "blocked") error("Holidu chiede la verifica anti-robot")
-    return parseHolidu(o)
+    return parseHolidu(o, nightsBetween(checkIn, checkOut))
 }
 
 /* ── Trip.com ── */

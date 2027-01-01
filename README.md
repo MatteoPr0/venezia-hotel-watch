@@ -18,6 +18,8 @@ GitHub Actions (2×/giorno) ──► SerpApi · Google Hotels ──► data/ho
 - **Booking dal telefono**: Google Hotels per la Mostra non ha tariffe per quasi nessun hotel del Lido.
   L'app apre quindi Booking in una WebView invisibile (Booking blocca le richieste dai server)
   e unisce i risultati del Lido, e del centro storico entro budget, a quelli di Google.
+- **Prezzi solo se sono il totale del soggiorno** (`StayPrice.kt`): se Booking mostra il prezzo "a notte" l'app lo
+  riporta al totale; se non si capisce, lo scarta. Di Holidu si prendono solo i prezzi esatti per le date, non i "da … a notte".
 - **Rimborsabilità**: da Booking (scritta "Cancellazione gratuita" + ricerca con quel filtro) e da
   Google (una ricerca al giorno con `free_cancellation=true` per il centro).
 - **Notifiche**: nuovo hotel, prezzo sceso di almeno 25 €, camera tornata disponibile.

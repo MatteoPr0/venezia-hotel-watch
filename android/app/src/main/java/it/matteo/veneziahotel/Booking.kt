@@ -15,6 +15,7 @@ import org.json.JSONTokener
 import java.io.File
 import java.text.Normalizer
 import java.time.Instant
+import java.time.LocalDate
 import java.time.temporal.ChronoUnit
 import kotlin.coroutines.resume
 import kotlin.math.roundToInt
@@ -79,6 +80,9 @@ fun hotelSlug(name: String): String {
     return s.replace(Regex("[^a-z0-9]+"), "-").trim('-').ifEmpty { "x" }
 }
 
+fun nightsBetween(checkIn: String, checkOut: String): Int =
+    ChronoUnit.DAYS.between(LocalDate.parse(checkIn), LocalDate.parse(checkOut)).toInt()
+
 fun stayKey(checkIn: String, checkOut: String, adults: Int) = "$checkIn|$checkOut|$adults"
 
 fun bookingSearchUrl(checkIn: String, checkOut: String, adults: Int, freeCancel: Boolean = false, offset: Int = 0) =
@@ -96,20 +100,26 @@ if(document.readyState==='loading')return JSON.stringify({state:'wait',n:0});
 var cs=document.querySelectorAll('[data-testid="property-card"]');
 if(!cs.length){var t=document.body?document.body.innerText:'';
  return JSON.stringify({state:/\b0 strutture|nessuna struttura|non abbiamo trovato/i.test(t)?'empty':'wait',n:0});}
-var html=document.documentElement.innerHTML,geo={};
+var html=document.documentElement.innerHTML,geo={},stay={};
 html.split('"basicPropertyData":').slice(1).forEach(function(p){
  var pg=(p.match(/"pageName":"([^"]+)"/)||[])[1],la=(p.match(/"latitude":([\d.]+)/)||[])[1],lo=(p.match(/"longitude":([\d.]+)/)||[])[1];
- if(pg&&la&&lo&&!geo[pg])geo[pg]=[parseFloat(la),parseFloat(lo)];});
+ if(pg&&la&&lo&&!geo[pg])geo[pg]=[parseFloat(la),parseFloat(lo)];
+ // totale del soggiorno nei dati della pagina, quando c'è
+ var ps=(p.match(/"amountPerStay":\{[^{}]*"amountUnformatted":([\d.]+)/)||[])[1];if(pg&&ps&&!stay[pg])stay[pg]=parseFloat(ps);});
 var out=[];
 cs.forEach(function(c){
  function q(s){var e=c.querySelector(s);return e?e.innerText.replace(/\s+/g,' ').trim():null;}
- var a=c.querySelector('a[data-testid="title-link"]');var img=c.querySelector('img[data-testid="image"]');
+ // scritte attorno al prezzo: dicono se è di una notte o di tutto il soggiorno
+ function near(){var r=c.querySelector('[data-testid="availability-rate-information"]');if(r)return r.innerText;
+  var e=c.querySelector('[data-testid="price-and-discounted-price"]');for(var i=0;e&&i<3&&e.parentElement&&e.parentElement!==c;i++)e=e.parentElement;return e?e.innerText:'';}
+ var a=c.querySelector('a[data-testid="title-link"]');var pg=a?(a.href.split('?')[0].match(/\/hotel\/[a-z]+\/([^.\/]+)/)||[])[1]:null;var img=c.querySelector('img[data-testid="image"]');
  out.push({name:q('[data-testid="title"]'),price:q('[data-testid="price-and-discounted-price"]'),
+  around:((q('[data-testid="price-for-x-nights"]')||'')+' '+near()).replace(/\s+/g,' ').trim(),stay:pg&&stay[pg]||null,
   addr:q('[data-testid="address"]')||q('[data-testid="address-link"]'),dist:q('[data-testid="distance"]'),
   score:q('[data-testid="review-score"]'),
   stars:c.querySelectorAll('[data-testid="rating-stars"] span, [data-testid="rating-squares"] span').length,
   link:a?a.href.split('?')[0]:null,image:img?img.src:null,
-  geo:a?(geo[((a.href.split('?')[0].match(/\/hotel\/[a-z]+\/([^.\/]+)/)||[])[1])]||null):null,
+  geo:pg&&geo[pg]||null,
   fc:/cancellazione gratuita/i.test(c.innerText),nonref:/non rimborsabile/i.test(c.innerText)});
 });
 return JSON.stringify({state:'ok',n:cs.length,items:out});
@@ -132,20 +142,24 @@ private fun parseScore(text: String?): Double? =
 private fun parseReviews(text: String?): Int? =
     text?.let { Regex("([\\d.]+)\\s+recension").find(it) }?.groupValues?.get(1)?.replace(".", "")?.toIntOrNull()
 
-fun parseBookingCards(json: String): Pair<String, List<BookingOffer>> {
+/** [nights] serve a riconoscere i prezzi "a notte" e a riportarli al totale del soggiorno. */
+fun parseBookingCards(json: String, nights: Int): Pair<String, List<BookingOffer>> {
     val o = JSONObject(json)
     val state = o.optString("state", "wait")
     val items = o.optJSONArray("items") ?: JSONArray()
+    var unclear = 0
     val offers = (0 until items.length()).mapNotNull { i ->
         val c = items.getJSONObject(i)
         val name = c.optString("name").trim()
         val addr = c.optString("addr")
-        val total = parsePrice(c.optString("price").ifBlank { null })
+        val shown = parsePrice(c.optString("price").ifBlank { null })
+        val total = stayTotal(shown, c.optString("around"), c.optDouble("stay").takeIf { !it.isNaN() }, nights)
         val zone = when {
             LIDO_WORDS.containsMatchIn(addr) -> "lido"
             CENTRO_WORDS.containsMatchIn(addr) -> "centro"
             else -> return@mapNotNull null          // Murano, Mestre, terraferma…
         }
+        if (shown != null && total == null) unclear++
         if (name.isEmpty() || total == null) return@mapNotNull null
         val fc = c.optBoolean("fc")
         val geo = c.optJSONArray("geo")
@@ -164,6 +178,7 @@ fun parseBookingCards(json: String): Pair<String, List<BookingOffer>> {
             lon = geo?.optDouble(1)?.takeIf { !it.isNaN() },
         )
     }.distinctBy { it.id }
+    if (offers.isEmpty() && unclear > 0) error("non è chiaro se i prezzi sono a notte o totali")
     return state to offers
 }
 
@@ -215,18 +230,19 @@ internal suspend fun readPageJson(ctx: Context, url: String, js: String, label: 
 }
 
 /** Una pagina di risultati Booking. Restituisce (n. schede, strutture). */
-private suspend fun loadPage(ctx: Context, url: String): Pair<Int, List<BookingOffer>> {
+private suspend fun loadPage(ctx: Context, url: String, nights: Int): Pair<Int, List<BookingOffer>> {
     val o = readPageJson(ctx, url, EXTRACT_JS, "Booking")
     if (o.optString("state") != "ok") return 0 to emptyList()
-    return o.optInt("n") to parseBookingCards(o.toString()).second
+    return o.optInt("n") to parseBookingCards(o.toString(), nights).second
 }
 
 /** Tutte le pagine finché ci sono strutture del Lido (Booking mette prima quelle, poi riempie col resto). */
 private suspend fun loadAll(ctx: Context, checkIn: String, checkOut: String, adults: Int, freeCancel: Boolean): List<BookingOffer> {
     val out = mutableListOf<BookingOffer>()
+    val nights = nightsBetween(checkIn, checkOut)
     var offset = 0
     while (offset <= 100) {
-        val (n, offers) = loadPage(ctx, bookingSearchUrl(checkIn, checkOut, adults, freeCancel, offset))
+        val (n, offers) = loadPage(ctx, bookingSearchUrl(checkIn, checkOut, adults, freeCancel, offset), nights)
         out += offers
         val lido = offers.count { it.zone == "lido" }
         if (n < 25 || lido < n / 2) break   // pagina incompleta o ormai fuori dal Lido
@@ -450,15 +466,18 @@ val RENTAL_SOURCES = setOf("airbnb", "holidu")
 /** Un sito letto dal telefono: nome, file dove si ricordano i risultati, lettura. */
 class Site(val key: String, val label: String, val file: String,
            val fetch: suspend (Context, String, String, Int) -> List<BookingOffer>) {
-    /** File dei risultati per un soggiorno: il principale resta "booking.json", gli altri "booking-2.json"… */
+    /** File dei risultati per un soggiorno: il principale resta com'è ("airbnb.json"), gli altri "airbnb-2.json"… */
     fun fileFor(stayIdx: Int) = if (stayIdx == 0) file else file.removeSuffix(".json") + "-${stayIdx + 1}.json"
 }
 
-/** Nell'ordine in cui si controllano. */
+/**
+ * Nell'ordine in cui si controllano. Booking e Holidu ripartono da file nuovi ("-v2"): in quelli
+ * vecchi potevano esserci prezzi di una notte, o generici, salvati come totali.
+ */
 val SITES = listOf(
-    Site("booking", "Booking", "booking.json", ::fetchBookingLido),
+    Site("booking", "Booking", "booking-v2.json", ::fetchBookingLido),
     Site("airbnb", "Airbnb", "airbnb.json", ::fetchAirbnbLido),
-    Site("holidu", "Holidu", "holidu.json", ::fetchHoliduLido),
+    Site("holidu", "Holidu", "holidu-v2.json", ::fetchHoliduLido),
     Site("trip", "Trip.com", "trip.json", ::fetchTripLido),
 )
 
